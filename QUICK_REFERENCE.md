@@ -6,8 +6,14 @@ A quick reference for common UniStore tasks.
 
 ## Store URL Format
 
-```
+```text
 https://raw.githubusercontent.com/USERNAME/REPO/main/unistore/FILENAME.unistore
+```
+
+This store's URL:
+
+```text
+https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main/unistore/pinky-store.unistore
 ```
 
 ---
@@ -22,6 +28,10 @@ https://raw.githubusercontent.com/USERNAME/REPO/main/unistore/FILENAME.unistore
     "description": "Description",
     "file": "store.unistore",
     "url": "https://...",
+    "sheet": "store.t3x",
+    "sheetURL": "https://...",
+    "bg_index": 0,
+    "bg_sheet": 0,
     "version": 3,
     "revision": 1
 }
@@ -32,10 +42,12 @@ https://raw.githubusercontent.com/USERNAME/REPO/main/unistore/FILENAME.unistore
 "info": {
     "title": "App Name",
     "author": "Developer",
-    "description": "Description",
+    "description": "Description (<= 270 chars)",
     "version": "1.0.0",
     "category": ["utility"],
-    "console": ["3DS"]
+    "console": ["3DS"],
+    "icon_index": 0,
+    "sheet_index": 0
 }
 ```
 
@@ -45,68 +57,43 @@ https://raw.githubusercontent.com/USERNAME/REPO/main/unistore/FILENAME.unistore
 
 ### Download & Install CIA
 ```json
-"Download App.cia": [
-    {
-        "type": "downloadFile",
-        "file": "URL",
-        "output": "sdmc:/App.cia"
-    },
-    {
-        "type": "installCia",
-        "file": "/App.cia"
-    },
-    {
-        "type": "deleteFile",
-        "file": "sdmc:/App.cia"
-    }
-]
+"Download App.cia": {
+    "script": [
+        {"type": "downloadFile", "file": "URL", "output": "/App.cia", "message": "Downloading..."},
+        {"type": "installCia", "file": "/App.cia", "message": "Installing..."},
+        {"type": "deleteFile", "file": "/App.cia", "message": "Cleaning up..."}
+    ]
+}
 ```
 
 ### Download 3DSX
 ```json
-"Download App.3dsx": [
-    {
-        "type": "downloadFile",
-        "file": "URL",
-        "output": "%3DSX%/App.3dsx"
-    }
-]
+"Download App.3dsx": {
+    "script": [
+        {"type": "downloadFile", "file": "URL", "output": "%3DSX%/App.3dsx", "message": "Downloading..."}
+    ]
+}
 ```
 
-### Extract FIRM Payload
+### Extract from an archive (zip / 7z)
 ```json
-"Download Payload": [
-    {
-        "type": "downloadFile",
-        "file": "URL.zip",
-        "output": "sdmc:/payload.zip"
-    },
-    {
-        "type": "extractFile",
-        "file": "sdmc:/payload.zip",
-        "input": "payload.firm",
-        "output": "sdmc:/luma/payloads/payload.firm"
-    },
-    {
-        "type": "deleteFile",
-        "file": "sdmc:/payload.zip"
-    }
-]
+"Download App": {
+    "script": [
+        {"type": "downloadFile", "file": "URL.zip", "output": "/App.zip", "message": "Downloading..."},
+        {"type": "extractFile", "file": "/App.zip", "input": "App.3dsx", "output": "%3DSX%/App.3dsx", "message": "Extracting..."},
+        {"type": "extractFile", "file": "/App.zip", "input": "^folder", "output": "/folder", "message": "Extracting..."},
+        {"type": "deleteFile", "file": "/App.zip", "message": "Cleaning up..."}
+    ]
+}
 ```
 
----
+`input` is an exact inner path or a `^`-prefixed regex; an empty string
+extracts the whole archive.
 
-## Categories
-
-| Category | Use For |
-|----------|---------|
-| `utility` | Tools, managers |
-| `emulator` | Game emulators |
-| `game` | Games |
-| `cfw` | Custom firmware |
-| `customization` | Themes, badges |
-| `media` | Players |
-| `tools` | Dev tools |
+### Pull from a GitHub release without pinning a version
+```json
+{"type": "downloadRelease", "repo": "USER/REPO", "file": "asset-name.7z", "output": "/asset-name.7z"}
+```
 
 ---
 
@@ -115,9 +102,11 @@ https://raw.githubusercontent.com/USERNAME/REPO/main/unistore/FILENAME.unistore
 | Variable | Path |
 |----------|------|
 | `%3DSX%` | `sdmc:/3ds/` |
-| `%NDS%` | `sdmc:/nds/` |
-| `%GBA%` | `sdmc:/gba/` |
-| `%CFG%` | `sdmc:/3ds/Universal-Updater/` |
+| `%NDS%`  | `sdmc:/nds/` |
+| `%CFG%`  | `sdmc:/3ds/Universal-Updater/` |
+
+Root files are written with `output` starting at `/` (SD root), e.g.
+`/luma/payloads/GodMode9.firm`.
 
 ---
 
@@ -128,8 +117,7 @@ https://raw.githubusercontent.com/USERNAME/REPO/main/unistore/FILENAME.unistore
 | `gpl-3.0` | GPL v3 |
 | `gpl-2.0` | GPL v2 |
 | `mit` | MIT |
-| `bsd` | BSD |
-| `apache-2.0` | Apache 2.0 |
+| `zlib` | zlib |
 | `mpl-2.0` | MPL 2.0 |
 | `unlicense` | Unlicense |
 
@@ -137,7 +125,7 @@ https://raw.githubusercontent.com/USERNAME/REPO/main/unistore/FILENAME.unistore
 
 ## Date Format
 
-```
+```text
 YYYY-MM-DD at HH:MM (UTC)
 ```
 
@@ -145,49 +133,35 @@ Example: `2024-03-10 at 14:30 (UTC)`
 
 ---
 
-## Version Format
-
-```
-v1.0.0
-1.0.0
-r123
-```
-
----
-
 ## Icon Index
 
 | Value | Meaning |
 |-------|---------|
-| `0+` | Icon at that index |
-| `-1` | No icon |
+| `0+` | Icon at that index in the store's `.t3x` sheet |
+| `-1` | No icon (blank box) |
+
+Icons are 48x48 PNGs packed in `icons/icons/` -> `icons/pinky-store.t3x` by
+`tools/build_store.py`; the order in `ICONS` inside the build script defines
+the index.
 
 ---
 
 ## Quick Commands
 
-### Validate JSON
+### Build the store
 ```bash
-jsonlint store.unistore
+pip install pillow
+python tools/build_store.py
 ```
 
-### Test URL
+### Validate structure
 ```bash
-curl -I "https://your-url"
+python tools/validate_store.py
 ```
 
----
-
-## File Structure
-
-```
-repo/
-├── unistore/
-│   └── store.unistore
-├── icons/
-│   └── store.t3x
-├── README.md
-└── LICENSE
+### Check every download URL is live
+```bash
+python tools/check_urls.py 30
 ```
 
 ---
@@ -196,8 +170,8 @@ repo/
 
 1. Settings → Select UniStore
 2. Press **+**
-3. Enter URL
-4. Done!
+3. Scan the QR (`pinky-store-qr.png`) or type the URL
+4. Press Refresh later to pick up bumped revisions
 
 ---
 

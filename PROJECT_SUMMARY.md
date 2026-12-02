@@ -4,7 +4,13 @@
 
 ## Overview
 
-This project provides a complete, ready-to-use custom UniStore for Nintendo 3DS/2DS Universal Updater, created by **pinkythegawd (MikePinku)**.
+This project provides a complete, ready-to-use custom UniStore for Nintendo
+3DS/2DS Universal Updater, created by **pinkythegawd (MikePinku)**.
+
+**Current state (v2.0.0, revision 2):** the store was fully rebuilt after
+revision 1's download links turned out to be dead. All 46 entries now point
+at verified, live download URLs (checked locally and by CI), and the store
+ships a real 36-icon `.t3x` sprite sheet.
 
 ---
 
@@ -13,27 +19,35 @@ This project provides a complete, ready-to-use custom UniStore for Nintendo 3DS/
 ### Core Files
 | File | Description |
 |------|-------------|
-| `unistore/pinky-store.unistore` | Main store file with 59 apps |
-| `unistore/pinky-store-info.json` | Store metadata for fast updates |
-| `icons/` | Icon sheet directory |
-| `assets/images/screenshots/` | Screenshots directory |
+| `unistore/pinky-store.unistore` | Main store file — 46 verified apps |
+| `unistore/pinky-store-info.json` | Store metadata (matches storeInfo) |
+| `icons/pinky-store.t3x` | Icon sprite sheet (36 icons, tex3ds-compatible) |
+| `icons/icons/*.png` | Source 48x48 icons for the sheet |
+| `pinky-store-qr.png` | QR code for the store URL |
+
+### Tooling & CI
+| File | Purpose |
+|------|---------|
+| `tools/build_store.py` | Regenerates the `.unistore`, info JSON and `.t3x` |
+| `tools/validate_store.py` | Structural validation of the store JSON |
+| `tools/check_urls.py` | Verifies every download URL is live |
+| `tools/download_urls.txt` | URL list produced by the build |
+| `.github/workflows/validate.yml` | CI: JSON validation + link check |
 
 ### Documentation
 | File | Purpose |
 |------|---------|
 | `README.md` | Main documentation |
+| `APPS_LIST.md` | Complete app catalog with versions & options |
 | `SETUP.md` | Step-by-step setup guide |
 | `CONTRIBUTING.md` | How to add apps |
-| `QUICK_REFERENCE.md` | Quick command reference |
-| `APPS_LIST.md` | Complete app catalog (50 apps) |
-| `PROJECT_SUMMARY.md` | This file |
+| `QUICK_REFERENCE.md` | Quick command / format reference |
 
-### Configuration
+### Other
 | File | Purpose |
 |------|---------|
 | `LICENSE` | MIT License |
 | `.gitignore` | Git ignore rules |
-| `.github/workflows/validate.yml` | GitHub Actions validation |
 
 ---
 
@@ -41,12 +55,12 @@ This project provides a complete, ready-to-use custom UniStore for Nintendo 3DS/
 
 ```json
 {
-    "title": "Pinky's Custom Store",
-    "author": "pinkythegawd (MikePinku)",
-    "description": "A custom Universal Updater store featuring exclusive homebrew, tools, and utilities for Nintendo 3DS/2DS",
-    "version": 3,
-    "revision": 1,
-    "total_apps": 59
+  "title": "Pinky's Custom Store",
+  "author": "pinkythegawd (MikePinku)",
+  "description": "A curated Universal Updater store with working homebrew downloads for Nintendo 3DS/2DS: utilities, emulators, media and CFW tools.",
+  "version": 3,
+  "revision": 2,
+  "total_apps": 46
 }
 ```
 
@@ -54,13 +68,11 @@ This project provides a complete, ready-to-use custom UniStore for Nintendo 3DS/
 
 ## Store URL
 
-```
+```text
 https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main/unistore/pinky-store.unistore
 ```
 
 ## QR Code
-
-Scan this QR code to add the store to Universal Updater:
 
 ![Pinky's Store QR Code](pinky-store-qr.png)
 
@@ -68,56 +80,38 @@ Scan this QR code to add the store to Universal Updater:
 
 ## Quick Start
 
-### 1. Add to Universal Updater
+### On the 3DS
 
-1. Open **Universal Updater** on your 3DS
-2. Go to **Settings** → **Select UniStore**
-3. Press **+** → **Enter URL**
-4. Paste the store URL above
-5. Done!
+1. Open **Universal Updater**
+2. Go to **Settings → Select UniStore**
+3. Press **+** → enter the URL above (or scan the QR)
+4. Refresh the store when its `revision` bumps
 
-### 2. Fork and Customize
+### Maintaining the store
 
 ```bash
-# Fork on GitHub, then clone
-git clone https://github.com/YOUR_USERNAME/pinky-unistore.git
-
-# Edit storeInfo in unistore/pinky-store.unistore
-# Add your apps
-# Push to GitHub
+pip install pillow
+python tools/build_store.py      # rebuild store + icons
+python tools/validate_store.py   # structure check
+python tools/check_urls.py 30    # link check
+git commit -am "Update store"
 ```
 
 ---
 
-## Included Applications (59)
+## Included Applications (46)
 
 ### Category Breakdown
 
 | Category | Count |
 |----------|-------|
-| Utilities | 35 |
-| Emulators | 12 |
-| Media | 10 |
-| CFW Tools | 8 |
-| Customization | 3 |
-| Game | 1 |
-| Tools | 1 |
+| utility | 28 entries |
+| emulator | 8 apps |
+| app / media | 10 entries |
+| cfw | 5 entries |
+| customization | 1 app |
 
-### Top Apps by Category
-
-**Utilities (35)**: FBI, Checkpoint, Homebrew Launcher, JKSM, Luma3DS Updater, 3DShell, NXShell, Universal-Updater, FTPD, 3DSController, Cthulhu, hShop, Pretendo, Notepad3DS, 3DSident, Playcoin, Recovery Tool 3DS, QR Web Installer, TIKdevil, tikSweep, TinyFormat, UpdateSuppresser, NotifyMii, Quick Reboot, Pomegranate, 3DS Storefront, Thenaya, FBI Reloaded, SatellaZone
-
-**Emulators (12)**: mGBA, RetroArch, TWiLight Menu++, Snes9x, PicoDrive, DaedalusX64, BlargSNES, GameYob, CHIP-3DS, 3DNES, Vice3DS
-
-**Media (10)**: CTRMusic, Video Player, ctrmus, NinjaCam, LimePlayer3DS, FourthTube, Manga Reader, FourthTube (erievs fork), Nintendo Video Revamped
-
-**CFW Tools (8)**: GodMode9, DSP1, Recovery Tool 3DS, BootNTR Selector, TinyFormat, FirmMux, level256 Installer
-
-**Customization (3)**: Anemone3DS, GYTB, Themely
-
-**Game (1)**: PHBank
-
-**Exclusive (2)**: CTRMusic, Pinky's Homebrew Toolkit
+Full table with versions and install options: [APPS_LIST.md](APPS_LIST.md).
 
 ---
 
@@ -125,40 +119,41 @@ git clone https://github.com/YOUR_USERNAME/pinky-unistore.git
 
 ```
 pinky-unistore/
-├── .github/
-│   └── workflows/
-│       └── validate.yml          # CI validation
+├── .github/workflows/validate.yml
 ├── unistore/
-│   ├── pinky-store.unistore      # Main store (JSON)
-│   └── pinky-store-info.json     # Metadata
+│   ├── pinky-store.unistore
+│   └── pinky-store-info.json
 ├── icons/
-│   └── README.md                 # Icon guide
-├── assets/
-│   └── images/
-│       └── screenshots/
-│           └── README.md         # Screenshot guide
-├── README.md                     # Main docs
-├── SETUP.md                      # Setup guide
-├── CONTRIBUTING.md               # Contribution guide
-├── QUICK_REFERENCE.md            # Quick ref
-├── APPS_LIST.md                  # App catalog (50 apps)
-├── PROJECT_SUMMARY.md            # This file
-├── LICENSE                       # MIT License
-└── .gitignore                    # Git config
+│   ├── pinky-store.t3x
+│   ├── icons/*.png
+│   └── README.md
+├── tools/
+│   ├── build_store.py
+│   ├── validate_store.py
+│   ├── check_urls.py
+│   └── download_urls.txt
+├── assets/images/screenshots/
+├── README.md
+├── APPS_LIST.md
+├── SETUP.md
+├── CONTRIBUTING.md
+├── QUICK_REFERENCE.md
+├── PROJECT_SUMMARY.md
+├── pinky-store-qr.png
+└── LICENSE
 ```
 
 ---
 
 ## Key Features
 
-- ✅ **59 Pre-configured Apps** - Ready to use
-- ✅ **2 Exclusive Apps** - Custom content by pinkythegawd
-- ✅ **7 Categories** - Well organized
-- ✅ **Well Documented** - Comprehensive guides
-- ✅ **GitHub Actions** - Automatic validation
-- ✅ **Proper Credits** - Creator attribution
-- ✅ **Expandable** - Easy to add more apps
-- ✅ **Version Controlled** - Revision tracking
+- ✅ **46 verified apps** — every download URL tested live
+- ✅ **Real icon sheet** — a proper 36-icon `.t3x` is shipped
+- ✅ **Build tooling** — one command regenerates the whole store
+- ✅ **CI validation** — JSON checks + link checks on every push
+- ✅ **Categorized** — utility / emulator / media / cfw
+- ✅ **Expandable** — documented entry format + build script
+- ✅ **Version controlled** — revision tracking for auto-updates
 
 ---
 
@@ -177,46 +172,18 @@ This credit must remain in:
 
 ## License
 
-MIT License - See LICENSE file
+MIT License — see LICENSE file.
 
 Note: Individual homebrew apps retain their original licenses.
 
 ---
 
-## Next Steps
-
-1. **Use the Store**: Add the URL to Universal Updater
-2. **Fork & Customize**: Make it your own
-3. **Add Apps**: Follow CONTRIBUTING.md
-4. **Share**: Let others know about your store
-5. **Contribute**: Submit improvements
-
----
-
-## Support & Resources
-
-- [Universal-Updater Wiki](https://github.com/Universal-Team/Universal-Updater/wiki)
-- [Universal-DB](https://db.universal-team.net/)
-- [3DS Hacks Guide](https://3ds.hacks.guide/)
-- [Universal-Team Discord](https://universal-team.net/discord)
-
----
-
 ## Version History
 
-| Version | Date | Changes |
-|---------|------|---------|
-| 1.0.0 | 2024-03-10 | Initial release with 50 apps |
-
----
-
-## Statistics
-
-- **Total Files**: 15+
-- **Total Apps**: 59
-- **Categories**: 7
-- **Documentation Pages**: 7
-- **Lines of JSON**: ~2000+
+| Version | Revision | Changes |
+|---------|----------|---------|
+| 2.0.0 | 2 | Full rebuild: all links verified, icon sheet added, outdated/dead apps removed, build tooling + CI added |
+| 1.0.0 | 1 | Initial catalog with 59 app entries (most download URLs were unverified and dead) |
 
 ---
 

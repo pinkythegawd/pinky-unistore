@@ -1,2165 +1,2579 @@
 {
-    "storeInfo": {
-        "title": "Pinky's Custom Store",
-        "author": "pinkythegawd (MikePinku)",
-        "description": "A custom Universal Updater store featuring exclusive homebrew, tools, and utilities for Nintendo 3DS/2DS",
-        "file": "pinky-store.unistore",
-        "url": "https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main/unistore/pinky-store.unistore",
-        "infoURL": "https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main/unistore/pinky-store-info.json",
-        "sheetURL": "https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main/icons/pinky-store.t3x",
-        "sheet": "pinky-store.t3x",
-        "bg_index": 0,
-        "bg_sheet": 0,
-        "version": 3,
-        "revision": 1
-    },
-    "storeContent": [
-        {
-            "info": {
-                "title": "FBI",
-                "author": "Steveice10",
-                "description": "Open source title manager for the 3DS. Install CIA files, manage titles, and browse the SD card.",
-                "version": "2.6.1",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 0,
-                "sheet_index": 0,
-                "last_updated": "2023-08-15 at 12:00 (UTC)",
-                "license": "mit",
-                "releasenotes": "Bug fixes and stability improvements"
-            },
-            "Download FBI.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/Steveice10/FBI/releases/download/2.6.1/FBI.cia",
-                    "message": "Downloading FBI.cia...",
-                    "output": "sdmc:/FBI.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/FBI.cia",
-                    "message": "Installing FBI.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/FBI.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download FBI.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/Steveice10/FBI/releases/download/2.6.1/FBI.3dsx",
-                    "message": "Downloading FBI.3dsx...",
-                    "output": "%3DSX%/FBI.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "Checkpoint",
-                "author": "FlagBrew",
-                "description": "Fast and simple save manager for 3DS and DS games. Backup and restore your save files with ease.",
-                "version": "3.8.0",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 1,
-                "sheet_index": 0,
-                "last_updated": "2023-06-20 at 15:30 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Added support for more games, improved UI"
-            },
-            "Download Checkpoint.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/FlagBrew/Checkpoint/releases/download/v3.8.0/Checkpoint.cia",
-                    "message": "Downloading Checkpoint.cia...",
-                    "output": "sdmc:/Checkpoint.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/Checkpoint.cia",
-                    "message": "Installing Checkpoint.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/Checkpoint.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download Checkpoint.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/FlagBrew/Checkpoint/releases/download/v3.8.0/Checkpoint.3dsx",
-                    "message": "Downloading Checkpoint.3dsx...",
-                    "output": "%3DSX%/Checkpoint.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "Homebrew Launcher",
-                "author": "fincs",
-                "description": "The official Homebrew Launcher for 3DS. Launch homebrew applications in a convenient menu.",
-                "version": "2.1.1",
-                "category": ["utility", "emulator"],
-                "console": ["3DS"],
-                "icon_index": 2,
-                "sheet_index": 0,
-                "last_updated": "2022-11-10 at 09:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Stability improvements and bug fixes"
-            },
-            "Download Homebrew Launcher.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/fincs/new-hbmenu/releases/download/v2.1.1/New_3DS_Homebrew_Launcher.cia",
-                    "message": "Downloading Homebrew Launcher.cia...",
-                    "output": "sdmc:/Homebrew_Launcher.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/Homebrew_Launcher.cia",
-                    "message": "Installing Homebrew Launcher.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/Homebrew_Launcher.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "Anemone3DS",
-                "author": "astronautlevel2",
-                "description": "Theme and badge manager for Nintendo 3DS. Install custom themes, splashes, and badges easily.",
-                "version": "2.4.1",
-                "category": ["utility", "customization"],
-                "console": ["3DS"],
-                "icon_index": 3,
-                "sheet_index": 0,
-                "last_updated": "2023-04-05 at 18:45 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Added QR code scanning for themes"
-            },
-            "Download Anemone3DS.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/astronautlevel2/Anemone3DS/releases/download/v2.4.1/Anemone3DS.cia",
-                    "message": "Downloading Anemone3DS.cia...",
-                    "output": "sdmc:/Anemone3DS.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/Anemone3DS.cia",
-                    "message": "Installing Anemone3DS.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/Anemone3DS.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "JKSM",
-                "author": "J-D-K",
-                "description": "JK's Save Manager - A powerful save manager for 3DS games with advanced features.",
-                "version": "3.0.0",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 4,
-                "sheet_index": 0,
-                "last_updated": "2023-01-15 at 10:20 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Complete rewrite with new UI"
-            },
-            "Download JKSM.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/J-D-K/JKSM/releases/download/3.0.0/JKSM.cia",
-                    "message": "Downloading JKSM.cia...",
-                    "output": "sdmc:/JKSM.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/JKSM.cia",
-                    "message": "Installing JKSM.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/JKSM.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download JKSM.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/J-D-K/JKSM/releases/download/3.0.0/JKSM.3dsx",
-                    "message": "Downloading JKSM.3dsx...",
-                    "output": "%3DSX%/JKSM.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "Luma3DS Updater",
-                "author": "KunoichiZ",
-                "description": "Easily update your Luma3DS custom firmware to the latest version directly from your 3DS.",
-                "version": "2.5.0",
-                "category": ["utility", "cfw"],
-                "console": ["3DS"],
-                "icon_index": 5,
-                "sheet_index": 0,
-                "last_updated": "2023-07-22 at 14:10 (UTC)",
-                "license": "mit",
-                "releasenotes": "Support for latest Luma3DS versions"
-            },
-            "Download Luma3DS Updater.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/KunoichiZ/lumaupdate/releases/download/v2.5.0/lumaupdater.cia",
-                    "message": "Downloading Luma3DS Updater.cia...",
-                    "output": "sdmc:/lumaupdater.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/lumaupdater.cia",
-                    "message": "Installing Luma3DS Updater.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/lumaupdater.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "3DShell",
-                "author": "joel16",
-                "description": "Multi-purpose file manager for Nintendo 3DS with image viewer, audio player, and more.",
-                "version": "4.4.1",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 6,
-                "sheet_index": 0,
-                "last_updated": "2023-03-12 at 16:30 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Improved file operations and UI enhancements"
-            },
-            "Download 3DShell.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/joel16/3DShell/releases/download/v4.4.1/3DShell.cia",
-                    "message": "Downloading 3DShell.cia...",
-                    "output": "sdmc:/3DShell.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/3DShell.cia",
-                    "message": "Installing 3DShell.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/3DShell.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "GodMode9",
-                "author": "d0k3",
-                "description": "Ultimate file browser and cartridge manager for 3DS. Dump games, manage files, and more.",
-                "version": "2.1.1",
-                "category": ["utility", "cfw"],
-                "console": ["3DS"],
-                "icon_index": 7,
-                "sheet_index": 0,
-                "last_updated": "2023-09-01 at 11:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Bug fixes and improvements"
-            },
-            "Download GodMode9.firm": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/d0k3/GodMode9/releases/download/v2.1.1/GodMode9-v2.1.1-20230901071159.zip",
-                    "message": "Downloading GodMode9...",
-                    "output": "sdmc:/GodMode9.zip"
-                },
-                {
-                    "type": "extractFile",
-                    "file": "sdmc:/GodMode9.zip",
-                    "input": "GodMode9.firm",
-                    "output": "sdmc:/luma/payloads/GodMode9.firm",
-                    "message": "Extracting GodMode9.firm..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/GodMode9.zip",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "CTRMusic",
-                "author": "pinkythegawd",
-                "description": "Exclusive: A custom music player for 3DS with playlist support and visualizations. Created by pinkythegawd.",
-                "version": "1.0.0",
-                "category": ["utility", "media"],
-                "console": ["3DS"],
-                "icon_index": 8,
-                "sheet_index": 0,
-                "last_updated": "2024-01-10 at 08:00 (UTC)",
-                "license": "mit",
-                "releasenotes": "Initial release - Custom exclusive by pinkythegawd"
-            },
-            "Download CTRMusic.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/pinkythegawd/CTRMusic/releases/download/v1.0.0/CTRMusic.cia",
-                    "message": "Downloading CTRMusic.cia...",
-                    "output": "sdmc:/CTRMusic.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/CTRMusic.cia",
-                    "message": "Installing CTRMusic.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/CTRMusic.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "Pinky's Homebrew Toolkit",
-                "author": "pinkythegawd",
-                "description": "Exclusive: A collection of useful homebrew tools and utilities compiled by pinkythegawd. Includes system info, battery tools, and more.",
-                "version": "2.1.0",
-                "category": ["utility", "tools"],
-                "console": ["3DS"],
-                "icon_index": 9,
-                "sheet_index": 0,
-                "last_updated": "2024-02-15 at 20:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Added new system monitoring features"
-            },
-            "Download Homebrew Toolkit.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/pinkythegawd/homebrew-toolkit/releases/download/v2.1.0/HomebrewToolkit.cia",
-                    "message": "Downloading Homebrew Toolkit.cia...",
-                    "output": "sdmc:/HomebrewToolkit.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/HomebrewToolkit.cia",
-                    "message": "Installing Homebrew Toolkit.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/HomebrewToolkit.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download Homebrew Toolkit.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/pinkythegawd/homebrew-toolkit/releases/download/v2.1.0/HomebrewToolkit.3dsx",
-                    "message": "Downloading Homebrew Toolkit.3dsx...",
-                    "output": "%3DSX%/HomebrewToolkit.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "mGBA",
-                "author": "endrift",
-                "description": "Fast and accurate Game Boy Advance emulator for 3DS. Play your favorite GBA games on the go.",
-                "version": "0.10.2",
-                "category": ["emulator"],
-                "console": ["3DS"],
-                "icon_index": 10,
-                "sheet_index": 0,
-                "last_updated": "2023-11-08 at 13:45 (UTC)",
-                "license": "mpl-2.0",
-                "releasenotes": "Improved emulation accuracy and performance"
-            },
-            "Download mGBA.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/mgba-emu/mgba/releases/download/0.10.2/mgba-0.10.2-3ds.cia",
-                    "message": "Downloading mGBA.cia...",
-                    "output": "sdmc:/mGBA.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/mGBA.cia",
-                    "message": "Installing mGBA.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/mGBA.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download mGBA.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/mgba-emu/mgba/releases/download/0.10.2/mgba-0.10.2-3ds.3dsx",
-                    "message": "Downloading mGBA.3dsx...",
-                    "output": "%3DSX%/mGBA.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "RetroArch",
-                "author": "libretro",
-                "description": "Multi-system emulator frontend supporting dozens of classic gaming consoles.",
-                "version": "1.16.0",
-                "category": ["emulator"],
-                "console": ["3DS"],
-                "icon_index": 11,
-                "sheet_index": 0,
-                "last_updated": "2023-10-01 at 09:30 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Updated cores and performance improvements"
-            },
-            "Download RetroArch.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://buildbot.libretro.com/stable/1.16.0/nintendo/3ds/RetroArch_3ds.cia",
-                    "message": "Downloading RetroArch.cia...",
-                    "output": "sdmc:/RetroArch.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/RetroArch.cia",
-                    "message": "Installing RetroArch.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/RetroArch.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "TWiLight Menu++",
-                "author": "DS-Homebrew",
-                "description": "All-in-one menu for DS(i) games on 3DS. Play DS games with enhanced features and customization.",
-                "version": "26.6.0",
-                "category": ["emulator", "utility"],
-                "console": ["3DS", "DS"],
-                "icon_index": 12,
-                "sheet_index": 0,
-                "last_updated": "2024-01-05 at 17:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Bug fixes and new theme options"
-            },
-            "Download TWiLight Menu++.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/DS-Homebrew/TWiLightMenu/releases/download/v26.6.0/TWiLight_Menu++_3DS.cia",
-                    "message": "Downloading TWiLight Menu++.cia...",
-                    "output": "sdmc:/TWiLight_Menu++.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/TWiLight_Menu++.cia",
-                    "message": "Installing TWiLight Menu++.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/TWiLight_Menu++.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "NXShell",
-                "author": "joel16",
-                "description": "A modern file manager for Nintendo 3DS with a clean interface and powerful features.",
-                "version": "3.2.0",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 13,
-                "sheet_index": 0,
-                "last_updated": "2023-08-20 at 14:15 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "UI improvements and bug fixes"
-            },
-            "Download NXShell.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/joel16/NXShell/releases/download/v3.2.0/NXShell.cia",
-                    "message": "Downloading NXShell.cia...",
-                    "output": "sdmc:/NXShell.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/NXShell.cia",
-                    "message": "Installing NXShell.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/NXShell.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "Universal-Updater",
-                "author": "Universal-Team",
-                "description": "The app you're using right now! An easy-to-use homebrew app store for Nintendo 3DS.",
-                "version": "3.3.1",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 14,
-                "sheet_index": 0,
-                "last_updated": "2023-12-20 at 10:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Bug fixes and UI improvements"
-            },
-            "Download Universal-Updater.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/Universal-Team/Universal-Updater/releases/download/v3.3.1/Universal-Updater.cia",
-                    "message": "Downloading Universal-Updater.cia...",
-                    "output": "sdmc:/Universal-Updater.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/Universal-Updater.cia",
-                    "message": "Installing Universal-Updater.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/Universal-Updater.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download Universal-Updater.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/Universal-Team/Universal-Updater/releases/download/v3.3.1/Universal-Updater.3dsx",
-                    "message": "Downloading Universal-Updater.3dsx...",
-                    "output": "%3DSX%/Universal-Updater.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "FTPD",
-                "author": "mtheall",
-                "description": "FTP server for Nintendo 3DS. Access your SD card wirelessly from your PC or phone.",
-                "version": "3.1.0",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 15,
-                "sheet_index": 0,
-                "last_updated": "2023-05-10 at 11:30 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Improved stability and transfer speeds"
-            },
-            "Download FTPD.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/mtheall/ftpd/releases/download/v3.1.0/ftpd.cia",
-                    "message": "Downloading FTPD.cia...",
-                    "output": "sdmc:/ftpd.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/ftpd.cia",
-                    "message": "Installing FTPD.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/ftpd.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download FTPD.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/mtheall/ftpd/releases/download/v3.1.0/ftpd.3dsx",
-                    "message": "Downloading FTPD.3dsx...",
-                    "output": "%3DSX%/ftpd.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "GYTB",
-                "author": "MrCheeze",
-                "description": "Create and install custom badges for your 3DS Home Menu without official Nintendo services.",
-                "version": "1.5.0",
-                "category": ["utility", "customization"],
-                "console": ["3DS"],
-                "icon_index": 16,
-                "sheet_index": 0,
-                "last_updated": "2022-08-15 at 14:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Support for more badge formats"
-            },
-            "Download GYTB.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/MrCheeze/GYTB/releases/download/1.5.0/GYTB.cia",
-                    "message": "Downloading GYTB.cia...",
-                    "output": "sdmc:/GYTB.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/GYTB.cia",
-                    "message": "Installing GYTB.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/GYTB.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "3DSController",
-                "author": "CTurt",
-                "description": "Use your Nintendo 3DS as a game controller for your Windows PC. Supports keyboard, mouse, and gamepad input.",
-                "version": "0.5.0",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 17,
-                "sheet_index": 0,
-                "last_updated": "2021-06-20 at 10:00 (UTC)",
-                "license": "mit",
-                "releasenotes": "Improved input latency and new button mappings"
-            },
-            "Download 3DSController.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/CTurt/3DSController/releases/download/0.5/3DSController.3dsx",
-                    "message": "Downloading 3DSController.3dsx...",
-                    "output": "%3DSX%/3DSController.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "Cthulhu",
-                "author": "Ryuzaki_MrL",
-                "description": "Manage play time history, step history, and cached icon data on your 3DS.",
-                "version": "1.4.0",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 18,
-                "sheet_index": 0,
-                "last_updated": "2023-02-28 at 16:45 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Added batch editing features"
-            },
-            "Download Cthulhu.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/Ryuzaki-MrL/Cthulhu/releases/download/1.4.0/Cthulhu.cia",
-                    "message": "Downloading Cthulhu.cia...",
-                    "output": "sdmc:/Cthulhu.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/Cthulhu.cia",
-                    "message": "Installing Cthulhu.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/Cthulhu.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "DSP1",
-                "author": "zoogie",
-                "description": "Dump the DSP firmware required for homebrew audio. Essential for many homebrew applications with sound.",
-                "version": "1.0.0",
-                "category": ["utility", "cfw"],
-                "console": ["3DS"],
-                "icon_index": 19,
-                "sheet_index": 0,
-                "last_updated": "2018-12-01 at 09:00 (UTC)",
-                "license": "mit",
-                "releasenotes": "Initial release - DSP firmware dumper"
-            },
-            "Download DSP1.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/zoogie/DSP1/releases/download/v1.0/DSP1.cia",
-                    "message": "Downloading DSP1.cia...",
-                    "output": "sdmc:/DSP1.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/DSP1.cia",
-                    "message": "Installing DSP1.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/DSP1.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "hShop (3hs)",
-                "author": "hShop Team",
-                "description": "Alternative eShop client for 3DS. Access digital content and updates directly on your console.",
-                "version": "3.2.1",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 20,
-                "sheet_index": 0,
-                "last_updated": "2024-01-20 at 12:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Improved download speeds and UI updates"
-            },
-            "Download hShop.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/hShop-team/3hs/releases/download/v3.2.1/3hs.cia",
-                    "message": "Downloading hShop.cia...",
-                    "output": "sdmc:/3hs.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/3hs.cia",
-                    "message": "Installing hShop.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/3hs.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "Pretendo (Nimbus)",
-                "author": "Pretendo Network",
-                "description": "Open-source Nintendo Network replacement. Play your favorite games online after the official shutdown.",
-                "version": "1.1.0",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 21,
-                "sheet_index": 0,
-                "last_updated": "2024-02-01 at 15:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Improved online connectivity and stability"
-            },
-            "Download Pretendo.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/PretendoNetwork/Nimbus/releases/download/v1.1.0/Nimbus.cia",
-                    "message": "Downloading Pretendo.cia...",
-                    "output": "sdmc:/Nimbus.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/Nimbus.cia",
-                    "message": "Installing Pretendo.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/Nimbus.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "Snes9x for 3DS",
-                "author": "bubble2k16",
-                "description": "Super Nintendo emulator for Nintendo 3DS. Play classic SNES games with good compatibility.",
-                "version": "1.51",
-                "category": ["emulator"],
-                "console": ["3DS"],
-                "icon_index": 22,
-                "sheet_index": 0,
-                "last_updated": "2022-09-15 at 11:00 (UTC)",
-                "license": "gpl-2.0",
-                "releasenotes": "Performance improvements for New 3DS"
-            },
-            "Download Snes9x.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/bubble2k16/snes9x_3ds/releases/download/v1.51/snes9x_3ds.cia",
-                    "message": "Downloading Snes9x.cia...",
-                    "output": "sdmc:/snes9x_3ds.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/snes9x_3ds.cia",
-                    "message": "Installing Snes9x.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/snes9x_3ds.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download Snes9x.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/bubble2k16/snes9x_3ds/releases/download/v1.51/snes9x_3ds.3dsx",
-                    "message": "Downloading Snes9x.3dsx...",
-                    "output": "%3DSX%/snes9x_3ds.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "PicoDrive for 3DS",
-                "author": "bubble2k16",
-                "description": "Sega Master System, Genesis/Mega Drive, and Sega CD emulator for 3DS.",
-                "version": "0.94",
-                "category": ["emulator"],
-                "console": ["3DS"],
-                "icon_index": 23,
-                "sheet_index": 0,
-                "last_updated": "2022-07-10 at 10:30 (UTC)",
-                "license": "bsd",
-                "releasenotes": "Improved Sega CD emulation"
-            },
-            "Download PicoDrive.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/bubble2k16/picodrive_3ds/releases/download/v0.94/PicoDrive_3DS.cia",
-                    "message": "Downloading PicoDrive.cia...",
-                    "output": "sdmc:/PicoDrive_3DS.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/PicoDrive_3DS.cia",
-                    "message": "Installing PicoDrive.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/PicoDrive_3DS.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "DaedalusX64",
-                "author": "MasterFeizz",
-                "description": "Nintendo 64 emulator for 3DS. Play N64 games on your handheld (New 3DS recommended).",
-                "version": "0.2.0",
-                "category": ["emulator"],
-                "console": ["3DS"],
-                "icon_index": 24,
-                "sheet_index": 0,
-                "last_updated": "2023-04-20 at 13:00 (UTC)",
-                "license": "gpl-2.0",
-                "releasenotes": "Improved compatibility and performance"
-            },
-            "Download DaedalusX64.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/MasterFeizz/DaedalusX64-3DS/releases/download/v0.2.0/DaedalusX64.cia",
-                    "message": "Downloading DaedalusX64.cia...",
-                    "output": "sdmc:/DaedalusX64.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/DaedalusX64.cia",
-                    "message": "Installing DaedalusX64.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/DaedalusX64.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download DaedalusX64.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/MasterFeizz/DaedalusX64-3DS/releases/download/v0.2.0/DaedalusX64.3dsx",
-                    "message": "Downloading DaedalusX64.3dsx...",
-                    "output": "%3DSX%/DaedalusX64.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "Video Player for 3DS",
-                "author": "Core 2 Extreme",
-                "description": "Play MP4 videos on your Nintendo 3DS. Supports various video formats and resolutions.",
-                "version": "1.6.0",
-                "category": ["media"],
-                "console": ["3DS"],
-                "icon_index": 25,
-                "sheet_index": 0,
-                "last_updated": "2023-12-15 at 11:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Added subtitle support and performance improvements"
-            },
-            "Download Video Player.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/Core-2-Extreme/Video_player_for_3DS/releases/download/v1.6.0/Video_player_for_3DS.cia",
-                    "message": "Downloading Video Player.cia...",
-                    "output": "sdmc:/Video_player_for_3DS.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/Video_player_for_3DS.cia",
-                    "message": "Installing Video Player.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/Video_player_for_3DS.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "ctrmus",
-                "author": "Mahyar Koshkouei",
-                "description": "Lightweight music player for Nintendo 3DS. Play your favorite music files on the go.",
-                "version": "0.5.3",
-                "category": ["media"],
-                "console": ["3DS"],
-                "icon_index": 26,
-                "sheet_index": 0,
-                "last_updated": "2023-08-01 at 14:30 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Added FLAC support and playlist improvements"
-            },
-            "Download ctrmus.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/MahyarKoshkouei/ctrmus/releases/download/v0.5.3/ctrmus.cia",
-                    "message": "Downloading ctrmus.cia...",
-                    "output": "sdmc:/ctrmus.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/ctrmus.cia",
-                    "message": "Installing ctrmus.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/ctrmus.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download ctrmus.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/MahyarKoshkouei/ctrmus/releases/download/v0.5.3/ctrmus.3dsx",
-                    "message": "Downloading ctrmus.3dsx...",
-                    "output": "%3DSX%/ctrmus.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "Notepad3DS",
-                "author": "Maeve",
-                "description": "Simple text editor for Nintendo 3DS. Create and edit text files directly on your console.",
-                "version": "1.1.2",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 27,
-                "sheet_index": 0,
-                "last_updated": "2016-08-20 at 10:00 (UTC)",
-                "license": "mit",
-                "releasenotes": "Bug fixes for text rendering"
-            },
-            "Download Notepad3DS.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/maeve-oake/Notepad3DS/releases/download/1.1.2/Notepad3DS.cia",
-                    "message": "Downloading Notepad3DS.cia...",
-                    "output": "sdmc:/Notepad3DS.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/Notepad3DS.cia",
-                    "message": "Installing Notepad3DS.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/Notepad3DS.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download Notepad3DS.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/maeve-oake/Notepad3DS/releases/download/1.1.2/Notepad3DS.3dsx",
-                    "message": "Downloading Notepad3DS.3dsx...",
-                    "output": "%3DSX%/Notepad3DS.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "3DSident",
-                "author": "joel16",
-                "description": "Display detailed system information about your Nintendo 3DS. View firmware, hardware details, and more.",
-                "version": "0.9.0",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 28,
-                "sheet_index": 0,
-                "last_updated": "2023-01-10 at 12:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Added more system details and improved UI"
-            },
-            "Download 3DSident.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/joel16/3DSident/releases/download/0.9.0/3DSident.cia",
-                    "message": "Downloading 3DSident.cia...",
-                    "output": "sdmc:/3DSident.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/3DSident.cia",
-                    "message": "Installing 3DSident.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/3DSident.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download 3DSident.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/joel16/3DSident/releases/download/0.9.0/3DSident.3dsx",
-                    "message": "Downloading 3DSident.3dsx...",
-                    "output": "%3DSX%/3DSident.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "Playcoin",
-                "author": "MrCheeze",
-                "description": "Modify your 3DS Play Coin count. Set any amount of coins for StreetPass games and features.",
-                "version": "2.0.0",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 29,
-                "sheet_index": 0,
-                "last_updated": "2020-03-15 at 09:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Updated for latest system versions"
-            },
-            "Download Playcoin.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/MrCheeze/Playcoin/releases/download/2.0.0/Playcoin.cia",
-                    "message": "Downloading Playcoin.cia...",
-                    "output": "sdmc:/Playcoin.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/Playcoin.cia",
-                    "message": "Installing Playcoin.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/Playcoin.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download Playcoin.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/MrCheeze/Playcoin/releases/download/2.0.0/Playcoin.3dsx",
-                    "message": "Downloading Playcoin.3dsx...",
-                    "output": "%3DSX%/Playcoin.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "Recovery Tool 3DS",
-                "author": "joel16",
-                "description": "Backup, restore, and manage sensitive NAND data. Dump and restore LocalFriendCodeSeed, SecureInfo, movable.sed, and more.",
-                "version": "1.4.0",
-                "category": ["utility", "cfw"],
-                "console": ["3DS"],
-                "icon_index": 30,
-                "sheet_index": 0,
-                "last_updated": "2023-10-15 at 14:30 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Added SecureInfo dump from memory and improved UI"
-            },
-            "Download Recovery Tool.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/joel16/3DS-Recovery-Tool/releases/download/v1.4/Recovery_Tool.cia",
-                    "message": "Downloading Recovery Tool.cia...",
-                    "output": "sdmc:/Recovery_Tool.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/Recovery_Tool.cia",
-                    "message": "Installing Recovery Tool.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/Recovery_Tool.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download Recovery Tool.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/joel16/3DS-Recovery-Tool/releases/download/v1.4/Recovery_Tool.3dsx",
-                    "message": "Downloading Recovery Tool.3dsx...",
-                    "output": "%3DSX%/Recovery_Tool.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "QR Web Installer",
-                "author": "ksanislo",
-                "description": "Scan QR codes to install CIA files directly from URLs. Quick and easy installation from QR codes.",
-                "version": "1.0.0",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 31,
-                "sheet_index": 0,
-                "last_updated": "2017-05-20 at 10:00 (UTC)",
-                "license": "mit",
-                "releasenotes": "Initial release - QR code CIA installer"
-            },
-            "Download QR Web Installer.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/ksanislo/qrwebinstaller/releases/download/1.0/qrwebinstaller.cia",
-                    "message": "Downloading QR Web Installer.cia...",
-                    "output": "sdmc:/qrwebinstaller.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/qrwebinstaller.cia",
-                    "message": "Installing QR Web Installer.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/qrwebinstaller.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "BootNTR Selector",
-                "author": "Nanquitas",
-                "description": "Launch NTR CFW with ease. Select different NTR versions and enjoy enhanced features for your 3DS.",
-                "version": "2.13.0",
-                "category": ["utility", "cfw"],
-                "console": ["3DS"],
-                "icon_index": 32,
-                "sheet_index": 0,
-                "last_updated": "2023-08-10 at 12:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Updated for latest system versions and improved stability"
-            },
-            "Download BootNTR Selector.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/Nanquitas/BootNTR/releases/download/v2.13/BootNTRSelector.cia",
-                    "message": "Downloading BootNTR Selector.cia...",
-                    "output": "sdmc:/BootNTRSelector.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/BootNTRSelector.cia",
-                    "message": "Installing BootNTR Selector.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/BootNTRSelector.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "Themely",
-                "author": "erman1337",
-                "description": "Modern theme manager for Nintendo 3DS. Install and manage custom themes with a beautiful interface.",
-                "version": "1.2.0",
-                "category": ["utility", "customization"],
-                "console": ["3DS"],
-                "icon_index": 33,
-                "sheet_index": 0,
-                "last_updated": "2023-06-15 at 11:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Added preview support and improved theme installation"
-            },
-            "Download Themely.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/erman1337/Themely/releases/download/v1.2.0/Themely.cia",
-                    "message": "Downloading Themely.cia...",
-                    "output": "sdmc:/Themely.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/Themely.cia",
-                    "message": "Installing Themely.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/Themely.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "TIKdevil",
-                "author": "Kyraminol",
-                "description": "Batch ticket installer for 3DS. Install multiple tickets at once from various sources.",
-                "version": "1.0.0",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 34,
-                "sheet_index": 0,
-                "last_updated": "2017-08-01 at 09:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Initial release - Batch ticket installer"
-            },
-            "Download TIKdevil.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/Kyraminol/TIKdevil/releases/download/1.0/TIKdevil.cia",
-                    "message": "Downloading TIKdevil.cia...",
-                    "output": "sdmc:/TIKdevil.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/TIKdevil.cia",
-                    "message": "Installing TIKdevil.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/TIKdevil.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "tikSweep",
-                "author": "DanTheMan827",
-                "description": "Remove unused tickets from your 3DS system. Clean up tickets that are no longer needed.",
-                "version": "1.0.0",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 35,
-                "sheet_index": 0,
-                "last_updated": "2017-09-10 at 10:00 (UTC)",
-                "license": "mit",
-                "releasenotes": "Initial release - Ticket cleanup tool"
-            },
-            "Download tikSweep.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/DanTheMan827/tikSweep/releases/download/1.0/tikSweep.cia",
-                    "message": "Downloading tikSweep.cia...",
-                    "output": "sdmc:/tikSweep.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/tikSweep.cia",
-                    "message": "Installing tikSweep.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/tikSweep.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "TinyFormat",
-                "author": "javimadgit",
-                "description": "Quickly format your 3DS system memory without wiping SD card contents. Useful for system resets.",
-                "version": "1.0.0",
-                "category": ["utility", "cfw"],
-                "console": ["3DS"],
-                "icon_index": 36,
-                "sheet_index": 0,
-                "last_updated": "2016-12-01 at 08:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Initial release - System memory formatter"
-            },
-            "Download TinyFormat.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/javimadgit/TinyFormat/releases/download/1.0/TinyFormat.cia",
-                    "message": "Downloading TinyFormat.cia...",
-                    "output": "sdmc:/TinyFormat.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/TinyFormat.cia",
-                    "message": "Installing TinyFormat.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/TinyFormat.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "UpdateSuppresser",
-                "author": "Giantblargg",
-                "description": "Remove the system update nag from your 3DS. Stop annoying update notifications.",
-                "version": "1.0.0",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 37,
-                "sheet_index": 0,
-                "last_updated": "2017-03-20 at 11:00 (UTC)",
-                "license": "mit",
-                "releasenotes": "Initial release - Update nag remover"
-            },
-            "Download UpdateSuppresser.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/Giantblargg/UpdateSuppresser/releases/download/1.0/UpdateSuppresser.cia",
-                    "message": "Downloading UpdateSuppresser.cia...",
-                    "output": "sdmc:/UpdateSuppresser.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/UpdateSuppresser.cia",
-                    "message": "Installing UpdateSuppresser.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/UpdateSuppresser.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "NotifyMii",
-                "author": "Ryuzaki_MrL",
-                "description": "Homebrew notification manager for 3DS. View and manage system notifications.",
-                "version": "1.2.0",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 38,
-                "sheet_index": 0,
-                "last_updated": "2018-06-10 at 14:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Added notification filtering and improved UI"
-            },
-            "Download NotifyMii.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/Ryuzaki-MrL/NotifyMii/releases/download/1.2/NotifyMii.cia",
-                    "message": "Downloading NotifyMii.cia...",
-                    "output": "sdmc:/NotifyMii.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/NotifyMii.cia",
-                    "message": "Installing NotifyMii.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/NotifyMii.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "Quick Reboot",
-                "author": "AlbertoSONIC",
-                "description": "Quickly reboot your Nintendo 3DS console. Simple and fast reboot utility.",
-                "version": "1.0.0",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 39,
-                "sheet_index": 0,
-                "last_updated": "2016-08-15 at 10:00 (UTC)",
-                "license": "mit",
-                "releasenotes": "Initial release - Quick reboot utility"
-            },
-            "Download Quick Reboot.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/AlbertoSONIC/Quick-Reboot/releases/download/1.0/QuickReboot.cia",
-                    "message": "Downloading Quick Reboot.cia...",
-                    "output": "sdmc:/QuickReboot.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/QuickReboot.cia",
-                    "message": "Installing Quick Reboot.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/QuickReboot.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download Quick Reboot.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/AlbertoSONIC/Quick-Reboot/releases/download/1.0/QuickReboot.3dsx",
-                    "message": "Downloading Quick Reboot.3dsx...",
-                    "output": "%3DSX%/QuickReboot.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "NinjaCam",
-                "author": "Rinnegatamante",
-                "description": "Take photos without the shutter sound. Silent camera for discreet photography.",
-                "version": "1.0.0",
-                "category": ["utility", "media"],
-                "console": ["3DS"],
-                "icon_index": 40,
-                "sheet_index": 0,
-                "last_updated": "2016-05-20 at 09:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Initial release - Silent camera app"
-            },
-            "Download NinjaCam.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/Rinnegatamante/NinjaCam/releases/download/1.0/NinjaCam.cia",
-                    "message": "Downloading NinjaCam.cia...",
-                    "output": "sdmc:/NinjaCam.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/NinjaCam.cia",
-                    "message": "Installing NinjaCam.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/NinjaCam.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download NinjaCam.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/Rinnegatamante/NinjaCam/releases/download/1.0/NinjaCam.3dsx",
-                    "message": "Downloading NinjaCam.3dsx...",
-                    "output": "%3DSX%/NinjaCam.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "PHBank",
-                "author": "Gocario",
-                "description": "Pokemon Homebrew Bank for 3DS. Manage and store your Pokemon save data.",
-                "version": "1.0.0",
-                "category": ["utility", "game"],
-                "console": ["3DS"],
-                "icon_index": 41,
-                "sheet_index": 0,
-                "last_updated": "2017-02-28 at 12:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Initial release - Pokemon bank alternative"
-            },
-            "Download PHBank.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/Gocario/PHBank/releases/download/1.0/PHBank.cia",
-                    "message": "Downloading PHBank.cia...",
-                    "output": "sdmc:/PHBank.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/PHBank.cia",
-                    "message": "Installing PHBank.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/PHBank.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download PHBank.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/Gocario/PHBank/releases/download/1.0/PHBank.3dsx",
-                    "message": "Downloading PHBank.3dsx...",
-                    "output": "%3DSX%/PHBank.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "BlargSNES",
-                "author": "DiscostewSM",
-                "description": "Super Nintendo emulator for Nintendo 3DS. Alternative SNES emulator with good compatibility.",
-                "version": "1.4.0",
-                "category": ["emulator"],
-                "console": ["3DS"],
-                "icon_index": 42,
-                "sheet_index": 0,
-                "last_updated": "2016-11-15 at 10:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Improved compatibility and added cheat support"
-            },
-            "Download BlargSNES.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/DiscostewSM/blargSnes/releases/download/1.4/blargSnes.cia",
-                    "message": "Downloading BlargSNES.cia...",
-                    "output": "sdmc:/blargSnes.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/blargSnes.cia",
-                    "message": "Installing BlargSNES.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/blargSnes.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download BlargSNES.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/DiscostewSM/blargSnes/releases/download/1.4/blargSnes.3dsx",
-                    "message": "Downloading BlargSNES.3dsx...",
-                    "output": "%3DSX%/blargSnes.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "GameYob",
-                "author": "Drenn",
-                "description": "Game Boy and Game Boy Color emulator for 3DS. Play classic GB/GBC games with excellent compatibility.",
-                "version": "0.5.2",
-                "category": ["emulator"],
-                "console": ["3DS"],
-                "icon_index": 43,
-                "sheet_index": 0,
-                "last_updated": "2015-12-20 at 11:00 (UTC)",
-                "license": "gpl-2.0",
-                "releasenotes": "Added Super Game Boy support and improved accuracy"
-            },
-            "Download GameYob.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/Drenn1/GameYob/releases/download/0.5.2/GameYob.cia",
-                    "message": "Downloading GameYob.cia...",
-                    "output": "sdmc:/GameYob.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/GameYob.cia",
-                    "message": "Installing GameYob.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/GameYob.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download GameYob.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/Drenn1/GameYob/releases/download/0.5.2/GameYob.3dsx",
-                    "message": "Downloading GameYob.3dsx...",
-                    "output": "%3DSX%/GameYob.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "CHIP-3DS",
-                "author": "xerpi",
-                "description": "CHIP-8 emulator for Nintendo 3DS. Play classic CHIP-8 games and programs.",
-                "version": "1.0.0",
-                "category": ["emulator"],
-                "console": ["3DS"],
-                "icon_index": 44,
-                "sheet_index": 0,
-                "last_updated": "2015-08-10 at 09:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Initial release - CHIP-8 emulator"
-            },
-            "Download CHIP-3DS.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/xerpi/CHIP-3DS/releases/download/1.0/CHIP-3DS.3dsx",
-                    "message": "Downloading CHIP-3DS.3dsx...",
-                    "output": "%3DSX%/CHIP-3DS.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "3DNES",
-                "author": "St4rk",
-                "description": "NES emulator for Nintendo 3DS with 3D effects. Play NES games with added depth.",
-                "version": "0.2.0",
-                "category": ["emulator"],
-                "console": ["3DS"],
-                "icon_index": 45,
-                "sheet_index": 0,
-                "last_updated": "2016-09-01 at 10:00 (UTC)",
-                "license": "mit",
-                "releasenotes": "Added more mappers and improved 3D effects"
-            },
-            "Download 3DNES.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/St4rk/3DNES/releases/download/0.2/3DNES.cia",
-                    "message": "Downloading 3DNES.cia...",
-                    "output": "sdmc:/3DNES.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/3DNES.cia",
-                    "message": "Installing 3DNES.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/3DNES.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download 3DNES.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/St4rk/3DNES/releases/download/0.2/3DNES.3dsx",
-                    "message": "Downloading 3DNES.3dsx...",
-                    "output": "%3DSX%/3DNES.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "LimePlayer3DS",
-                "author": "Oreo639",
-                "description": "Lightweight music player for Nintendo 3DS. Supports multiple audio formats with a clean interface.",
-                "version": "1.0.0",
-                "category": ["media"],
-                "console": ["3DS"],
-                "icon_index": 46,
-                "sheet_index": 0,
-                "last_updated": "2022-06-15 at 12:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Initial release - Lightweight music player"
-            },
-            "Download LimePlayer3DS.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/Oreo639/LimePlayer3DS/releases/download/1.0/LimePlayer3DS.cia",
-                    "message": "Downloading LimePlayer3DS.cia...",
-                    "output": "sdmc:/LimePlayer3DS.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/LimePlayer3DS.cia",
-                    "message": "Installing LimePlayer3DS.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/LimePlayer3DS.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download LimePlayer3DS.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/Oreo639/LimePlayer3DS/releases/download/1.0/LimePlayer3DS.3dsx",
-                    "message": "Downloading LimePlayer3DS.3dsx...",
-                    "output": "%3DSX%/LimePlayer3DS.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "FourthTube",
-                "author": "Core 2 Extreme",
-                "description": "YouTube client for Nintendo 3DS. Watch YouTube videos directly on your console.",
-                "version": "1.4.0",
-                "category": ["media"],
-                "console": ["3DS"],
-                "icon_index": 47,
-                "sheet_index": 0,
-                "last_updated": "2023-11-20 at 14:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Improved video playback and added search features"
-            },
-            "Download FourthTube.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/Core-2-Extreme/FourthTube/releases/download/v1.4/FourthTube.cia",
-                    "message": "Downloading FourthTube.cia...",
-                    "output": "sdmc:/FourthTube.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/FourthTube.cia",
-                    "message": "Installing FourthTube.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/FourthTube.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "Manga Reader",
-                "author": "bartus",
-                "description": "Read manga on your Nintendo 3DS. Supports popular manga sources with offline reading.",
-                "version": "0.5.0",
-                "category": ["media"],
-                "console": ["3DS"],
-                "icon_index": 48,
-                "sheet_index": 0,
-                "last_updated": "2021-08-15 at 11:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Added more sources and improved image rendering"
-            },
-            "Download Manga Reader.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/bartus/manga-reader-3ds/releases/download/0.5/MangaReader.cia",
-                    "message": "Downloading Manga Reader.cia...",
-                    "output": "sdmc:/MangaReader.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/MangaReader.cia",
-                    "message": "Installing Manga Reader.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/MangaReader.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download Manga Reader.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/bartus/manga-reader-3ds/releases/download/0.5/MangaReader.3dsx",
-                    "message": "Downloading Manga Reader.3dsx...",
-                    "output": "%3DSX%/MangaReader.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "Vice3DS",
-                "author": "rsn8887",
-                "description": "Commodore 64 emulator for Nintendo 3DS. Play classic C64 games and demos.",
-                "version": "3.4.0",
-                "category": ["emulator"],
-                "console": ["3DS"],
-                "icon_index": 49,
-                "sheet_index": 0,
-                "last_updated": "2020-05-20 at 10:00 (UTC)",
-                "license": "gpl-2.0",
-                "releasenotes": "Improved performance and added more disk drive options"
-            },
-            "Download Vice3DS.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/rsn8887/vice-3ds/releases/download/3.4/Vice3DS.cia",
-                    "message": "Downloading Vice3DS.cia...",
-                    "output": "sdmc:/Vice3DS.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/Vice3DS.cia",
-                    "message": "Installing Vice3DS.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/Vice3DS.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download Vice3DS.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/rsn8887/vice-3ds/releases/download/3.4/Vice3DS.3dsx",
-                    "message": "Downloading Vice3DS.3dsx...",
-                    "output": "%3DSX%/Vice3DS.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "Pomegranate",
-                "author": "sheepy0125",
-                "description": "A modern, fast, and lightweight 3DS homebrew browser and installer. Browse and install homebrew with ease.",
-                "version": "1.0.0",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 50,
-                "sheet_index": 0,
-                "last_updated": "2024-01-15 at 12:00 (UTC)",
-                "license": "mit",
-                "releasenotes": "Initial release - Modern homebrew browser"
-            },
-            "Download Pomegranate.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/sheepy0125/pomegranate/releases/download/v1.0.0/Pomegranate.cia",
-                    "message": "Downloading Pomegranate.cia...",
-                    "output": "sdmc:/Pomegranate.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/Pomegranate.cia",
-                    "message": "Installing Pomegranate.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/Pomegranate.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download Pomegranate.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/sheepy0125/pomegranate/releases/download/v1.0.0/Pomegranate.3dsx",
-                    "message": "Downloading Pomegranate.3dsx...",
-                    "output": "%3DSX%/Pomegranate.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "FourthTube (erievs fork)",
-                "author": "erievs",
-                "description": "YouTube client for Nintendo 3DS with improved stability and features. Watch YouTube videos on your console.",
-                "version": "1.5.0",
-                "category": ["media"],
-                "console": ["3DS"],
-                "icon_index": 51,
-                "sheet_index": 0,
-                "last_updated": "2024-02-20 at 14:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Improved video playback and added new features"
-            },
-            "Download FourthTube.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/erievs/FourthTube/releases/download/v1.5.0/FourthTube.cia",
-                    "message": "Downloading FourthTube.cia...",
-                    "output": "sdmc:/FourthTube_erievs.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/FourthTube_erievs.cia",
-                    "message": "Installing FourthTube.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/FourthTube_erievs.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "Nintendo Video Revamped",
-                "author": "supersonicrainboom",
-                "description": "Enhanced Nintendo Video player for 3DS. Watch custom videos and content on your console.",
-                "version": "2.0.0",
-                "category": ["media"],
-                "console": ["3DS"],
-                "icon_index": 52,
-                "sheet_index": 0,
-                "last_updated": "2023-12-10 at 11:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Added custom video support and improved playback"
-            },
-            "Download Nintendo Video Revamped.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/supersonicrainboom/NintendoVideoRevamped/releases/download/v2.0.0/NintendoVideoRevamped.cia",
-                    "message": "Downloading Nintendo Video Revamped.cia...",
-                    "output": "sdmc:/NintendoVideoRevamped.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/NintendoVideoRevamped.cia",
-                    "message": "Installing Nintendo Video Revamped.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/NintendoVideoRevamped.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "FirmMux",
-                "author": "nextcode4u",
-                "description": "FIRM payload multiplexer for 3DS. Switch between multiple FIRM payloads easily from Luma3DS.",
-                "version": "1.0.0",
-                "category": ["utility", "cfw"],
-                "console": ["3DS"],
-                "icon_index": 53,
-                "sheet_index": 0,
-                "last_updated": "2023-11-05 at 10:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Initial release - FIRM payload multiplexer"
-            },
-            "Download FirmMux.firm": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/nextcode4u/FirmMux/releases/download/v1.0.0/FirmMux.zip",
-                    "message": "Downloading FirmMux...",
-                    "output": "sdmc:/FirmMux.zip"
-                },
-                {
-                    "type": "extractFile",
-                    "file": "sdmc:/FirmMux.zip",
-                    "input": "FirmMux.firm",
-                    "output": "sdmc:/luma/payloads/FirmMux.firm",
-                    "message": "Extracting FirmMux.firm..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/FirmMux.zip",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "3DS Storefront",
-                "author": "Drake-Rochelle",
-                "description": "Alternative homebrew storefront for Nintendo 3DS. Browse and download homebrew apps directly.",
-                "version": "1.2.0",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 54,
-                "sheet_index": 0,
-                "last_updated": "2024-01-20 at 13:00 (UTC)",
-                "license": "mit",
-                "releasenotes": "Added more homebrew sources and improved UI"
-            },
-            "Download 3DS Storefront.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/Drake-Rochelle/3DS-Storefront/releases/download/v1.2.0/3DSStorefront.cia",
-                    "message": "Downloading 3DS Storefront.cia...",
-                    "output": "sdmc:/3DSStorefront.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/3DSStorefront.cia",
-                    "message": "Installing 3DS Storefront.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/3DSStorefront.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "Thenaya",
-                "author": "HiddenRamblings",
-                "description": "Amiibo cloning and backup tool for Nintendo 3DS. Read, write, and backup Amiibo NFC data.",
-                "version": "2.0.0",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 55,
-                "sheet_index": 0,
-                "last_updated": "2023-09-15 at 12:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Added support for more Amiibo types and improved compatibility"
-            },
-            "Download Thenaya.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/HiddenRamblings/Thenaya/releases/download/v2.0.0/Thenaya.cia",
-                    "message": "Downloading Thenaya.cia...",
-                    "output": "sdmc:/Thenaya.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/Thenaya.cia",
-                    "message": "Installing Thenaya.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/Thenaya.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download Thenaya.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/HiddenRamblings/Thenaya/releases/download/v2.0.0/Thenaya.3dsx",
-                    "message": "Downloading Thenaya.3dsx...",
-                    "output": "%3DSX%/Thenaya.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "FBI Reloaded",
-                "author": "TheRealZora",
-                "description": "Enhanced version of FBI with additional features. Title manager with improved UI and functionality.",
-                "version": "2.7.0",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 56,
-                "sheet_index": 0,
-                "last_updated": "2024-02-10 at 11:00 (UTC)",
-                "license": "mit",
-                "releasenotes": "Added new features and improved performance"
-            },
-            "Download FBI Reloaded.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/TheRealZora/FBI-Reloaded/releases/download/v2.7.0/FBI-Reloaded.cia",
-                    "message": "Downloading FBI Reloaded.cia...",
-                    "output": "sdmc:/FBI-Reloaded.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/FBI-Reloaded.cia",
-                    "message": "Installing FBI Reloaded.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/FBI-Reloaded.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download FBI Reloaded.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/TheRealZora/FBI-Reloaded/releases/download/v2.7.0/FBI-Reloaded.3dsx",
-                    "message": "Downloading FBI Reloaded.3dsx...",
-                    "output": "%3DSX%/FBI-Reloaded.3dsx"
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "level256 Installer",
-                "author": "Tekito-256",
-                "description": "Installer for level256 custom firmware tools and utilities. Easy setup for advanced CFW features.",
-                "version": "1.0.0",
-                "category": ["utility", "cfw"],
-                "console": ["3DS"],
-                "icon_index": 57,
-                "sheet_index": 0,
-                "last_updated": "2023-10-25 at 14:00 (UTC)",
-                "license": "gpl-3.0",
-                "releasenotes": "Initial release - CFW tools installer"
-            },
-            "Download level256 Installer.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/Tekito-256/level256-installer/releases/download/v1.0.0/level256-installer.cia",
-                    "message": "Downloading level256 Installer.cia...",
-                    "output": "sdmc:/level256-installer.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/level256-installer.cia",
-                    "message": "Installing level256 Installer.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/level256-installer.cia",
-                    "message": "Cleaning up..."
-                }
-            ]
-        },
-        {
-            "info": {
-                "title": "SatellaZone",
-                "author": "Aftendo",
-                "description": "StreetPass Relay Zone alternative for 3DS. Connect to StreetPass relay servers and collect hits.",
-                "version": "1.3.0",
-                "category": ["utility"],
-                "console": ["3DS"],
-                "icon_index": 58,
-                "sheet_index": 0,
-                "last_updated": "2024-01-05 at 10:00 (UTC)",
-                "license": "mit",
-                "releasenotes": "Added more relay servers and improved connection stability"
-            },
-            "Download SatellaZone.cia": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/Aftendo/SatellaZone/releases/download/v1.3.0/SatellaZone.cia",
-                    "message": "Downloading SatellaZone.cia...",
-                    "output": "sdmc:/SatellaZone.cia"
-                },
-                {
-                    "type": "installCia",
-                    "file": "/SatellaZone.cia",
-                    "message": "Installing SatellaZone.cia..."
-                },
-                {
-                    "type": "deleteFile",
-                    "file": "sdmc:/SatellaZone.cia",
-                    "message": "Cleaning up..."
-                }
-            ],
-            "Download SatellaZone.3dsx": [
-                {
-                    "type": "downloadFile",
-                    "file": "https://github.com/Aftendo/SatellaZone/releases/download/v1.3.0/SatellaZone.3dsx",
-                    "message": "Downloading SatellaZone.3dsx...",
-                    "output": "%3DSX%/SatellaZone.3dsx"
-                }
-            ]
-        }
+ "storeInfo": {
+  "title": "Pinky's Custom Store",
+  "author": "pinkythegawd (MikePinku)",
+  "description": "A curated Universal Updater store with working homebrew downloads for Nintendo 3DS/2DS: utilities, emulators, media and CFW tools.",
+  "file": "pinky-store.unistore",
+  "url": "https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main/unistore/pinky-store.unistore",
+  "infoURL": "https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main/unistore/pinky-store-info.json",
+  "sheet": "pinky-store.t3x",
+  "sheetURL": "https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main/icons/pinky-store.t3x",
+  "bg_index": 0,
+  "bg_sheet": 0,
+  "version": 3,
+  "revision": 2
+ },
+ "storeContent": [
+  {
+   "info": {
+    "title": "FBI",
+    "author": "Steveice10",
+    "description": "Open source title manager for the 3DS. Install CIA files, manage titles and install homebrew from the SD card. This is the FBI-NH build recommended for 3DS homebrew setups.",
+    "version": "2.6.1",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 11,
+    "sheet_index": 0,
+    "last_updated": "2021-05-18 at 05:59 (UTC)",
+    "license": "mit",
+    "releasenotes": "Latest FBI-NH release."
+   },
+   "Download FBI.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/nh-server/FBI-NH/releases/download/2.6.1/FBI.cia",
+      "output": "/FBI.cia",
+      "message": "Downloading FBI.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/FBI.cia",
+      "message": "Installing FBI.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/FBI.cia",
+      "message": "Cleaning up..."
+     }
     ]
+   },
+   "Download FBI.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/nh-server/FBI-NH/releases/download/2.6.1/FBI.3dsx",
+      "output": "%3DSX%/FBI.3dsx",
+      "message": "Downloading FBI.3dsx..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "Checkpoint",
+    "author": "Bernardo Giordano",
+    "description": "Fast and simple save manager for 3DS and DS games. Backs up and restores save data stored on your SD card.",
+    "version": "v5.3.0",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 5,
+    "sheet_index": 0,
+    "last_updated": "2026-10-13 at 19:22 (UTC)",
+    "license": "gpl-3.0",
+    "releasenotes": "Latest release with bug fixes."
+   },
+   "Download Checkpoint.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/BernardoGiordano/Checkpoint/releases/download/v5.3.0/Checkpoint.cia",
+      "output": "/Checkpoint.cia",
+      "message": "Downloading Checkpoint.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/Checkpoint.cia",
+      "message": "Installing Checkpoint.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/Checkpoint.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download Checkpoint.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/BernardoGiordano/Checkpoint/releases/download/v5.3.0/Checkpoint.3dsx",
+      "output": "%3DSX%/Checkpoint.3dsx",
+      "message": "Downloading Checkpoint.3dsx..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "Homebrew Launcher",
+    "author": "fincs / devkitPro",
+    "description": "The official Homebrew Launcher for 3DS. This CIA installs a home menu alias that boots the Homebrew Launcher when launched.",
+    "version": "v1.0",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 11,
+    "sheet_index": 0,
+    "last_updated": "2018-07-26 at 21:33 (UTC)",
+    "license": "gpl-2.0"
+   },
+   "Download Homebrew_Launcher.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/PabloMK7/homebrew_launcher_dummy/releases/download/v1.0/Homebrew_Launcher.cia",
+      "output": "/Homebrew_Launcher.cia",
+      "message": "Downloading Homebrew_Launcher.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/Homebrew_Launcher.cia",
+      "message": "Installing Homebrew_Launcher.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/Homebrew_Launcher.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "Anemone3DS",
+    "author": "astronautlevel2",
+    "description": "Theme, splash and badge manager for Ninjhax2/Boot9Strap based consoles. Browse and install themes from Theme Plaza.",
+    "version": "v3.0.1",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 0,
+    "sheet_index": 0,
+    "last_updated": "2024-06-18 at 00:21 (UTC)",
+    "license": "gpl-3.0",
+    "releasenotes": "Updated Theme Plaza support."
+   },
+   "Download Anemone3DS.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/astronautlevel2/Anemone3DS/releases/download/v3.0.1/Anemone3DS.cia",
+      "output": "/Anemone3DS.cia",
+      "message": "Downloading Anemone3DS.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/Anemone3DS.cia",
+      "message": "Installing Anemone3DS.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/Anemone3DS.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download Anemone3DS.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/astronautlevel2/Anemone3DS/releases/download/v3.0.1/Anemone3DS.3dsx",
+      "output": "%3DSX%/Anemone3DS.3dsx",
+      "message": "Downloading Anemone3DS.3dsx..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "JKSM",
+    "author": "J-D-K",
+    "description": "Advanced save manager for 3DS cartridge, digital and DS VC titles.",
+    "version": "05.08.2020",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 17,
+    "sheet_index": 0,
+    "last_updated": "2020-05-09 at 03:47 (UTC)",
+    "license": "gpl-3.0"
+   },
+   "Download JKSM.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/J-D-K/JKSM/releases/download/05.08.2020/JKSM.cia",
+      "output": "/JKSM.cia",
+      "message": "Downloading JKSM.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/JKSM.cia",
+      "message": "Installing JKSM.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/JKSM.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download JKSM.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/J-D-K/JKSM/releases/download/05.08.2020/JKSM.3dsx",
+      "output": "%3DSX%/JKSM.3dsx",
+      "message": "Downloading JKSM.3dsx..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "Luma3DS Updater",
+    "author": "KunoichiZ / LumaTeam",
+    "description": "Updates Luma3DS custom firmware to the latest release from GitHub directly on your console.",
+    "version": "v2.6",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 33,
+    "sheet_index": 0,
+    "last_updated": "2021-11-05 at 00:00 (UTC)",
+    "license": "gpl-3.0"
+   },
+   "Download lumaupdater.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/KunoichiZ/lumaupdate/releases/download/v2.6/lumaupdater-2.6.zip",
+      "output": "/lumaupdater-2.6.zip",
+      "message": "Downloading lumaupdater-2.6.zip..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/lumaupdater-2.6.zip",
+      "input": "^lumaupdater.cia",
+      "output": "/lumaupdater.cia",
+      "message": "Extracting..."
+     },
+     {
+      "type": "installCia",
+      "file": "/lumaupdater.cia",
+      "message": "Installing lumaupdater.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/lumaupdater.cia",
+      "message": "Cleaning up..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/lumaupdater-2.6.zip",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download lumaupdater.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/KunoichiZ/lumaupdate/releases/download/v2.6/lumaupdater-2.6.zip",
+      "output": "/lumaupdater-2.6.zip",
+      "message": "Downloading lumaupdater-2.6.zip..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/lumaupdater-2.6.zip",
+      "input": "^3ds",
+      "output": "/3ds",
+      "message": "Extracting..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/lumaupdater-2.6.zip",
+      "message": "Cleaning up..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "3DShell",
+    "author": "joel16",
+    "description": "Multi-purpose, open source file manager for the Nintendo 3DS with inode browsing, text editor and more.",
+    "version": "v5.1.0",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 3,
+    "sheet_index": 0,
+    "last_updated": "2021-03-23 at 19:28 (UTC)",
+    "license": "gpl-3.0"
+   },
+   "Download 3DShell.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/joel16/3DShell/releases/download/v5.1.0/3DShell.cia",
+      "output": "/3DShell.cia",
+      "message": "Downloading 3DShell.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/3DShell.cia",
+      "message": "Installing 3DShell.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/3DShell.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download 3DShell.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/joel16/3DShell/releases/download/v5.1.0/3DShell.3dsx",
+      "output": "%3DSX%/3DShell.3dsx",
+      "message": "Downloading 3DShell.3dsx..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "GodMode9",
+    "author": "d0k3",
+    "description": "Full access file browser for the 3DS console. A Swiss army knife for NAND operations, dumping and file management. Requires custom firmware.",
+    "version": "v2.2.3",
+    "category": [
+     "utility",
+     "cfw"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 15,
+    "sheet_index": 0,
+    "last_updated": "2026-03-31 at 13:36 (UTC)",
+    "license": "gpl-3.0",
+    "releasenotes": "Latest GodMode9 release. The FIRM is installed to /luma/payloads so you can open it with the (right shoulder) chainloader in Luma3DS."
+   },
+   "Download GodMode9.firm": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/d0k3/GodMode9/releases/download/v2.2.3/GodMode9-v2.2.3-20260331144941.zip",
+      "output": "/GodMode9.zip",
+      "message": "Downloading GodMode9.zip..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/GodMode9.zip",
+      "input": "^GodMode9.firm$",
+      "output": "/luma/payloads/GodMode9.firm",
+      "message": "Extracting..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/GodMode9.zip",
+      "input": "^gm9",
+      "output": "/gm9",
+      "message": "Extracting..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/GodMode9.zip",
+      "message": "Cleaning up..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "RetroArch",
+    "author": "libretro",
+    "description": "Cross-platform, sophisticated frontend for the libretro API with hundreds of game and emulator cores. A full bundle with assets and cores, ready to run.",
+    "version": "v1.21.0",
+    "category": [
+     "emulator"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 28,
+    "sheet_index": 0,
+    "last_updated": "2025-04-28 at 10:49 (UTC)",
+    "license": "gpl-3.0",
+    "releasenotes": "Core downloads for a large number of systems come built-in; individual cores can also be sideloaded into the cores folder."
+   },
+   "Download RetroArch.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://buildbot.libretro.com/stable/1.21.0/nintendo/3ds/RetroArch_cia.7z",
+      "output": "/RetroArch_cia.7z",
+      "message": "Downloading RetroArch_cia.7z..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/RetroArch_cia.7z",
+      "input": "^retroarch_cia/cia/retroarch_3ds.cia",
+      "output": "/retroarch_3ds.cia",
+      "message": "Extracting..."
+     },
+     {
+      "type": "installCia",
+      "file": "/retroarch_3ds.cia",
+      "message": "Installing retroarch_3ds.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/retroarch_3ds.cia",
+      "message": "Cleaning up..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/RetroArch_cia.7z",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download RetroArch.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://buildbot.libretro.com/stable/1.21.0/nintendo/3ds/RetroArch_3dsx.7z",
+      "output": "/RetroArch_3dsx.7z",
+      "message": "Downloading RetroArch_3dsx.7z..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/RetroArch_3dsx.7z",
+      "input": "^retroarch_3dsx/3dsx/3ds",
+      "output": "/3ds",
+      "message": "Extracting..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/RetroArch_3dsx.7z",
+      "message": "Cleaning up..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "ctrmus",
+    "author": "deltabeard / Mahyar Koshkouei",
+    "description": "Lightweight music player for the 3DS supporting FLAC, Vorbis, MP3 and more formats.",
+    "version": "v0.5.3",
+    "category": [
+     "media",
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 7,
+    "sheet_index": 0,
+    "last_updated": "2025-10-18 at 09:13 (UTC)",
+    "license": "gpl-3.0"
+   },
+   "Download ctrmus.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/deltabeard/ctrmus/releases/download/v0.5.3/ctrmus.cia",
+      "output": "/ctrmus.cia",
+      "message": "Downloading ctrmus.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/ctrmus.cia",
+      "message": "Installing ctrmus.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/ctrmus.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download ctrmus.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/deltabeard/ctrmus/releases/download/v0.5.3/ctrmus.3dsx",
+      "output": "%3DSX%/ctrmus.3dsx",
+      "message": "Downloading ctrmus.3dsx..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "mGBA",
+    "author": "endrift",
+    "description": "Fast and accurate Game Boy Advance emulator, also supports Game Boy and Game Boy Color.",
+    "version": "0.10.5",
+    "category": [
+     "emulator"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 20,
+    "sheet_index": 0,
+    "last_updated": "2025-03-09 at 03:59 (UTC)",
+    "license": "mpl-2.0"
+   },
+   "Download mgba.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/mgba-emu/mgba/releases/download/0.10.5/mGBA-0.10.5-3ds.7z",
+      "output": "/mGBA-0.10.5-3ds.7z",
+      "message": "Downloading mGBA-0.10.5-3ds.7z..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/mGBA-0.10.5-3ds.7z",
+      "input": "^mGBA-.*-3ds.*/3dsx/mgba.3dsx",
+      "output": "%3DSX%/mgba.3dsx",
+      "message": "Extracting..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/mGBA-0.10.5-3ds.7z",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download mgba.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/mgba-emu/mgba/releases/download/0.10.5/mGBA-0.10.5-3ds.7z",
+      "output": "/mGBA-0.10.5-3ds.7z",
+      "message": "Downloading mGBA-0.10.5-3ds.7z..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/mGBA-0.10.5-3ds.7z",
+      "input": "^mGBA-.*-3ds.*/cia/mgba.cia",
+      "output": "/mgba.cia",
+      "message": "Extracting..."
+     },
+     {
+      "type": "installCia",
+      "file": "/mgba.cia",
+      "message": "Installing mgba.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/mgba.cia",
+      "message": "Cleaning up..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/mGBA-0.10.5-3ds.7z",
+      "message": "Cleaning up..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "TWiLight Menu++",
+    "author": "Rocket Robz / DS-Homebrew",
+    "description": "Custom DSi style menu providing DS games on 3DS, custom themes, and emulator integration. Installs NTM, boot files and the 3DS CIA.",
+    "version": "v27.25.1",
+    "category": [
+     "emulator",
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 32,
+    "sheet_index": 0,
+    "last_updated": "2026-10-13 at 02:28 (UTC)",
+    "license": "gpl-3.0",
+    "releasenotes": "Latest release of TWiLight Menu++."
+   },
+   "Download TWiLight Menu++": {
+    "script": [
+     {
+      "type": "downloadRelease",
+      "repo": "DS-Homebrew/TWiLightMenu",
+      "file": "TWiLightMenu-3DS.7z",
+      "output": "/TWiLightMenu-3DS.7z",
+      "message": "Downloading TWiLight Menu++..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/TWiLightMenu-3DS.7z",
+      "input": "^_nds",
+      "output": "/_nds",
+      "message": "Extracting..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/TWiLightMenu-3DS.7z",
+      "input": "^BOOT.NDS",
+      "output": "/BOOT.NDS",
+      "message": "Extracting..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/TWiLightMenu-3DS.7z",
+      "input": "^TWiLight Menu.cia",
+      "output": "/TWiLight Menu.cia",
+      "message": "Extracting..."
+     },
+     {
+      "type": "installCia",
+      "file": "/TWiLight Menu.cia",
+      "message": "Installing TWiLight Menu++..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/TWiLight Menu.cia",
+      "message": "Cleaning up..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/TWiLightMenu-3DS.7z",
+      "message": "Cleaning up..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "Universal-Updater",
+    "author": "Universal-Team",
+    "description": "The app you are using right now: an easy to use store for 3DS and DS homebrew. Keep it up to date!",
+    "version": "v3.4.1",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 11,
+    "sheet_index": 0,
+    "last_updated": "2026-06-20 at 17:08 (UTC)",
+    "license": "gpl-3.0"
+   },
+   "Download Universal-Updater.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/Universal-Team/Universal-Updater/releases/download/v3.4.1/Universal-Updater.cia",
+      "output": "/Universal-Updater.cia",
+      "message": "Downloading Universal-Updater.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/Universal-Updater.cia",
+      "message": "Installing Universal-Updater.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/Universal-Updater.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download Universal-Updater.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/Universal-Team/Universal-Updater/releases/download/v3.4.1/Universal-Updater.3dsx",
+      "output": "%3DSX%/Universal-Updater.3dsx",
+      "message": "Downloading Universal-Updater.3dsx..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "FTPD",
+    "author": "mtheall",
+    "description": "FTP server for the 3DS. Copy files to and from your SD card wirelessly.",
+    "version": "v3.2.1",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 13,
+    "sheet_index": 0,
+    "last_updated": "2024-11-17 at 07:29 (UTC)",
+    "license": "gpl-3.0"
+   },
+   "Download ftpd.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/mtheall/ftpd/releases/download/v3.2.1/ftpd.cia",
+      "output": "/ftpd.cia",
+      "message": "Downloading ftpd.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/ftpd.cia",
+      "message": "Installing ftpd.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/ftpd.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download ftpd.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/mtheall/ftpd/releases/download/v3.2.1/ftpd.3dsx",
+      "output": "%3DSX%/ftpd.3dsx",
+      "message": "Downloading ftpd.3dsx..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "GYTB",
+    "author": "MrCheeze / MechanicalDragon0687",
+    "description": "Create and install custom badges for the 3DS HOME menu from the badges folder on your SD card.",
+    "version": "1.0",
+    "category": [
+     "customization",
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 16,
+    "sheet_index": 0,
+    "last_updated": "2019-02-02 at 20:53 (UTC)",
+    "license": "mit"
+   },
+   "Download GYTB.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/MechanicalDragon0687/GYTB/releases/download/1.0/GYTB.cia",
+      "output": "/GYTB.cia",
+      "message": "Downloading GYTB.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/GYTB.cia",
+      "message": "Installing GYTB.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/GYTB.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download GYTB.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/MechanicalDragon0687/GYTB/releases/download/1.0/GYTB_hax.zip",
+      "output": "/GYTB_hax.zip",
+      "message": "Downloading GYTB_hax.zip..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/GYTB_hax.zip",
+      "input": "^3ds",
+      "output": "/3ds",
+      "message": "Extracting..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/GYTB_hax.zip",
+      "message": "Cleaning up..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "3DSController",
+    "author": "CTurt",
+    "description": "Use your 3DS as a wireless game controller for your PC.",
+    "version": "0.6",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 1,
+    "sheet_index": 0,
+    "last_updated": "2015-09-08 at 22:08 (UTC)",
+    "license": "mit"
+   },
+   "Download 3DSController.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/CTurt/3DSController/releases/download/0.6/3DSController0.6.zip",
+      "output": "/3DSController0.6.zip",
+      "message": "Downloading 3DSController0.6.zip..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/3DSController0.6.zip",
+      "input": "^3DS/3DSController.3dsx",
+      "output": "%3DSX%/3DSController.3dsx",
+      "message": "Extracting..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/3DSController0.6.zip",
+      "input": "^PC",
+      "output": "/3ds/3DSController-PC",
+      "message": "Extracting..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/3DSController0.6.zip",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download 3DSController.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/CTurt/3DSController/releases/download/0.6/3DSController0.6.zip",
+      "output": "/3DSController0.6.zip",
+      "message": "Downloading 3DSController0.6.zip..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/3DSController0.6.zip",
+      "input": "^3DS/3DSController.cia",
+      "output": "/3DSController.cia",
+      "message": "Extracting..."
+     },
+     {
+      "type": "installCia",
+      "file": "/3DSController.cia",
+      "message": "Installing 3DSController.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/3DSController.cia",
+      "message": "Cleaning up..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/3DSController0.6.zip",
+      "message": "Cleaning up..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "Cthulhu",
+    "author": "Ryuzaki-MrL",
+    "description": "Manage play time and step history recorded on your 3DS.",
+    "version": "1.3.5",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 6,
+    "sheet_index": 0,
+    "last_updated": "2019-11-28 at 09:08 (UTC)",
+    "license": "gpl-3.0"
+   },
+   "Download Cthulhu.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/Ryuzaki-MrL/Cthulhu/releases/download/1.3.5/Cthulhu.3dsx",
+      "output": "%3DSX%/Cthulhu.3dsx",
+      "message": "Downloading Cthulhu.3dsx..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "DSP1",
+    "author": "zoogie",
+    "description": "Dumps the DSP firmware to /3ds so homebrew apps can play audio. Run this once after installing CFW if homebrew sound is not working.",
+    "version": "v1.0",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 9,
+    "sheet_index": 0,
+    "last_updated": "2017-05-03 at 01:57 (UTC)",
+    "license": "mit"
+   },
+   "Download DSP1.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/zoogie/DSP1/releases/download/v1.0/DSP1.cia",
+      "output": "/DSP1.cia",
+      "message": "Downloading DSP1.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/DSP1.cia",
+      "message": "Installing DSP1.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/DSP1.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download DSP1.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/zoogie/DSP1/releases/download/v1.0/DSP1.3dsx",
+      "output": "%3DSX%/DSP1.3dsx",
+      "message": "Downloading DSP1.3dsx..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "Pretendo (Nimbus)",
+    "author": "Pretendo Network",
+    "description": "Nexus replacement patches that let you play online on the pretendo network instead of Nintendo Network. Installs the Nimbus CIA and updater.",
+    "version": "v2.2.0",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 21,
+    "sheet_index": 0,
+    "last_updated": "2026-10-04 at 18:18 (UTC)",
+    "license": "gpl-3.0",
+    "releasenotes": "Latest Nimbus release for Pretendo Network.",
+    "preinstall_message": "Requires a Pretendo Network account and custom firmware."
+   },
+   "Download nimbus.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/PretendoNetwork/nimbus/releases/download/v2.2.0/cia.2.2.0.zip",
+      "output": "/cia.2.2.0.zip",
+      "message": "Downloading cia.2.2.0.zip..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/cia.2.2.0.zip",
+      "input": "^cias/nimbus.cia",
+      "output": "/nimbus.cia",
+      "message": "Extracting..."
+     },
+     {
+      "type": "installCia",
+      "file": "/nimbus.cia",
+      "message": "Installing nimbus.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/nimbus.cia",
+      "message": "Cleaning up..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/cia.2.2.0.zip",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download nimbus.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/PretendoNetwork/nimbus/releases/download/v2.2.0/3dsx.2.2.0.zip",
+      "output": "/3dsx.2.2.0.zip",
+      "message": "Downloading 3dsx.2.2.0.zip..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/3dsx.2.2.0.zip",
+      "input": "^3ds",
+      "output": "/3ds",
+      "message": "Extracting..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/3dsx.2.2.0.zip",
+      "message": "Cleaning up..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "Snes9x for 3DS",
+    "author": "bubble2k16",
+    "description": "Super Nintendo (SNES/Super Famicom) emulator with good performance on old 3DS models.",
+    "version": "v1.30",
+    "category": [
+     "emulator"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 30,
+    "sheet_index": 0,
+    "last_updated": "2018-03-24 at 01:43 (UTC)",
+    "license": "snes9x license (non-commercial)"
+   },
+   "Download snes9x_3ds.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/bubble2k16/snes9x_3ds/releases/download/v1.30/snes9x_3ds-v1.30.zip",
+      "output": "/snes9x_3ds-v1.30.zip",
+      "message": "Downloading snes9x_3ds-v1.30.zip..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/snes9x_3ds-v1.30.zip",
+      "input": "^snes9x_3ds.cia",
+      "output": "/snes9x_3ds.cia",
+      "message": "Extracting..."
+     },
+     {
+      "type": "installCia",
+      "file": "/snes9x_3ds.cia",
+      "message": "Installing snes9x_3ds.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/snes9x_3ds.cia",
+      "message": "Cleaning up..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/snes9x_3ds-v1.30.zip",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download snes9x_3ds.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/bubble2k16/snes9x_3ds/releases/download/v1.30/snes9x_3ds-v1.30.zip",
+      "output": "/snes9x_3ds-v1.30.zip",
+      "message": "Downloading snes9x_3ds-v1.30.zip..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/snes9x_3ds-v1.30.zip",
+      "input": "^snes9x_3ds.3dsx",
+      "output": "%3DSX%/snes9x_3ds.3dsx",
+      "message": "Extracting..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/snes9x_3ds-v1.30.zip",
+      "input": "^snes9x_3ds.smdh",
+      "output": "%3DSX%/snes9x_3ds.smdh",
+      "message": "Extracting..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/snes9x_3ds-v1.30.zip",
+      "input": "^snes9x_3ds_top.png",
+      "output": "%3DSX%/snes9x_3ds_top.png",
+      "message": "Extracting..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/snes9x_3ds-v1.30.zip",
+      "message": "Cleaning up..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "PicoDrive for 3DS",
+    "author": "bubble2k16",
+    "description": "Sega Genesis / Mega Drive, Sega Master System and Game Gear emulator optimized for the 3DS.",
+    "version": "v0.94",
+    "category": [
+     "emulator"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 24,
+    "sheet_index": 0,
+    "last_updated": "2018-03-24 at 02:19 (UTC)",
+    "license": "non-commercial license"
+   },
+   "Download picodrive_3ds.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/bubble2k16/picodrive_3ds/releases/download/v0.94/picodrive_3ds-v0.94.zip",
+      "output": "/picodrive_3ds-v0.94.zip",
+      "message": "Downloading picodrive_3ds-v0.94.zip..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/picodrive_3ds-v0.94.zip",
+      "input": "^picodrive_3ds.cia",
+      "output": "/picodrive_3ds.cia",
+      "message": "Extracting..."
+     },
+     {
+      "type": "installCia",
+      "file": "/picodrive_3ds.cia",
+      "message": "Installing picodrive_3ds.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/picodrive_3ds.cia",
+      "message": "Cleaning up..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/picodrive_3ds-v0.94.zip",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download picodrive_3ds.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/bubble2k16/picodrive_3ds/releases/download/v0.94/picodrive_3ds-v0.94.zip",
+      "output": "/picodrive_3ds-v0.94.zip",
+      "message": "Downloading picodrive_3ds-v0.94.zip..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/picodrive_3ds-v0.94.zip",
+      "input": "^picodrive_3ds.3dsx",
+      "output": "%3DSX%/picodrive_3ds.3dsx",
+      "message": "Extracting..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/picodrive_3ds-v0.94.zip",
+      "input": "^picodrive_3ds.smdh",
+      "output": "%3DSX%/picodrive_3ds.smdh",
+      "message": "Extracting..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/picodrive_3ds-v0.94.zip",
+      "input": "^picodrive_3ds_top.png",
+      "output": "%3DSX%/picodrive_3ds_top.png",
+      "message": "Extracting..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/picodrive_3ds-v0.94.zip",
+      "message": "Cleaning up..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "DaedalusX64-3DS",
+    "author": "MasterFeizz",
+    "description": "Nintendo 64 emulator for the 3DS, ported from the PSP.",
+    "version": "v1.0",
+    "category": [
+     "emulator"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 8,
+    "sheet_index": 0,
+    "last_updated": "2022-10-16 at 21:47 (UTC)",
+    "license": "gpl-2.0",
+    "preinstall_message": "Best running on New 3DS. Old 3DS support is limited."
+   },
+   "Download DaedalusX64.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/masterfeizz/DaedalusX64-3DS/releases/download/v1.0/DaedalusX64.cia",
+      "output": "/DaedalusX64.cia",
+      "message": "Downloading DaedalusX64.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/DaedalusX64.cia",
+      "message": "Installing DaedalusX64.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/DaedalusX64.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download DaedalusX64.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/masterfeizz/DaedalusX64-3DS/releases/download/v1.0/DaedalusX64.3dsx",
+      "output": "%3DSX%/DaedalusX64.3dsx",
+      "message": "Downloading DaedalusX64.3dsx..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "Video Player for 3DS",
+    "author": "Core 2 Extreme",
+    "description": "Play MP4/H.264 videos on your 3DS from the SD card.",
+    "version": "v1.8.0",
+    "category": [
+     "media",
+     "app"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 35,
+    "sheet_index": 0,
+    "last_updated": "2026-09-11 at 14:48 (UTC)",
+    "license": "gpl-3.0"
+   },
+   "Download Video_player_for_3DS.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/Core-2-Extreme/Video_player_for_3DS/releases/download/v1.8.0/Video_player_for_3DS.cia",
+      "output": "/Video_player_for_3DS.cia",
+      "message": "Downloading Video_player_for_3DS.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/Video_player_for_3DS.cia",
+      "message": "Installing Video_player_for_3DS.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/Video_player_for_3DS.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download Video_player_for_3DS.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/Core-2-Extreme/Video_player_for_3DS/releases/download/v1.8.0/Video_player_for_3DS.3dsx",
+      "output": "%3DSX%/Video_player_for_3DS.3dsx",
+      "message": "Downloading Video_player_for_3DS.3dsx..."
+     }
+    ]
+   },
+   "[Old3DS] Video_player_for_3DS_high_ram.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/Core-2-Extreme/Video_player_for_3DS/releases/download/v1.8.0/Video_player_for_3DS_high_ram.cia",
+      "output": "/Video_player_for_3DS_high_ram.cia",
+      "message": "Downloading Video_player_for_3DS_high_ram.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/Video_player_for_3DS_high_ram.cia",
+      "message": "Installing Video_player_for_3DS_high_ram.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/Video_player_for_3DS_high_ram.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "Notepad3DS",
+    "author": "Maeve",
+    "description": "Simple and handy .txt editor for the 3DS.",
+    "version": "1.1.2",
+    "category": [
+     "utility",
+     "app"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 22,
+    "sheet_index": 0,
+    "last_updated": "2017-12-06 at 15:58 (UTC)",
+    "license": "mit"
+   },
+   "Download Notepad3DS.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/MaeveMcT/Notepad3DS/releases/download/1.1.2/Notepad3DS.cia",
+      "output": "/Notepad3DS.cia",
+      "message": "Downloading Notepad3DS.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/Notepad3DS.cia",
+      "message": "Installing Notepad3DS.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/Notepad3DS.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download Notepad3DS.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/MaeveMcT/Notepad3DS/releases/download/1.1.2/Notepad3DS.3dsx",
+      "output": "%3DSX%/Notepad3DS.3dsx",
+      "message": "Downloading Notepad3DS.3dsx..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "3DSident",
+    "author": "joel16",
+    "description": "Display detailed system information: battery, firmware, hardware, memory and more.",
+    "version": "0.94",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 2,
+    "sheet_index": 0,
+    "last_updated": "2026-03-25 at 12:39 (UTC)",
+    "license": "zlib"
+   },
+   "Download 3dsident.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/joel16/3DSident/releases/download/0.94/3DSident.cia",
+      "output": "/3DSident.cia",
+      "message": "Downloading 3DSident.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/3DSident.cia",
+      "message": "Installing 3DSident.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/3DSident.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download 3dsident.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/joel16/3DSident/releases/download/0.94/3DSident.3dsx",
+      "output": "%3DSX%/3DSident.3dsx",
+      "message": "Downloading 3DSident.3dsx..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "FastPlayCoin",
+    "author": "CorySanin / MrCheeze",
+    "description": "Modify your Play Coin count without step counting.",
+    "version": "v1.0",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 10,
+    "sheet_index": 0,
+    "last_updated": "2017-11-11 at 09:44 (UTC)",
+    "license": "gpl-2.0"
+   },
+   "Download FastPlayCoin.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/CorySanin/FastPlayCoin/releases/download/v1.0/FastPlayCoin.cia",
+      "output": "/FastPlayCoin.cia",
+      "message": "Downloading FastPlayCoin.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/FastPlayCoin.cia",
+      "message": "Installing FastPlayCoin.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/FastPlayCoin.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download FastPlayCoin.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/CorySanin/FastPlayCoin/releases/download/v1.0/FastPlayCoin.3dsx",
+      "output": "%3DSX%/FastPlayCoin.3dsx",
+      "message": "Downloading FastPlayCoin.3dsx..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "Recovery Tool 3DS",
+    "author": "joel16",
+    "description": "Backup and restore NAND data using SQLite .sav backups.",
+    "version": "v1.40",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 27,
+    "sheet_index": 0,
+    "last_updated": "2018-02-18 at 01:09 (UTC)",
+    "license": "mit"
+   },
+   "Download 3DS_Recovery_Tool.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/joel16/3DS-Recovery-Tool/releases/download/v1.40/3DS_Recovery_Tool.cia",
+      "output": "/3DS_Recovery_Tool.cia",
+      "message": "Downloading 3DS_Recovery_Tool.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/3DS_Recovery_Tool.cia",
+      "message": "Installing 3DS_Recovery_Tool.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/3DS_Recovery_Tool.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download 3DS_Recovery_Tool.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/joel16/3DS-Recovery-Tool/releases/download/v1.40/3DS_Recovery_Tool.3dsx",
+      "output": "%3DSX%/3DS_Recovery_Tool.3dsx",
+      "message": "Downloading 3DS_Recovery_Tool.3dsx..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "BootNTR Selector",
+    "author": "Nanquitas",
+    "description": "Launch NTR CFW for plugin support (cheat plugins, custom firmware extensions) on your 3DS.",
+    "version": "v2.13.7",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 4,
+    "sheet_index": 0,
+    "last_updated": "2022-08-30 at 10:45 (UTC)",
+    "license": "mit"
+   },
+   "Download BootNTRSelector.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/Nanquitas/BootNTR/releases/download/v2.13.7/BootNTRSelector.3dsx",
+      "output": "%3DSX%/BootNTRSelector.3dsx",
+      "message": "Downloading BootNTRSelector.3dsx..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "tikSweep",
+    "author": "DanTheMan827",
+    "description": "Remove unused or duplicate tickets from your console's ticket database.",
+    "version": "v1.1.2",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 31,
+    "sheet_index": 0,
+    "last_updated": "2017-01-07 at 03:05 (UTC)",
+    "license": "gpl-3.0"
+   },
+   "Download tikSweep.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/DanTheMan827/tikSweep/releases/download/v1.1.2/tikSweep.cia",
+      "output": "/tikSweep.cia",
+      "message": "Downloading tikSweep.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/tikSweep.cia",
+      "message": "Installing tikSweep.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/tikSweep.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download tikSweep.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/DanTheMan827/tikSweep/releases/download/v1.1.2/tikSweep.zip",
+      "output": "/tikSweep.zip",
+      "message": "Downloading tikSweep.zip..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/tikSweep.zip",
+      "input": "^3ds-arm/3ds",
+      "output": "/3ds",
+      "message": "Extracting..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/tikSweep.zip",
+      "message": "Cleaning up..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "UpdateSuppressor",
+    "author": "GiantBlargg",
+    "description": "Removes the system update nag icon so your 3DS stops asking to update.",
+    "version": "v0.2.0",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 33,
+    "sheet_index": 0,
+    "last_updated": "2016-01-21 at 08:10 (UTC)",
+    "license": "mit"
+   },
+   "Download UpdateSuppressor.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/GiantBlargg/UpdateSuppressor/releases/download/v0.2.0/UpdateSuppressor.cia",
+      "output": "/UpdateSuppressor.cia",
+      "message": "Downloading UpdateSuppressor.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/UpdateSuppressor.cia",
+      "message": "Installing UpdateSuppressor.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/UpdateSuppressor.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download UpdateSuppressor.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/GiantBlargg/UpdateSuppressor/releases/download/v0.2.0/UpdateSuppressor-3dsx.zip",
+      "output": "/UpdateSuppressor-3dsx.zip",
+      "message": "Downloading UpdateSuppressor-3dsx.zip..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/UpdateSuppressor-3dsx.zip",
+      "input": "^UpdateSuppressor/UpdateSuppressor.3dsx",
+      "output": "%3DSX%/UpdateSuppressor.3dsx",
+      "message": "Extracting..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/UpdateSuppressor-3dsx.zip",
+      "input": "^UpdateSuppressor/UpdateSuppressor.smdh",
+      "output": "%3DSX%/UpdateSuppressor.smdh",
+      "message": "Extracting..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/UpdateSuppressor-3dsx.zip",
+      "message": "Cleaning up..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "NotifyMii",
+    "author": "Ryuzaki-MrL",
+    "description": "Manage and delete notification data on your 3DS console.",
+    "version": "1.2",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 23,
+    "sheet_index": 0,
+    "last_updated": "2016-05-24 at 15:23 (UTC)",
+    "license": "gpl-3.0"
+   },
+   "Download NotifyMii.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/Ryuzaki-MrL/NotifyMii/releases/download/1.2/NotifyMii.cia",
+      "output": "/NotifyMii.cia",
+      "message": "Downloading NotifyMii.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/NotifyMii.cia",
+      "message": "Installing NotifyMii.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/NotifyMii.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download NotifyMii.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/Ryuzaki-MrL/NotifyMii/releases/download/1.2/NotifyMii.zip",
+      "output": "/NotifyMii.zip",
+      "message": "Downloading NotifyMii.zip..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/NotifyMii.zip",
+      "input": "^3ds/NotifyMii",
+      "output": "/3ds/NotifyMii",
+      "message": "Extracting..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/NotifyMii.zip",
+      "message": "Cleaning up..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "Quick Reboot",
+    "author": "Asellus / AlbertoSONIC",
+    "description": "Quickly reboot the console without closing your current homebrew.",
+    "version": "v1.0.1",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 26,
+    "sheet_index": 0,
+    "last_updated": "2016-05-18 at 11:55 (UTC)",
+    "license": "mit"
+   },
+   "Download 3DSQuickReboot.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/Asellus/3DS_Quick_Reboot/releases/download/v1.0.1/3DSQuickReboot-v1.0.1.zip",
+      "output": "/3DSQuickReboot-v1.0.1.zip",
+      "message": "Downloading 3DSQuickReboot-v1.0.1.zip..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/3DSQuickReboot-v1.0.1.zip",
+      "input": "^3DSQuickReboot.cia",
+      "output": "/3DSQuickReboot.cia",
+      "message": "Extracting..."
+     },
+     {
+      "type": "installCia",
+      "file": "/3DSQuickReboot.cia",
+      "message": "Installing 3DSQuickReboot.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/3DSQuickReboot.cia",
+      "message": "Cleaning up..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/3DSQuickReboot-v1.0.1.zip",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download 3DSQuickReboot.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/Asellus/3DS_Quick_Reboot/releases/download/v1.0.1/3DSQuickReboot-v1.0.1.zip",
+      "output": "/3DSQuickReboot-v1.0.1.zip",
+      "message": "Downloading 3DSQuickReboot-v1.0.1.zip..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/3DSQuickReboot-v1.0.1.zip",
+      "input": "^3ds/3DSQuickReboot/(3DSQuickReboot\\.3dsx)",
+      "output": "%3DSX%/3DSQuickReboot.3dsx",
+      "message": "Extracting..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/3DSQuickReboot-v1.0.1.zip",
+      "input": "^3ds/3DSQuickReboot/(3DSQuickReboot\\.smdh)",
+      "output": "%3DSX%/3DSQuickReboot.smdh",
+      "message": "Extracting..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/3DSQuickReboot-v1.0.1.zip",
+      "message": "Cleaning up..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "GameYob",
+    "author": "Drenn / SombrAbsol",
+    "description": "Game Boy and Game Boy Color emulator.",
+    "version": "1.0.8",
+    "category": [
+     "emulator"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 14,
+    "sheet_index": 0,
+    "last_updated": "2021-10-09 at 18:40 (UTC)",
+    "license": "mit"
+   },
+   "Download GameYob.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/SombrAbsol/GameYob-3DS/releases/download/1.0.8/GameYob.cia",
+      "output": "/GameYob.cia",
+      "message": "Downloading GameYob.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/GameYob.cia",
+      "message": "Installing GameYob.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/GameYob.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download GameYob.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/SombrAbsol/GameYob-3DS/releases/download/1.0.8/GameYob.3dsx",
+      "output": "%3DSX%/GameYob.3dsx",
+      "message": "Downloading GameYob.3dsx..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "LimePlayer3DS",
+    "author": "oreo639",
+    "description": "Lightweight music player supporting a wide range of formats.",
+    "version": "v0.0.10",
+    "category": [
+     "media",
+     "app"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 19,
+    "sheet_index": 0,
+    "last_updated": "2021-05-15 at 07:58 (UTC)",
+    "license": "gpl-3.0"
+   },
+   "Download LimePlayer3DS.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/oreo639/LimePlayer3DS/releases/download/v0.0.10/LimePlayer3DS.3dsx",
+      "output": "%3DSX%/LimePlayer3DS.3dsx",
+      "message": "Downloading LimePlayer3DS.3dsx..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "FourthTube",
+    "author": "erievs / Core 2 Extreme",
+    "description": "Watch YouTube videos on your 3DS using a client built for the console. Requires network access and battery life.",
+    "version": "b34.1",
+    "category": [
+     "media",
+     "app"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 12,
+    "sheet_index": 0,
+    "last_updated": "2026-02-06 at 02:00 (UTC)",
+    "license": "gpl-3.0",
+    "releasenotes": "Latest FourthTube build."
+   },
+   "Download FourthTube.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/erievs/FourthTube/releases/download/b34.1/FourthTube.cia",
+      "output": "/FourthTube.cia",
+      "message": "Downloading FourthTube.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/FourthTube.cia",
+      "message": "Installing FourthTube.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/FourthTube.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download FourthTube.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/erievs/FourthTube/releases/download/b34.1/FourthTube.3dsx",
+      "output": "%3DSX%/FourthTube.3dsx",
+      "message": "Downloading FourthTube.3dsx..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "vice3DS",
+    "author": "badda71",
+    "description": "Commodore 64 emulator based on VICE, with REU and joystick support.",
+    "version": "2.4.2",
+    "category": [
+     "emulator"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 34,
+    "sheet_index": 0,
+    "last_updated": "2023-02-11 at 20:33 (UTC)",
+    "license": "gpl-2.0 (VICE)"
+   },
+   "Download vice3DS-C64.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/badda71/vice3ds/releases/download/2.4.2/vice3DS-C64.cia",
+      "output": "/vice3DS-C64.cia",
+      "message": "Downloading vice3DS-C64.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/vice3DS-C64.cia",
+      "message": "Installing vice3DS-C64.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/vice3DS-C64.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download vice3DS-C64.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/badda71/vice3ds/releases/download/2.4.2/vice3DS-C64.3dsx",
+      "output": "%3DSX%/vice3DS-C64.3dsx",
+      "message": "Downloading vice3DS-C64.3dsx..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "Pomegranate",
+    "author": "sheepy0125",
+    "description": "Modern homebrew app browser with a colorful interface.",
+    "version": "v1.1.5",
+    "category": [
+     "utility",
+     "app"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 25,
+    "sheet_index": 0,
+    "last_updated": "2026-02-14 at 04:01 (UTC)",
+    "license": "mit"
+   },
+   "Download Pomegranate.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/sheepy0125/pomegranate/releases/download/v1.1.5/Pomegranate.cia",
+      "output": "/Pomegranate.cia",
+      "message": "Downloading Pomegranate.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/Pomegranate.cia",
+      "message": "Installing Pomegranate.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/Pomegranate.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download pomegranate.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/sheepy0125/pomegranate/releases/download/v1.1.5/pomegranate.3dsx",
+      "output": "%3DSX%/pomegranate.3dsx",
+      "message": "Downloading pomegranate.3dsx..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "Level256 Installer",
+    "author": "Tekito-256",
+    "description": "A small CFW helper that installs packs to Level256.",
+    "version": "v2.0.0",
+    "category": [
+     "utility",
+     "cfw"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 18,
+    "sheet_index": 0,
+    "last_updated": "2026-10-17 at 12:09 (UTC)",
+    "license": "Freeware"
+   },
+   "Download Level256Installer.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/Tekito-256/level256-installer/releases/download/v2.0.0/Level256Installer.cia",
+      "output": "/Level256Installer.cia",
+      "message": "Downloading Level256Installer.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/Level256Installer.cia",
+      "message": "Installing Level256Installer.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/Level256Installer.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "SatellaZone",
+    "author": "MegaPika",
+    "description": "StreetPass Zone alternative: lets you send StreetPass data without a relay zone. Region-specific installs write to /luma/titles.",
+    "version": "2.2.1",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 29,
+    "sheet_index": 0,
+    "last_updated": "2024-05-01 at 15:19 (UTC)",
+    "license": "gpl-3.0",
+    "releasenotes": "Requires Luma3DS game patching enabled.",
+    "preinstall_message": "Requires Luma3DS 'Enable game patching' selected in the Luma configuration menu."
+   },
+   "Install (USA)": {
+    "script": [
+     {
+      "type": "rmdir",
+      "directory": "/luma/titles/0004001000021B00/romfs",
+      "message": "Removing old SatellaZone data..."
+     },
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/Aftendo/SatellaZone/releases/download/2.2.1/SatellaZone.zip",
+      "output": "/SatellaZone.zip",
+      "message": "Downloading SatellaZone.zip..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/SatellaZone.zip",
+      "input": "",
+      "output": "/luma/titles/0004001000021B00/",
+      "message": "Extracting..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/SatellaZone.zip",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Install (EUR)": {
+    "script": [
+     {
+      "type": "rmdir",
+      "directory": "/luma/titles/0004001000022B00/romfs",
+      "message": "Removing old SatellaZone data..."
+     },
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/Aftendo/SatellaZone/releases/download/2.2.1/SatellaZone.zip",
+      "output": "/SatellaZone.zip",
+      "message": "Downloading SatellaZone.zip..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/SatellaZone.zip",
+      "input": "",
+      "output": "/luma/titles/0004001000022B00/",
+      "message": "Extracting..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/SatellaZone.zip",
+      "message": "Cleaning up..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "3DS Storefront",
+    "author": "Drake-Rochelle",
+    "description": "Alternative homebrew storefront with HTML-style browsing of 3DS homebrew and freeware.",
+    "version": "V0.6",
+    "category": [
+     "app",
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 33,
+    "sheet_index": 0,
+    "last_updated": "2020-05-15 at 00:00 (UTC)",
+    "license": "mit"
+   },
+   "Download 3DS-Storefront.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/Drake-Rochelle/3DS-Storefront/releases/download/V0.6/3DS-Storefront.3dsx",
+      "output": "%3DSX%/3DS-Storefront.3dsx",
+      "message": "Downloading 3DS-Storefront.3dsx..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "Thenaya",
+    "author": "HiddenRamblings",
+    "description": "Amiibo cloning and backup tool for the 3DS.",
+    "version": "v0.8.3",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 33,
+    "sheet_index": 0,
+    "last_updated": "2025-10-18 at 00:00 (UTC)",
+    "license": "mit"
+   },
+   "Download Thenaya.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/HiddenRamblings/Thenaya/releases/download/latest/Thenaya.cia",
+      "output": "/Thenaya.cia",
+      "message": "Downloading Thenaya.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/Thenaya.cia",
+      "message": "Installing Thenaya.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/Thenaya.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download Thenaya.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/HiddenRamblings/Thenaya/releases/download/latest/Thenaya_v0.8.3.zip",
+      "output": "/Thenaya_v0.8.3.zip",
+      "message": "Downloading Thenaya_v0.8.3.zip..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/Thenaya_v0.8.3.zip",
+      "input": "^3ds/Thenaya",
+      "output": "/3ds/Thenaya",
+      "message": "Extracting..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/Thenaya_v0.8.3.zip",
+      "message": "Cleaning up..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "FBI Reloaded",
+    "author": "TheRealZora",
+    "description": "Enhanced FBI fork with extra features: theme tweaks and more.",
+    "version": "2.6.1",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 11,
+    "sheet_index": 0,
+    "last_updated": "2025-11-02 at 00:00 (UTC)",
+    "license": "mit"
+   },
+   "Download FBI Reloaded (light).cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/TheRealZora/FBI-Reloaded/releases/download/2.6.1/FBI-Reloaded_light.cia",
+      "output": "/FBI-Reloaded_light.cia",
+      "message": "Downloading FBI-Reloaded_light.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/FBI-Reloaded_light.cia",
+      "message": "Installing FBI-Reloaded_light.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/FBI-Reloaded_light.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download FBI Reloaded (light).3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/TheRealZora/FBI-Reloaded/releases/download/2.6.1/FBI-Reloaded_light.3dsx",
+      "output": "%3DSX%/FBI-Reloaded_light.3dsx",
+      "message": "Downloading FBI-Reloaded_light.3dsx..."
+     }
+    ]
+   },
+   "Download FBI Reloaded (dark).cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/TheRealZora/FBI-Reloaded/releases/download/2.6.1/FBI-Reloaded_dark.cia",
+      "output": "/FBI-Reloaded_dark.cia",
+      "message": "Downloading FBI-Reloaded_dark.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/FBI-Reloaded_dark.cia",
+      "message": "Installing FBI-Reloaded_dark.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/FBI-Reloaded_dark.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download FBI Reloaded (dark).3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/TheRealZora/FBI-Reloaded/releases/download/2.6.1/FBI-Reloaded_dark.3dsx",
+      "output": "%3DSX%/FBI-Reloaded_dark.3dsx",
+      "message": "Downloading FBI-Reloaded_dark.3dsx..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "TinyFormat",
+    "author": "javimadgit",
+    "description": "Quickly format system memory without going through system settings.",
+    "version": "v1.0.0",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 15,
+    "sheet_index": 0,
+    "last_updated": "2018-06-01 at 00:00 (UTC)",
+    "license": "gpl-3.0",
+    "preinstall_message": "WARNING: This formats system memory; back up your SD card and data first."
+   },
+   "Download TinyFormat.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/javimadgit/TinyFormat/releases/download/v1.0.0/TinyFormat_v1.0.0.zip",
+      "output": "/TinyFormat_v1.0.0.zip",
+      "message": "Downloading TinyFormat_v1.0.0.zip..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/TinyFormat_v1.0.0.zip",
+      "input": "^TinyFormat\\.cia$",
+      "output": "/TinyFormat.cia",
+      "message": "Extracting..."
+     },
+     {
+      "type": "installCia",
+      "file": "/TinyFormat.cia",
+      "message": "Installing TinyFormat.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/TinyFormat.cia",
+      "message": "Cleaning up..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/TinyFormat_v1.0.0.zip",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download TinyFormat.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/javimadgit/TinyFormat/releases/download/v1.0.0/TinyFormat_v1.0.0.zip",
+      "output": "/TinyFormat_v1.0.0.zip",
+      "message": "Downloading TinyFormat_v1.0.0.zip..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/TinyFormat_v1.0.0.zip",
+      "input": "^3ds/TinyFormat/(TinyFormat\\.3dsx)",
+      "output": "%3DSX%/TinyFormat.3dsx",
+      "message": "Extracting..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/TinyFormat_v1.0.0.zip",
+      "input": "^3ds/TinyFormat/(TinyFormat\\.smdh)",
+      "output": "%3DSX%/TinyFormat.smdh",
+      "message": "Extracting..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/TinyFormat_v1.0.0.zip",
+      "message": "Cleaning up..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "TIKdevil",
+    "author": "Kyraminol",
+    "description": "Batch installer for title tickets from a /tikdevil folder on your SD card.",
+    "version": "v0.2",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": -1,
+    "sheet_index": 0,
+    "last_updated": "2025-11-28 at 00:00 (UTC)",
+    "license": "gpl-3.0"
+   },
+   "Download TIKdevil.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/Kyraminol/TIKdevil/releases/download/v0.2/TIKdevil.cia",
+      "output": "/TIKdevil.cia",
+      "message": "Downloading TIKdevil.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/TIKdevil.cia",
+      "message": "Installing TIKdevil.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/TIKdevil.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download TIKdevil.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/Kyraminol/TIKdevil/releases/download/v0.2/TIKdevil.zip",
+      "output": "/TIKdevil.zip",
+      "message": "Downloading TIKdevil.zip..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/TIKdevil.zip",
+      "input": "^3ds/TIKdevil",
+      "output": "/3ds/TIKdevil",
+      "message": "Extracting..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/TIKdevil.zip",
+      "message": "Cleaning up..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "FirmMux",
+    "author": "nextcode4u",
+    "description": "Multi-system emulator bundle installer that fills the SD card with rom folders and firmwares for FCEUX, PicoDrive, and more.",
+    "version": "v1.0.4-beta8",
+    "category": [
+     "emulator",
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": -1,
+    "sheet_index": 0,
+    "last_updated": "2024-04-20 at 00:00 (UTC)",
+    "license": "gpl-3.0",
+    "preinstall_message": "Downloads a full SD-card bundle; only run this on a fresh SD card."
+   },
+   "Download FirmMux-SD.zip": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/nextcode4u/FirmMux/releases/download/v1.0.4-beta8/FirmMux-SD.zip",
+      "output": "/FirmMux-SD.zip",
+      "message": "Downloading FirmMux-SD.zip..."
+     },
+     {
+      "type": "extractFile",
+      "file": "/FirmMux-SD.zip",
+      "input": "",
+      "output": "/",
+      "message": "Extracting..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/FirmMux-SD.zip",
+      "message": "Cleaning up..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "hShop (3hs)",
+    "author": "hShop Team / erista",
+    "description": "Browse and install homebrew directly from the hShop servers. Requires CFW. The downloads below are provided by hShop.",
+    "version": "latest",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "icon_index": 7,
+    "sheet_index": 0,
+    "last_updated": "2024-11-22 at 00:00 (UTC)",
+    "license": "gpl-3.0",
+    "wiki": "https://hshop.erista.me/3hs"
+   },
+   "Download 3hs.cia": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://download2.erista.me/3hs/3hs.cia",
+      "output": "/3hs.cia",
+      "message": "Downloading 3hs.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/3hs.cia",
+      "message": "Installing 3hs.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/3hs.cia",
+      "message": "Cleaning up..."
+     }
+    ]
+   },
+   "Download 3hs.3dsx": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://download2.erista.me/3hs/3hs.3dsx",
+      "output": "%3DSX%/3hs.3dsx",
+      "message": "Downloading 3hs.3dsx..."
+     }
+    ]
+   }
+  }
+ ]
 }

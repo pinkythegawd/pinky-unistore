@@ -1,15 +1,14 @@
 {
-    "storeInfo": {
-        "title": "Pinky's Custom Store",
-        "author": "pinkythegawd (MikePinku)",
-        "description": "A custom Universal Updater store featuring exclusive homebrew, tools, and utilities for Nintendo 3DS/2DS",
-        "file": "pinky-store.unistore",
-        "url": "https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main/unistore/pinky-store.unistore",
-        "sheetURL": "https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main/icons/pinky-store.t3x",
-        "sheet": "pinky-store.t3x",
-        "bg_index": 0,
-        "bg_sheet": 0,
-        "version": 3,
-        "revision": 1
-    }
+ "title": "Pinky's Custom Store",
+ "author": "pinkythegawd (MikePinku)",
+ "description": "A curated Universal Updater store with working homebrew downloads for Nintendo 3DS/2DS: utilities, emulators, media and CFW tools.",
+ "file": "pinky-store.unistore",
+ "url": "https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main/unistore/pinky-store.unistore",
+ "infoURL": "https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main/unistore/pinky-store-info.json",
+ "sheet": "pinky-store.t3x",
+ "sheetURL": "https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main/icons/pinky-store.t3x",
+ "bg_index": 0,
+ "bg_sheet": 0,
+ "version": 3,
+ "revision": 2
 }

@@ -1,0 +1,15 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.pyc
+
+# Build helpers' temp output
+*.tmp
+.venv/
+
+# OS junk
+Thumbs.db
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
