@@ -25,7 +25,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = "https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main"
 
-REVISION = 2  # bump when store content or icons change
+REVISION = 3
 
 # ---------------------------------------------------------------------------
 # Icon order (icons/icons/<name>.png, 48x48) -> icon_index in the sprite sheet
@@ -833,8 +833,10 @@ def build_t3x(dest):
             im = im.resize((ICON_PX, ICON_PX), Image.LANCZOS)
         x, y = (i % COLS) * ICON_PX, (i // COLS) * ICON_PX
         atlas.paste(im, (x, y))
-        subs.append((x / ATLAS, 1.0 - (y + ICON_PX) / ATLAS,
-                     (x + ICON_PX) / ATLAS, 1.0 - y / ATLAS))
+        # tex3ds UV order: top = 1 - y/H (v of the sub's first pixel row),
+        # bottom = 1 - (y+h)/H (v axis runs bottom-up on the PICA)
+        subs.append((x / ATLAS, 1.0 - y / ATLAS,
+                     (x + ICON_PX) / ATLAS, 1.0 - (y + ICON_PX) / ATLAS))
 
     # PICA Morton swizzle per 8x8 tile
     def morton(x, y):
@@ -853,8 +855,13 @@ def build_t3x(dest):
                 for i in range(8):
                     r, g, b, a = px[tx * 8 + i, ty * 8 + j]
                     tile[j * 8 + i] = (r, g, b, a)
-            for r, g, b, a in (tile[morton(i % 8, i // 8)] for i in range(64)):
-                raw += bytes((a, b, g, r))  # ABGR order
+            # stream slot i holds the pixel whose Morton index equals i
+            pos=[None]*64
+            for yy in range(8):
+                for xx in range(8):
+                    pos[morton(xx,yy)] = tile[yy*8+xx]
+            for r,g,b,a in pos:
+                raw += bytes((a, b, g, r)) # ABGR byte order
 
     # compression header: none
     payload = bytearray()
