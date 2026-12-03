@@ -25,20 +25,21 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = "https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main"
 
-REVISION = 3
+REVISION = 4
 
 # ---------------------------------------------------------------------------
 # Icon order (icons/icons/<name>.png, 48x48) -> icon_index in the sprite sheet
 # ---------------------------------------------------------------------------
 ICONS = [
-    "anemone3ds", "3dscontroller", "3dsident", "3dshell", "bootntr",
-    "checkpoint", "cthulhu", "ctrmus", "daedalusx64", "dsp1",
-    "fastplaycoin", "fbi", "fourthtube", "ftpd", "gameyob",
-    "godmode9", "gytb", "jksm", "level256", "limeplayer",
-    "mgba", "nimbus", "notepad3ds", "notifymii", "picodrive",
-    "pomegranate", "quickreboot", "recovery", "retroarch", "satellazone",
-    "snes9x", "tiksweep", "twilightmenu", "updatesuppressor", "vice3ds",
-    "videoplayer",
+    "3dscontroller", "3dsident", "3dshell", "3hs", "anemone3ds",
+    "bootntr", "checkpoint", "cthulhu", "ctrmus", "daedalusx64",
+    "dsp1", "fastplaycoin", "fbi", "fbireloaded", "firmmux",
+    "fourthtube", "ftpd", "gameyob", "godmode9", "gytb",
+    "hbl", "jksm", "level256", "limeplayer", "lumaupdater", "mgba", "nimbus",
+    "notepad3ds", "notifymii", "picodrive", "pomegranate", "quickreboot",
+    "recovery", "retroarch", "satellazone", "snes9x", "storefront",
+    "thenaya", "tikdevil", "tiksweep", "tinyformat", "twilightmenu", "univup",
+    "updatesuppressor", "vice3ds", "videoplayer",
 ]
 ICON_INDEX = {name: i for i, name in enumerate(ICONS)}
 
@@ -189,7 +190,7 @@ def build_apps():
                 "Checkpoint.3dsx"),
         }))
 
-    A.append(app("fbi", "Homebrew Launcher", "fincs / devkitPro",
+    A.append(app("hbl", "Homebrew Launcher", "fincs / devkitPro",
         "The official Homebrew Launcher for 3DS. This CIA installs a home menu "
         "alias that boots the Homebrew Launcher when launched.",
         "v1.0", "2018-07-26T21:33:37Z", "gpl-2.0", "",
@@ -225,7 +226,7 @@ def build_apps():
                 "JKSM.3dsx"),
         }))
 
-    A.append(app("updatesuppressor", "Luma3DS Updater", "KunoichiZ / LumaTeam",
+    A.append(app("lumaupdater", "Luma3DS Updater", "KunoichiZ / LumaTeam",
         "Updates Luma3DS custom firmware to the latest release from GitHub "
         "directly on your console.",
         "v2.6", "2021-11-05T00:00:00Z", "gpl-3.0", "",
@@ -338,7 +339,7 @@ def build_apps():
             ],
         }, categories=["emulator", "utility"]))
 
-    A.append(app("fbi", "Universal-Updater", "Universal-Team",
+    A.append(app("univup", "Universal-Updater", "Universal-Team",
         "The app you are using right now: an easy to use store for 3DS and DS "
         "homebrew. Keep it up to date!",
         "v3.4.1", "2026-06-20T17:08:42Z", "gpl-3.0", "",
@@ -709,7 +710,7 @@ def build_apps():
             "Requires Luma3DS 'Enable game patching' selected in the "
             "Luma configuration menu."}))
 
-    A.append(app("updatesuppressor", "3DS Storefront", "Drake-Rochelle",
+    A.append(app("storefront", "3DS Storefront", "Drake-Rochelle",
         "Alternative homebrew storefront with HTML-style browsing of 3DS "
         "homebrew and freeware.",
         "V0.6", "2020-05-15T00:00:00Z", "mit", "",
@@ -719,7 +720,7 @@ def build_apps():
                 "3DS-Storefront.3dsx"),
         }, categories=["app", "utility"]))
 
-    A.append(app("updatesuppressor", "Thenaya", "HiddenRamblings",
+    A.append(app("thenaya", "Thenaya", "HiddenRamblings",
         "Amiibo cloning and backup tool for the 3DS.",
         "v0.8.3", "2025-10-18T00:00:00Z", "mit", "",
         {
@@ -731,7 +732,7 @@ def build_apps():
                 "Thenaya_v0.8.3.zip", [(r"^3ds/Thenaya", "/3ds/Thenaya")]),
         }))
 
-    A.append(app("fbi", "FBI Reloaded", "TheRealZora",
+    A.append(app("fbireloaded", "FBI Reloaded", "TheRealZora",
         "Enhanced FBI fork with extra features: theme tweaks and more.",
         "2.6.1", "2025-11-02T00:00:00Z", "mit", "",
         {
@@ -749,7 +750,7 @@ def build_apps():
                 "FBI-Reloaded_dark.3dsx"),
         }))
 
-    A.append(app("godmode9", "TinyFormat", "javimadgit",
+    A.append(app("tinyformat", "TinyFormat", "javimadgit",
         "Quickly format system memory without going through system settings.",
         "v1.0.0", "2018-06-01T00:00:00Z", "gpl-3.0", "",
         {
@@ -766,7 +767,7 @@ def build_apps():
             "WARNING: This formats system memory; back up your SD card and "
             "data first."}))
 
-    A.append(app("advmenu", "TIKdevil", "Kyraminol",
+    A.append(app("tikdevil", "TIKdevil", "Kyraminol",
         "Batch installer for title tickets from a /tikdevil folder on your "
         "SD card.",
         "v0.2", "2025-11-28T00:00:00Z", "gpl-3.0", "",
@@ -779,7 +780,7 @@ def build_apps():
                 "TIKdevil.zip", [(r"^3ds/TIKdevil", "/3ds/TIKdevil")]),
         }))
 
-    A.append(app("godmode9i", "FirmMux", "nextcode4u",
+    A.append(app("firmmux", "FirmMux", "nextcode4u",
         "Multi-system emulator bundle installer that fills the SD card with "
         "rom folders and firmwares for FCEUX, PicoDrive, and more.",
         "v1.0.4-beta8", "2024-04-20T00:00:00Z", "gpl-3.0", "",
@@ -791,7 +792,7 @@ def build_apps():
             "Downloads a full SD-card bundle; only run this on a fresh SD "
             "card."}))
 
-    A.append(app("ctrmus", "hShop (3hs)", "hShop Team / erista",
+    A.append(app("3hs", "hShop (3hs)", "hShop Team / erista",
         "Browse and install homebrew directly from the hShop servers. "
         "Requires CFW. The downloads below are provided by hShop.",
         "latest", "2024-11-22T00:00:00Z", "gpl-3.0", "",

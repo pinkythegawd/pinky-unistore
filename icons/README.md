@@ -19,51 +19,53 @@ The index of each icon equals its position in the `ICONS` list in
 
 | Index | Source PNG | Used by |
 |-------|------------|---------|
-| 0 | anemone3ds.png | Anemone3DS |
-| 1 | 3dscontroller.png | 3DSController |
-| 2 | 3dsident.png | 3DSident |
-| 3 | 3dshell.png | 3DShell |
-| 4 | bootntr.png | BootNTR Selector |
-| 5 | checkpoint.png | Checkpoint |
-| 6 | cthulhu.png | Cthulhu |
-| 7 | ctrmus.png | ctrmus, hShop (3hs) |
-| 8 | daedalusx64.png | DaedalusX64-3DS |
-| 9 | dsp1.png | DSP1 |
-| 10 | fastplaycoin.png | FastPlayCoin |
-| 11 | fbi.png | FBI, Homebrew Launcher, Universal-Updater, FBI Reloaded |
-| 12 | fourthtube.png | FourthTube |
-| 13 | ftpd.png | FTPD |
-| 14 | gameyob.png | GameYob |
-| 15 | godmode9.png | GodMode9, TinyFormat |
-| 16 | gytb.png | GYTB |
-| 17 | jksm.png | JKSM |
-| 18 | level256.png | Level256 Installer |
-| 19 | limeplayer.png | LimePlayer3DS |
-| 20 | mgba.png | mGBA |
-| 21 | nimbus.png | Pretendo (Nimbus) |
-| 22 | notepad3ds.png | Notepad3DS |
-| 23 | notifymii.png | NotifyMii |
-| 24 | picodrive.png | PicoDrive for 3DS |
-| 25 | pomegranate.png | Pomegranate |
-| 26 | quickreboot.png | Quick Reboot |
-| 27 | recovery.png | Recovery Tool 3DS |
-| 28 | retroarch.png | RetroArch |
-| 29 | satellazone.png | SatellaZone |
-| 30 | snes9x.png | Snes9x for 3DS |
-| 31 | tiksweep.png | tikSweep |
-| 32 | twilightmenu.png | TWiLight Menu++ |
-| 33 | updatesuppressor.png | Luma3DS Updater, UpdateSuppressor, 3DS Storefront, Thenaya |
-| 34 | vice3ds.png | vice3DS |
-| 35 | videoplayer.png | Video Player for 3DS |
-
-Icons not relevant to an entry are simply reused as a fallback marker; entries
-without a dedicated icon show the closest matching app's icon. If you'd like
-a unique icon per app, add a 48x48 PNG to `icons/icons/`, list its name in
-`ICONS` in the build script, and set that new index on the app entry.
-
----
-
-## Regenerating the sheet
+| 0 | 3dscontroller.png | 3DSController |
+| 1 | 3dsident.png | 3DSident |
+| 2 | 3dshell.png | 3DShell |
+| 3 | 3hs.png | hShop (3hs) |
+| 4 | anemone3ds.png | Anemone3DS |
+| 5 | bootntr.png | BootNTR Selector |
+| 6 | checkpoint.png | Checkpoint |
+| 7 | cthulhu.png | Cthulhu |
+| 8 | ctrmus.png | ctrmus |
+| 9 | daedalusx64.png | DaedalusX64-3DS |
+| 10 | dsp1.png | DSP1 |
+| 11 | fastplaycoin.png | FastPlayCoin |
+| 12 | fbi.png | FBI |
+| 13 | fbireloaded.png | FBI Reloaded |
+| 14 | firmmux.png | FirmMux |
+| 15 | fourthtube.png | FourthTube |
+| 16 | ftpd.png | FTPD |
+| 17 | gameyob.png | GameYob |
+| 18 | godmode9.png | GodMode9 |
+| 19 | gytb.png | GYTB |
+| 20 | hbl.png | Homebrew Launcher |
+| 21 | jksm.png | JKSM |
+| 22 | level256.png | Level256 Installer |
+| 23 | limeplayer.png | LimePlayer3DS |
+| 24 | lumaupdater.png | Luma3DS Updater |
+| 25 | mgba.png | mGBA |
+| 26 | nimbus.png | Pretendo (Nimbus) |
+| 27 | notepad3ds.png | Notepad3DS |
+| 28 | notifymii.png | NotifyMii |
+| 29 | picodrive.png | PicoDrive for 3DS |
+| 30 | pomegranate.png | Pomegranate |
+| 31 | quickreboot.png | Quick Reboot |
+| 32 | recovery.png | Recovery Tool 3DS |
+| 33 | retroarch.png | RetroArch |
+| 34 | satellazone.png | SatellaZone |
+| 35 | snes9x.png | Snes9x for 3DS |
+| 36 | storefront.png | 3DS Storefront |
+| 37 | thenaya.png | Thenaya |
+| 38 | tikdevil.png | TIKdevil |
+| 39 | tiksweep.png | tikSweep |
+| 40 | tinyformat.png | TinyFormat |
+| 41 | twilightmenu.png | TWiLight Menu++ |
+| 42 | univup.png | Universal-Updater |
+| 43 | updatesuppressor.png | UpdateSuppressor |
+| 44 | vice3ds.png | vice3DS |
+| 45 | videoplayer.png | Video Player for 3DS |
+ the sheet
 
 ```bash
 pip install pillow
