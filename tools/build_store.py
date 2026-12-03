@@ -25,7 +25,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = "https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main"
 
-REVISION = 4
+REVISION = 5
 
 # ---------------------------------------------------------------------------
 # Icon order (icons/icons/<name>.png, 48x48) -> icon_index in the sprite sheet
