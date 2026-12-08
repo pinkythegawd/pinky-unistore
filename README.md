@@ -47,83 +47,195 @@ store when the `revision` number increases.
 
 ---
 
-## Included applications (45)
+## Included applications (120)
+
+120 verified homebrew apps: a curated core plus 74 community discoveries sourced straight from each project's GitHub releases. The full table with every source repository lives in [APPS_LIST.md](APPS_LIST.md).
 
 ### Utilities & System Tools
 
 | App | Author | Version | Install options |
 |-----|--------|---------|-----------------|
-| FBI | Steveice10 (FBI-NH) | 2.6.1 | CIA, 3DSX |
-| Checkpoint | Bernardo Giordano | v5.3.0 | CIA, 3DSX |
-| Homebrew Launcher | fincs / devkitPro | v1.0 | CIA |
-| JKSM | J-D-K | 05.08.2020 | CIA, 3DSX |
-| 3DShell | joel16 | v5.1.0 | CIA, 3DSX |
-| GodMode9 | d0k3 | v2.2.3 | FIRM → `/luma/payloads` |
-| Universal-Updater | Universal-Team | v3.4.1 | CIA, 3DSX |
-| FTPD | mtheall | v3.2.1 | CIA, 3DSX |
-| 3DSident | joel16 | 0.94 | CIA, 3DSX |
-| Notepad3DS | Maeve | 1.1.2 | CIA, 3DSX |
-| Recovery Tool 3DS | joel16 | v1.40 | CIA, 3DSX |
-| FastPlayCoin | CorySanin | v1.0 | CIA, 3DSX |
-| BootNTR Selector | Nanquitas | v2.13.7 | 3DSX |
-| tikSweep | DanTheMan827 | v1.1.2 | CIA, 3DSX |
-| UpdateSuppressor | GiantBlargg | v0.2.0 | CIA, 3DSX |
-| NotifyMii | Ryuzaki-MrL | 1.2 | CIA, 3DSX |
-| Quick Reboot | Asellus | v1.0.1 | CIA, 3DSX |
-| Luma3DS Updater | KunoichiZ | v2.6 | CIA, 3DSX |
-| DSP1 | zoogie | v1.0 | CIA, 3DSX |
-| 3DSController | CTurt | 0.6 | CIA, 3DSX |
-| Cthulhu | Ryuzaki-MrL | 1.3.5 | 3DSX |
+| 3DS Drop | lafiabrew | v1.0.0 | CIA, 3DSX |
+| 3DS Recorder | BolgarMaxym97 | v2.0.3 | CIA, 3DSX |
 | 3DS Storefront | Drake-Rochelle | V0.6 | 3DSX |
-| Thenaya | HackerRamb | v0.8.3 | CIA, 3DSX |
-| FBI Reloaded | TheRealZora | 2.6.1 | CIA/3DSX, dark & light |
-| TinyFormat | javimadgit | v1.0.0 | CIA, 3DSX |
-| TIKdevil | Kyraminol | v0.2 | CIA, 3DSX |
+| 3DSController | CTurt | 0.6 | CIA, ZIP extract |
+| 3dsDirStat | Phibonacci | v1.0 | CIA, 3DSX |
+| 3dsDL | ankushKun | v0.10.0 | CIA, 3DSX |
+| 3DShell | joel16 | v5.1.0 | CIA, 3DSX |
+| 3DSident | joel16 | 0.94 | CIA, 3DSX |
+| Bandolero 3DS | Tristanabs | 2.3.1_NX2 | CIA, 3DSX |
+| BootNTR Selector | Nanquitas | v2.13.7 | 3DSX |
+| BootNTR Selector (ntr-hr) | xzn / PabloMK7 | v0.3.9.0 | CIA |
+| Cement | Synaelle | v1.7.1 | CIA, 3DSX |
+| Checkpoint | Bernardo Giordano | v5.3.0 | CIA, 3DSX |
+| Comet | verypedro | v3.4 | CIA, 3DSX |
+| Cthulhu | Ryuzaki-MrL | 1.3.5 | 3DSX |
+| DSP1 | zoogie | v1.0 | CIA, 3DSX |
+| FastPlayCoin | CorySanin / MrCheeze | v1.0 | CIA, 3DSX |
+| FBI | Steveice10 | 2.6.1 | CIA, 3DSX |
+| FBI Reloaded | TheRealZora | 2.6.1 | CIA, 3DSX |
+| FBI Reloaded (FR) | cooolgamer | 1.1.0 | CIA, 3DSX |
+| Fire TV Remote | kaiwalyaharkare | v1.0.1 | CIA, 3DSX |
+| FirmMux | nextcode4u | v1.0.4-beta8 | ZIP extract |
+| FTB | fosterbarnes | v0.0.56 | CIA, 3DSX |
+| FTPD | mtheall | v3.2.1 | CIA, 3DSX |
+| GameVault Exporter | domhit | v0.1.1 | CIA, ZIP extract |
+| Glyph3D | Guzzler829 | v1.0.0 | CIA, 3DSX |
+| GodMode9 | d0k3 | v2.2.3 | ZIP extract |
+| GodMode9 Cart Fixer | skawo | 2.00 | FIRM |
+| Homebrew Launcher | fincs / devkitPro | v1.0 | CIA |
+| Homebrew Menu (official) | devkitPro | v2.4.4 | ZIP extract |
+| hShop (3hs) | hShop Team / erista | latest | CIA, 3DSX |
+| JKSM | J-D-K | 05.08.2020 | CIA, 3DSX |
+| LocalSend 3DS | thevalmarch | v1.1.0 | CIA, 3DSX |
+| Luma3DS Updater | KunoichiZ / LumaTeam | v2.6 | CIA, ZIP extract |
+| NightClock | Michele-3ds | v1.04 | CIA, 3DSX |
+| Notepad3DS | Maeve | 1.1.2 | CIA, 3DSX |
+| NotifyMii | Ryuzaki-MrL | 1.2 | CIA, ZIP extract |
+| NSA | tinaut1986 | v1.1.6 | CIA, 3DSX |
+| PadTest | lafiabrew | v1.0.0 | CIA, 3DSX |
+| PictoRelay | ShinMikite | v1.5.12 | CIA |
+| Plustendo | Plustendo | 1.0.1 | CIA, 3DSX |
 | Pomegranate | sheepy0125 | v1.1.5 | CIA, 3DSX |
-| hShop (3hs) | hShop Team | latest | CIA, 3DSX |
+| Quick Reboot | Asellus / AlbertoSONIC | v1.0.1 | CIA, ZIP extract |
+| Recovery Tool 3DS | joel16 | v1.40 | CIA, 3DSX |
+| ReSharp3DS | saiitanaa | v2.3.6 | CIA, 3DSX |
+| Roku Remote 3DS | nohsaidnottoplay-blip | Roku-Remote-3DS-v1.4.0 | CIA, 3DSX |
+| SpeedyFTP | Octoblimp | v1.0.5 | CIA, 3DSX |
+| SysMon | Just-a-Spider | v0.3.5 | CIA, 3DSX |
+| Thenaya | HiddenRamblings | v0.8.3 | CIA, ZIP extract |
+| TIKdevil | Kyraminol | v0.2 | CIA, ZIP extract |
+| tikSweep | DanTheMan827 | v1.1.2 | CIA, ZIP extract |
+| TinyFormat | javimadgit | v1.0.0 | CIA, ZIP extract |
+| Tomodachi Life Save Editor | kiyoshithekidd | v1.0.4 | CIA, 3DSX |
+| Tor3DS | DisLoPik | v1.0 | CIA, ZIP extract |
+| UC2 Calibrations | cylin577 | v2.0.0 | CIA, 3DSX |
+| Universal-Updater | Universal-Team | v3.4.1 | CIA, 3DSX |
+| UpdateSuppressor | GiantBlargg | v0.2.0 | CIA, ZIP extract |
 
-### Emulators
+### Emulators & Retro Gaming
 
 | App | Author | Version | Install options |
 |-----|--------|---------|-----------------|
-| mGBA | endrift | 0.10.5 | CIA, 3DSX |
-| TWiLight Menu++ | DS-Homebrew | v27.25.1 | Full package |
-| RetroArch | libretro | v1.21.0 | CIA, 3DSX |
-| Snes9x for 3DS | bubble2k16 | v1.30 | CIA, 3DSX + SMDH + top screen |
-| PicoDrive for 3DS | bubble2k16 | v0.94 | CIA, 3DSX + SMDH + top screen |
+| ctr64 | gl91306 | v0.9.5 | CIA |
 | DaedalusX64-3DS | MasterFeizz | v1.0 | CIA, 3DSX |
 | GameYob | Drenn / SombrAbsol | 1.0.8 | CIA, 3DSX |
-| vice3DS | badda71 | 2.4.2 | CIA, 3DSX |
 | LimePlayer3DS | oreo639 | v0.0.10 | 3DSX |
-| FourthTube | erievs | b34.1 | CIA, 3DSX |
-| Video Player for 3DS | Core 2 Extreme | v1.8.0 | CIA, 3DSX, Old3DS high-RAM CIA |
-| ctrmus | deltabeard | v0.5.3 | CIA, 3DSX |
-| GYTB | MechanicalDragon0687 | 1.0 | CIA, 3DSX |
-| Anemone3DS | astronautlevel2 | v3.0.1 | CIA, 3DSX |
-| BootNTR Selector | Nanquitas | v2.13.7 | 3DSX |
-| Level256 Installer | Tekito-256 | v2.0.0 | CIA |
-| SatellaZone | MegaPika | 2.2.1 | Luma title patch (USA/EUR) |
-| Pretendo (Nimbus) | Pretendo Network | v2.2.0 | CIA, 3DSX |
-| FirmMux | nextcode4u | v1.0.4-beta8 | SD-root bundle |
+| mGBA | endrift | 0.10.5 | CIA, ZIP extract |
+| PicoDrive for 3DS | bubble2k16 | v0.94 | CIA, ZIP extract |
+| RetroArch | libretro | v1.21.0 | CIA, ZIP extract |
+| Snes9x for 3DS | bubble2k16 | v1.30 | CIA, ZIP extract |
+| TWiLight Menu++ | Rocket Robz / DS-Homebrew | v27.25.1 | CIA, ZIP extract |
+| vice3DS | badda71 | 2.4.2 | CIA, 3DSX |
 
-*(Some apps appear under more than one grouping above; the store itself lists
-them once each, 120 apps total.)*
+### Save Managers & Sync
+
+| App | Author | Version | Install options |
+|-----|--------|---------|-----------------|
+| 3DS SaveSync | programgames | v3.15.0 | CIA, 3DSX |
+| CloudPoint | dwalker109 | 0.9.2 | CIA, 3DSX |
+| DaeMoon | mirusu400 | v0.1.2 | CIA |
+| RomM Save Sync | owenlejeune | v0.3.0 | CIA, 3DSX |
+
+### Media Players & Streaming
+
+| App | Author | Version | Install options |
+|-----|--------|---------|-----------------|
+| 3DSoundShell | Adritrain09 | V0.99 | CIA, 3DSX |
+| 3DSTP Tracker Player | maximalmax90 | v1.0.3 | 3DSX |
+| Canary Music | narayanx | v1.3.0 | CIA, 3DSX |
+| ClouDS Music | cadl | v1.3.0 | CIA, 3DSX |
+| ctrmus | deltabeard / Mahyar Koshkouei | v0.5.3 | CIA, 3DSX |
+| CyberPlayer 3DS | Taifuoguru | 1.0.7 | CIA, 3DSX |
+| Descry | patausx | v1.0.7 | CIA, 3DSX |
+| DualPlex | thoughts3rased | V1.1 | CIA, 3DSX |
+| FourthTube | erievs / Core 2 Extreme | b34.1 | CIA, 3DSX |
+| GYTB | MrCheeze / MechanicalDragon0687 | 1.0 | CIA, ZIP extract |
+| MIVF Player | Oldhimaster1 | 0.1.1_preview | CIA |
+| PandaFlow | PandaAkiraNakai | v1.1.0 | 3DSX |
+| Plex3DS | herdlevar | v0.2.16 | CIA, 3DSX |
+| SpotiBacan | ohquebacan | v1.2 | CIA |
+| Spotify3DS | avncharlie | 1.5.3 | CIA, 3DSX |
+| StreaMu | imissuuuu | v1.5.1 | CIA, 3DSX |
+| SZMY Music Player | czyrustuazon | 1.1.2 | CIA, 3DSX |
+| Topos Video Player | mockmodular | 1.12.3.4 | CIA |
+| Video Player for 3DS | Core 2 Extreme | v1.8.0 | CIA, 3DSX |
+
+### Messaging & Social
+
+| App | Author | Version | Install options |
+|-----|--------|---------|-----------------|
+| AAhead (Telegram) | Memetrix | v0.1.0 | CIA |
+| AuroraChat | Unitendo | v7.1 | CIA, 3DSX |
+| ChatNow | jamesrhg | v1.0.3 | CIA |
+| DingPlay Chat | Sonalpt | v0.1.2 | CIA, 3DSX |
+| FriendMii | joel16 | v1.00 | CIA, 3DSX |
+| Indigo | ewanc26 | v0.21.0 | 3DSX |
+| Line for 3DS | Core 2 Extreme | v2.0.0.1 | CIA, 3DSX |
+| NoteRoom | SprtnDio | v4.6 | CIA, 3DSX |
+| TriCord | 2b-zipper | v0.6.1 | CIA |
+| Whats3DS | KaykCaputo | v0.1.7 | CIA, 3DSX |
+
+### Web & Reading
+
+| App | Author | Version | Install options |
+|-----|--------|---------|-----------------|
+| 3DS Google Maps | Oldhimaster1 | v2.3.1 | CIA, 3DSX |
+| AO3 on 3DS | bird-eater | V1.0.2 | 3DSX |
+| Booru3DS | Misakii-P | v1.3 | CIA, 3DSX |
+| Lynx for 3DS | PeterWarrington | 2.0.1 | CIA, 3DSX |
+
+### Games & Playable
+
+| App | Author | Version | Install options |
+|-----|--------|---------|-----------------|
+| CTGP-7 Launcher | PabloMK7 | v1.1 | CIA |
+| CTGP-7 Mod Manager | Team BrewSearch | v1.0.0 | CIA, 3DSX |
+| Magic Draw | natsuneco | v2.2.0 | CIA, 3DSX |
+| PocketPKMN | Medarotter26 | v0.97 | CIA, 3DSX |
+| RetroBrew | yousefnajjar101 | v2.1.1 | CIA, 3DSX |
+| Scratch Everywhere | ScratchEverywhere | 1.3 | CIA, 3DSX |
+
+### Creative & Customization
+
+| App | Author | Version | Install options |
+|-----|--------|---------|-----------------|
+| Anemone3DS | astronautlevel2 | v3.0.1 | CIA, 3DSX |
+| CyberCamera | Taifuoguru | 1.1 | CIA, 3DSX |
+| PixelPix3D | z-alzayer | v1.17 | CIA, 3DSX |
+| Pocket Compiler | PlanetDogeCodes | v1.0.0 | 3DSX |
+
+### CFW & Firmware Tools
+
+| App | Author | Version | Install options |
+|-----|--------|---------|-----------------|
+| 3DSRPC Luma Plugin | SirWaffly | v1.0.0 | download |
+| AuroraOS Installer | Team AuroraOS | v1.2 | CIA, 3DSX |
+| Level256 Installer | Tekito-256 | v2.0.0 | CIA |
+| Omni10 | Omni-3DS | v1.1.2 | ZIP extract |
+| SatellaZone | MegaPika | 2.2.1 | Luma title patch |
+
+### More Tools
+
+| App | Author | Version | Install options |
+|-----|--------|---------|-----------------|
+| Pretendo (Nimbus) | Pretendo Network | v2.2.0 | CIA, ZIP extract |
+
+*(120 apps total — the store lists each one exactly once.)*
 
 ### What each format means
 
 - **CIA** — installed to the HOME menu (requires CFW)
 - **3DSX** — copied to `/3ds/` for the Homebrew Launcher
-- **FIRM** — firmware payload, copied into `/luma/payloads/` for Luma's
-  chainloader
+- **FIRM** — firmware payload, copied into `/luma/payloads/` for Luma's chainloader
 - **Luma title patch** — ROM-hack style overlay written into `/luma/titles/`
-
----
+- **ZIP extract** — extracted from a downloaded zip archive; paths are shown inside Universal-Updater
 
 ## Store URLs
 
 | File | URL |
 |------|-----|
-| Store (`revision 2`) | `https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main/unistore/pinky-store.unistore` |
+| Store (latest revision with verified URLs) | | `https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main/unistore/pinky-store.unistore` |
 | Icon sheet | `https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main/icons/pinky-store.t3x` |
 | Info JSON | `https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main/unistore/pinky-store-info.json` |
 

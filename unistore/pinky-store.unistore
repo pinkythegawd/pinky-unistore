@@ -11,7 +11,7 @@
   "bg_index": 0,
   "bg_sheet": 0,
   "version": 3,
-  "revision": 6
+  "revision": 7
  },
  "storeContent": [
   {
@@ -4802,7 +4802,7 @@
     "title": "NightClock",
     "author": "Michele-3ds",
     "description": "A relaxing clock app for the Nintendo 3DS.",
-    "version": "NightClock1.04",
+    "version": "v1.04",
     "category": [
      "utility"
     ],
@@ -5014,7 +5014,7 @@
     "title": "Tor3DS",
     "author": "DisLoPik",
     "description": "Browse .onion services from your 3DS through the Tor network (client side on 3DS, proxy on PC).",
-    "version": "cia",
+    "version": "v1.0",
     "category": [
      "utility"
     ],
