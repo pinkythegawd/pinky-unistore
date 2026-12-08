@@ -91,9 +91,7 @@ The full table with every source repository lives in
 | 3dsDirStat | Phibonacci | v1.0 | CIA, 3DSX |
 | 3dsDL | ankushKun | v0.10.0 | CIA, 3DSX |
 | 3DShell | joel16 | v5.1.0 | CIA, 3DSX |
-| LocalSend 3DS | thevalmarch | v1.1.0 | CIA, 3DSX |
 | 3DSident | joel16 | 0.94 | CIA, 3DSX |
-| FTPD | mtheall | v3.2.1 | CIA, 3DSX |
 | Bandolero 3DS | Tristanabs | 2.3.1_NX2 | CIA, 3DSX |
 | BootNTR Selector | Nanquitas | v2.13.7 | 3DSX |
 | BootNTR Selector (ntr-hr) | xzn / PabloMK7 | v0.3.9.0 | CIA |
@@ -107,30 +105,32 @@ The full table with every source repository lives in
 | FBI Reloaded | TheRealZora | 2.6.1 | CIA, 3DSX |
 | FBI Reloaded (FR) | cooolgamer | 1.1.0 | CIA, 3DSX |
 | Fire TV Remote | kaiwalyaharkare | v1.0.1 | CIA, 3DSX |
+| FirmMux | nextcode4u | v1.0.4-beta8 | ZIP extract |
 | FTB | fosterbarnes | v0.0.56 | CIA, 3DSX |
+| FTPD | mtheall | v3.2.1 | CIA, 3DSX |
 | GameVault Exporter | domhit | v0.1.1 | CIA, ZIP extract |
 | Glyph3D | Guzzler829 | v1.0.0 | CIA, 3DSX |
-| FirmMux | nextcode4u | v1.0.4-beta8 | ZIP extract |
 | GodMode9 | d0k3 | v2.2.3 | FIRM → `/luma/payloads` |
 | Homebrew Launcher | fincs / devkitPro | v1.0 | CIA |
 | Homebrew Menu (official) | devkitPro | v2.4.4 | ZIP extract |
 | hShop (3hs) | hShop Team | latest | CIA, 3DSX |
 | Level256 Installer | Tekito-256 | v2.0.0 | CIA |
+| LocalSend 3DS | thevalmarch | v1.1.0 | CIA, 3DSX |
 | Luma3DS Updater | KunoichiZ | v2.6 | CIA, 3DSX |
 | NightClock | Michele-3ds | v1.04 | CIA, 3DSX |
-| PadTest | lafiabrew | v1.0.0 | CIA, 3DSX |
 | Notepad3DS | Maeve | 1.1.2 | CIA, 3DSX |
 | NotifyMii | Ryuzaki-MrL | 1.2 | CIA, 3DSX |
 | NSA | tinaut1986 | v1.1.6 | CIA, 3DSX |
+| PadTest | lafiabrew | v1.0.0 | CIA, 3DSX |
 | PictoRelay | ShinMikite | v1.5.12 | CIA |
-| Pomegranate | sheepy0125 | v1.1.5 | CIA, 3DSX |
 | Plustendo | Plustendo | 1.0.1 | CIA, 3DSX |
+| Pomegranate | sheepy0125 | v1.1.5 | CIA, 3DSX |
 | Quick Reboot | Asellus | v1.0.1 | CIA, 3DSX |
-| ReSharp3DS | saiitanaa | v2.3.6 | CIA, 3DSX |
 | Recovery Tool 3DS | joel16 | v1.40 | CIA, 3DSX |
+| ReSharp3DS | saiitanaa | v2.3.6 | CIA, 3DSX |
 | Roku Remote 3DS | nohsaidnottoplay-blip | v1.4.0 | CIA, 3DSX |
-| SysMon | Just-a-Spider | v0.3.5 | CIA, 3DSX |
 | SpeedyFTP | Octoblimp | v1.0.5 | CIA, 3DSX |
+| SysMon | Just-a-Spider | v0.3.5 | CIA, 3DSX |
 | Thenaya | HackerRamb | v0.8.3 | CIA, 3DSX |
 | TIKdevil | Kyraminol | v0.2 | CIA, 3DSX |
 | tikSweep | DanTheMan827 | v1.1.2 | CIA, 3DSX |
@@ -138,9 +138,8 @@ The full table with every source repository lives in
 | Tomodachi Life Save Editor | kiyoshithekidd | v1.0.4 | CIA, 3DSX |
 | Tor3DS | DisLoPik | v1.0 | CIA, ZIP extract |
 | UC2 Calibrations | cylin577 | v2.0.0 | CIA, 3DSX |
-| UpdateSuppressor | GiantBlargg | v0.2.0 | CIA, 3DSX |
 | Universal-Updater | Universal-Team | v3.4.1 | CIA, 3DSX |
-
+| UpdateSuppressor | GiantBlargg | v0.2.0 | CIA, 3DSX |
 </details>
 
 <details>
