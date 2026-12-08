@@ -1,6 +1,11 @@
+<div align="center">
+  <img src="assets/banner.svg" alt="Pinky's UniStore — free & legal homebrew for Nintendo 3DS, one tap install straight from Universal-Updater" width="100%">
+</div>
+
 # Pinky's Custom Universal Updater Store
 
-![Version](https://img.shields.io/badge/version-2.0.0-blue.svg)
+![Version](https://img.shields.io/badge/version-2.1-important.svg)
+![Apps](https://img.shields.io/badge/apps%20included-120-ff4f9a.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 ![Platform](https://img.shields.io/badge/platform-3DS%2F2DS-red.svg)
 
