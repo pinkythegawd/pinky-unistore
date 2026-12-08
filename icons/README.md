@@ -7,7 +7,7 @@ This directory contains the icon sprite sheet shipped with the UniStore.
 ## Files
 
 - `pinky-store.t3x` — generated icon sheet (tex3ds-compatible, RGBA8888,
-  512x512 atlas, 36 icons at 48x48, no compression)
+  512x512 atlas, 120 icons at 48x48, no compression)
 - `icons/` — the 48x48 source PNGs, one per app
 
 ---
@@ -31,7 +31,7 @@ The index of each icon equals its position in the `ICONS` list in
 | 9 | daedalusx64.png | DaedalusX64-3DS |
 | 10 | dsp1.png | DSP1 |
 | 11 | fastplaycoin.png | FastPlayCoin |
-| 12 | fbi.png | FBI |
+| 12 | fbi.png | FBI / Homebrew Launcher |
 | 13 | fbireloaded.png | FBI Reloaded |
 | 14 | firmmux.png | FirmMux |
 | 15 | fourthtube.png | FourthTube |
@@ -65,20 +65,81 @@ The index of each icon equals its position in the `ICONS` list in
 | 43 | updatesuppressor.png | UpdateSuppressor |
 | 44 | vice3ds.png | vice3DS |
 | 45 | videoplayer.png | Video Player for 3DS |
- the sheet
-
-```bash
-pip install pillow
-python tools/build_store.py
-```
-
-The generator produces the same layout tex3ds's `--atlas -f rgba -z auto`
-would produce (sub-image UVs in a 512x512 power-of-two atlas, Morton-swizzled
-8x8 tiles, ABGR byte order, single uncompressed payload).
-
----
-
-## Icon requirements
+| 46 | retrobrew.png | RetroBrew |
+| 47 | pocketpkmn.png | PocketPKMN |
+| 48 | firetvremote.png | Fire TV Remote |
+| 49 | ftb.png | FTB |
+| 50 | fbifrench.png | FBI Reloaded (FR) |
+| 51 | recorder3ds.png | 3DS Recorder |
+| 52 | tomodachi.png | Tomodachi Life Save Editor |
+| 53 | 3dsdl.png | 3dsDL |
+| 54 | savesync.png | 3DS SaveSync |
+| 55 | nsa.png | NSA |
+| 56 | cement.png | Cement |
+| 57 | cloudpoint.png | CloudPoint |
+| 58 | ntrhr.png | BootNTR Selector (ntr-hr) |
+| 59 | romm.png | RomM Save Sync |
+| 60 | gamevault.png | GameVault Exporter |
+| 61 | glyph3d.png | Glyph3D |
+| 62 | dirstat.png | 3dsDirStat |
+| 63 | localsend.png | LocalSend 3DS |
+| 64 | sysmon.png | SysMon |
+| 65 | hbmenu.png | Homebrew Menu (official) |
+| 66 | drop3ds.png | 3DS Drop |
+| 67 | padtest.png | PadTest |
+| 68 | ctgp7mm.png | CTGP-7 Mod Manager |
+| 69 | uc2.png | UC2 Calibrations |
+| 70 | bandolero3ds.png | Bandolero 3DS |
+| 71 | cartfixer.png | GodMode9 Cart Fixer |
+| 72 | dsrpc.png | 3DSRPC Luma Plugin |
+| 73 | spotibacan.png | SpotiBacan |
+| 74 | plex3ds.png | Plex3DS |
+| 75 | ctr64.png | ctr64 |
+| 76 | ao33ds.png | AO3 on 3DS |
+| 77 | speedyftp.png | SpeedyFTP |
+| 78 | dualplex3ds.png | DualPlex |
+| 79 | whats3ds.png | Whats3DS |
+| 80 | omni10.png | Omni10 |
+| 81 | daemoon.png | DaeMoon |
+| 82 | descry.png | Descry |
+| 83 | rokuremote.png | Roku Remote 3DS |
+| 84 | chatnow.png | ChatNow |
+| 85 | magicdraw.png | Magic Draw |
+| 86 | gmaps3ds.png | 3DS Google Maps |
+| 87 | aurorachat.png | AuroraChat |
+| 88 | noteroom.png | NoteRoom |
+| 89 | tricord.png | TriCord |
+| 90 | resharp.png | ReSharp3DS |
+| 91 | scratch.png | Scratch Everywhere |
+| 92 | booru3ds.png | Booru3DS |
+| 93 | dingplay.png | DingPlay Chat |
+| 94 | nightclock.png | NightClock |
+| 95 | telegram3ds.png | AAhead (Telegram) |
+| 96 | lynx3ds.png | Lynx for 3DS |
+| 97 | pocketcompiler.png | Pocket Compiler |
+| 98 | cybercamera.png | CyberCamera |
+| 99 | tor3ds.png | Tor3DS |
+| 100 | pixelpix.png | PixelPix3D |
+| 101 | ctgp7launcher.png | CTGP-7 Launcher |
+| 102 | line3ds.png | Line for 3DS |
+| 103 | friendmii.png | FriendMii |
+| 104 | soundshell.png | 3DSoundShell |
+| 105 | topos.png | Topos Video Player |
+| 106 | streamu.png | StreaMu |
+| 107 | pandaflow.png | PandaFlow |
+| 108 | cyberplayer.png | CyberPlayer 3DS |
+| 109 | szmy.png | SZMY Music Player |
+| 110 | mivf.png | MIVF Player |
+| 111 | canary3ds.png | Canary Music |
+| 112 | dstp.png | 3DSTP Tracker Player |
+| 113 | cloudsmusic.png | ClouDS Music |
+| 114 | spotify3ds.png | Spotify3DS |
+| 115 | aurorainstall.png | AuroraOS Installer |
+| 116 | plustendo.png | Plustendo |
+| 117 | pictorelay.png | PictoRelay |
+| 118 | indigo.png | Indigo |
+| 119 | comet.png | Comet |
+Icon requirements
 
 - 48x48 PNG (RGBA, transparent background recommended)
 - Named exactly like the app key used in `ICONS` (lowercase, no spaces)

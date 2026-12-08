@@ -25,7 +25,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = "https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main"
 
-REVISION = 5
+REVISION = 6
 
 # ---------------------------------------------------------------------------
 # Icon order (icons/icons/<name>.png, 48x48) -> icon_index in the sprite sheet
@@ -40,6 +40,21 @@ ICONS = [
     "recovery", "retroarch", "satellazone", "snes9x", "storefront",
     "thenaya", "tikdevil", "tiksweep", "tinyformat", "twilightmenu", "univup",
     "updatesuppressor", "vice3ds", "videoplayer",
+    "retrobrew", "pocketpkmn", "firetvremote", "ftb", "fbifrench",
+    "recorder3ds", "tomodachi", "3dsdl", "savesync", "nsa",
+    "cement", "cloudpoint", "ntrhr", "romm", "gamevault",
+    "glyph3d", "dirstat", "localsend", "sysmon", "hbmenu",
+    "drop3ds", "padtest", "ctgp7mm", "uc2", "bandolero3ds",
+    "cartfixer", "dsrpc", "spotibacan", "plex3ds", "ctr64",
+    "ao33ds", "speedyftp", "dualplex3ds", "whats3ds", "omni10",
+    "daemoon", "descry", "rokuremote", "chatnow", "magicdraw",
+    "gmaps3ds", "aurorachat", "noteroom", "tricord", "resharp",
+    "scratch", "booru3ds", "dingplay", "nightclock", "telegram3ds",
+    "lynx3ds", "pocketcompiler", "cybercamera", "tor3ds", "pixelpix",
+    "ctgp7launcher", "line3ds", "friendmii", "soundshell", "topos",
+    "streamu", "pandaflow", "cyberplayer", "szmy", "mivf",
+    "canary3ds", "dstp", "cloudsmusic", "spotify3ds", "aurorainstall",
+    "plustendo", "pictorelay", "indigo", "comet",
 ]
 ICON_INDEX = {name: i for i, name in enumerate(ICONS)}
 
@@ -156,6 +171,47 @@ def app(icon, title, author, description, version, last_updated, license_,
     for name, script in options.items():
         e[name] = {"script": script}
     return e
+
+
+
+def _load_github_apps():
+    """Load the 74 GitHub-sourced app specs (tools/github_apps.json) and turn
+    them into UniStore entries with verified release-download options."""
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                        "github_apps.json")
+    with open(path, encoding="utf8") as f:
+        specs = json.load(f)
+
+    out = []
+    for spec in specs:
+        options = {}
+        for key, o in spec["options"].items():
+            kind = o[0]
+            if kind in ("cia", "3dsx"):
+                options[key] = (cia_option(o[1], o[2]) if kind == "cia"
+                                else three_dsx_option(o[1], o[2]))
+            elif kind == "zipextract":
+                options[key] = zip_extract_option(o[1], o[2], o[3])
+            elif kind == "zipextract4":
+                pulls = list(zip(o[3] if isinstance(o[3], list) else [o[3]],
+                                 o[4] if isinstance(o[4], list) else [o[4]]))
+                options[key] = zip_extract_option(o[1], "omni10.zip", pulls)
+            elif kind in ("zipextract2", "zipextract3"):
+                script = []
+                outs = [x for x in o[3:] if isinstance(x, str)]
+                urls = [x for x in o[1:3] if isinstance(x, str) and x.startswith("http")]
+                for url, outp in zip(urls, outs):
+                    script.append({"type": "downloadFile", "file": url,
+                                   "output": outp, "message": "Downloading..."})
+                options[key] = script
+            else:
+                raise ValueError("unknown kind %r for %s" % (kind, spec["repo"]))
+        out.append(app(spec["icon"], spec["title"], spec["author"],
+                       spec["desc"], spec["version"],
+                       spec["last_updated"], "", "",
+                       options, categories=spec["cats"],
+                       extra={"github": "https://github.com/" + spec["repo"]}))
+    return out
 
 
 def build_apps():
@@ -803,6 +859,8 @@ def build_apps():
                 "https://download2.erista.me/3hs/3hs.3dsx", "3hs.3dsx"),
         }, extra={"wiki": "https://hshop.erista.me/3hs"}))
 
+    A.extend(_load_github_apps())
+
     return A
 
 
@@ -819,8 +877,10 @@ def build_t3x(dest):
     icons_dir = os.path.join(ROOT, "icons", "icons")
     # NOTE: ICONS order must match ICON_INDEX; assert below
     ICON_PX = 48
-    ATLAS = 512  # power of two, 10 x 10 grid of 48px icons
+    # power of two atlas: 512 fits 10x10 = 100 icons; 1024 fits 120
+    ATLAS = 512 if len(ICONS) <= (512 // ICON_PX) ** 2 else 1024
     COLS = ATLAS // ICON_PX
+    assert len(ICONS) <= COLS * COLS, "icon sheet overflow"
 
     atlas = Image.new("RGBA", (ATLAS, ATLAS), (0, 0, 0, 0))
     subs = []

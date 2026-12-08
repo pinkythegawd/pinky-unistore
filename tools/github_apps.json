@@ -1,0 +1,1817 @@
+[
+ {
+  "repo": "yousefnajjar101/retrobrew3ds",
+  "icon": "retrobrew",
+  "title": "RetroBrew",
+  "author": "yousefnajjar101",
+  "desc": "A homebrew store for the 3DS with free, legal retro homebrew games.",
+  "cats": [
+   "utility",
+   "theme"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/yousefnajjar101/retrobrew3ds/releases/download/v2.1.1/retrobrew3ds.cia",
+    "retrobrew3ds.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/yousefnajjar101/retrobrew3ds/releases/download/v2.1.1/retrobrew3ds.3dsx",
+    "retrobrew3ds.3dsx"
+   ]
+  },
+  "version": "v2.1.1",
+  "last_updated": "2026-11-30",
+  "lamp": ""
+ },
+ {
+  "repo": "Medarotter26/PocketPKMN",
+  "icon": "pocketpkmn",
+  "title": "PocketPKMN",
+  "author": "Medarotter26",
+  "desc": "PokeWalker companion for the 3DS: wander, catch Pokemon and send steps to your PokeWalker.",
+  "cats": [
+   "game"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/Medarotter26/PocketPKMN/releases/download/v0.97/pocketpkmn.cia",
+    "pocketpkmn.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/Medarotter26/PocketPKMN/releases/download/v0.97/pocketpkmn.3dsx",
+    "pocketpkmn.3dsx"
+   ]
+  },
+  "version": "v0.97",
+  "last_updated": "2026-11-18",
+  "lamp": ""
+ },
+ {
+  "repo": "kaiwalyaharkare/3ds-firetv-remote-",
+  "icon": "firetvremote",
+  "title": "Fire TV Remote",
+  "author": "kaiwalyaharkare",
+  "desc": "Control Amazon Fire TV devices from your 3DS (ADB-based remote control).",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/kaiwalyaharkare/3ds-firetv-remote-/releases/download/v1.0.1/firetv-remote.cia",
+    "firetv-remote.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/kaiwalyaharkare/3ds-firetv-remote-/releases/download/v1.0.1/firetv-remote.3dsx",
+    "firetv-remote.3dsx"
+   ]
+  },
+  "version": "v1.0.1",
+  "last_updated": "2026-11-09",
+  "lamp": ""
+ },
+ {
+  "repo": "fosterbarnes/ftb",
+  "icon": "ftb",
+  "title": "FTB",
+  "author": "fosterbarnes",
+  "desc": "3DS title manager, CIA installer and FTP server in one app.",
+  "cats": [
+   "utility",
+   "file"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/fosterbarnes/ftb/releases/download/v0.0.56/FTB.cia",
+    "FTB.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/fosterbarnes/ftb/releases/download/v0.0.56/FTB.3dsx",
+    "FTB.3dsx"
+   ]
+  },
+  "version": "v0.0.56",
+  "last_updated": "2026-10-30",
+  "lamp": ""
+ },
+ {
+  "repo": "cooolgamer/FBI-Reloaded-FR",
+  "icon": "fbifrench",
+  "title": "FBI Reloaded (FR)",
+  "author": "cooolgamer",
+  "desc": "French translation of FBI Reloaded / Traduction francaise de FBI Reloaded, un gestionnaire de titres open source.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/cooolgamer/FBI-Reloaded-FR/releases/download/1.1.0/FBI-FR.cia",
+    "FBI-FR.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/cooolgamer/FBI-Reloaded-FR/releases/download/1.1.0/FBI-FR.3dsx",
+    "FBI-FR.3dsx"
+   ]
+  },
+  "version": "1.1.0",
+  "last_updated": "2022-12-17",
+  "lamp": ""
+ },
+ {
+  "repo": "BolgarMaxym97/3ds-recorder",
+  "icon": "recorder3ds",
+  "title": "3DS Recorder",
+  "author": "BolgarMaxym97",
+  "desc": "Record your whole 3DS screen - games, HOME Menu and more - through NTR streaming, then convert the capture on PC.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.3/3ds-recorder.cia",
+    "3ds-recorder.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.3/3ds-recorder.3dsx",
+    "3ds-recorder.3dsx"
+   ]
+  },
+  "version": "v2.0.3",
+  "last_updated": "2026-12-08",
+  "lamp": ""
+ },
+ {
+  "repo": "kiyoshithekidd/TomodachiLife_3DS_SaveEditior",
+  "icon": "tomodachi",
+  "title": "Tomodachi Life Save Editor",
+  "author": "kiyoshithekidd",
+  "desc": "Save editor for Tomodachi Life: edit Mii stats, money, items and more on console.",
+  "cats": [
+   "utility",
+   "savegame"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/kiyoshithekidd/TomodachiLife_3DS_SaveEditior/releases/download/v1.0.4/TomodachiLife_3DS_SaveEditor.cia",
+    "TomodachiLife_3DS_SaveEditor.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/kiyoshithekidd/TomodachiLife_3DS_SaveEditior/releases/download/v1.0.4/TomodachiLife_3DS_SaveEditor.3dsx",
+    "TomodachiLife_3DS_SaveEditor.3dsx"
+   ]
+  },
+  "version": "v1.0.4",
+  "last_updated": "2026-11-24",
+  "lamp": ""
+ },
+ {
+  "repo": "ankushKun/3dsDL",
+  "icon": "3dsdl",
+  "title": "3dsDL",
+  "author": "ankushKun",
+  "desc": "Download files straight onto your 3DS from a URL or QR code.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/ankushKun/3dsDL/releases/download/v0.10.0/3dsDL.cia",
+    "3dsDL.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/ankushKun/3dsDL/releases/download/v0.10.0/3dsDL.3dsx",
+    "3dsDL.3dsx"
+   ]
+  },
+  "version": "v0.10.0",
+  "last_updated": "2026-11-29",
+  "lamp": ""
+ },
+ {
+  "repo": "programgames/3dssavesync",
+  "icon": "savesync",
+  "title": "3DS SaveSync",
+  "author": "programgames",
+  "desc": "Sync DS, GB, GBA and 3DS saves between your modded 3DS and PC (self-hosted server; grab the PC client from the releases page).",
+  "cats": [
+   "utility",
+   "savegame"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/programgames/3dssavesync/releases/download/v3.15.0/3dssavesync.cia",
+    "3dssavesync.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/programgames/3dssavesync/releases/download/v3.15.0/3dssavesync.3dsx",
+    "3dssavesync.3dsx"
+   ]
+  },
+  "version": "v3.15.0",
+  "last_updated": "2026-11-30",
+  "lamp": ""
+ },
+ {
+  "repo": "tinaut1986/NSA",
+  "icon": "nsa",
+  "title": "NSA",
+  "author": "tinaut1986",
+  "desc": "Open source title manager for the 3DS: install CIAs, manage titles and more.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/tinaut1986/NSA/releases/download/v1.1.6/NSA-v1.1.6.cia",
+    "NSA.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/tinaut1986/NSA/releases/download/v1.1.6/NSA-v1.1.6.3dsx",
+    "NSA.3dsx"
+   ]
+  },
+  "version": "v1.1.6",
+  "last_updated": "2026-12-02",
+  "lamp": ""
+ },
+ {
+  "repo": "Synaelle/cement",
+  "icon": "cement",
+  "title": "Cement",
+  "author": "Synaelle",
+  "desc": "FTP server, file browser and CIA installer for your 3DS.",
+  "cats": [
+   "utility",
+   "file"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/Synaelle/cement/releases/download/v1.7.1/Cement.cia",
+    "Cement.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/Synaelle/cement/releases/download/v1.7.1/Cement.3dsx",
+    "Cement.3dsx"
+   ]
+  },
+  "version": "v1.7.1",
+  "last_updated": "2026-11-21",
+  "lamp": ""
+ },
+ {
+  "repo": "dwalker109/cloudpoint",
+  "icon": "cloudpoint",
+  "title": "CloudPoint",
+  "author": "dwalker109",
+  "desc": "Modern cloud saves for the 3DS: back up and restore game saves with your cloud storage.",
+  "cats": [
+   "utility",
+   "savegame"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/dwalker109/cloudpoint/releases/download/0.9.2/cloudpoint.cia",
+    "cloudpoint.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/dwalker109/cloudpoint/releases/download/0.9.2/cloudpoint.3dsx",
+    "cloudpoint.3dsx"
+   ]
+  },
+  "version": "0.9.2",
+  "last_updated": "2026-11-16",
+  "lamp": ""
+ },
+ {
+  "repo": "xzn/ntr-hr",
+  "icon": "ntrhr",
+  "title": "BootNTR Selector (ntr-hr)",
+  "author": "xzn / PabloMK7",
+  "desc": "Improved frame rate NTR streaming fork for New 3DS/2DS (60-90 fps). Use with Snickerstream or NTRViewer-HR.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/xzn/ntr-hr/releases/download/v0.3.9.0/BootNTRSelector-PabloMK7-Banner.cia",
+    "BootNTRSelector-HR.cia"
+   ]
+  },
+  "version": "v0.3.9.0",
+  "last_updated": "2026-11-16",
+  "lamp": ""
+ },
+ {
+  "repo": "owenlejeune/romm3ds",
+  "icon": "romm",
+  "title": "RomM Save Sync",
+  "author": "owenlejeune",
+  "desc": "Sync your 3DS saves with a RomM server (rommapp.com).",
+  "cats": [
+   "utility",
+   "savegame"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/owenlejeune/romm3ds/releases/download/v0.3.0/romm3ds.cia",
+    "romm3ds.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/owenlejeune/romm3ds/releases/download/v0.3.0/romm3ds.3dsx",
+    "romm3ds.3dsx"
+   ]
+  },
+  "version": "v0.3.0",
+  "last_updated": "2026-11-16",
+  "lamp": ""
+ },
+ {
+  "repo": "domhit/GameVault-Nintendo-3DS-Exporter",
+  "icon": "gamevault",
+  "title": "GameVault Exporter",
+  "author": "domhit",
+  "desc": "Scan your installed 3DS titles and export a GameVault catalog with box art and metadata.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/domhit/GameVault-Nintendo-3DS-Exporter/releases/download/v0.1.1/GameVault-3DS-Exporter_v0.1.1.cia",
+    "GameVault-3DS-Exporter.cia"
+   ],
+   "Copy 3DSX": [
+    "zipextract",
+    "https://github.com/domhit/GameVault-Nintendo-3DS-Exporter/releases/download/v0.1.1/GameVault-Nintendo-3DS-Exporter_v0.1.1.zip",
+    "gamevault.zip",
+    [
+     [
+      ".*GameVault-3DS-Exporter\\.3dsx$",
+      "/3ds/GameVault-3DS-Exporter/GameVault-3DS-Exporter.3dsx"
+     ]
+    ]
+   ]
+  },
+  "version": "v0.1.1",
+  "last_updated": "2026-11-24",
+  "lamp": ""
+ },
+ {
+  "repo": "Guzzler829/Glyph3D",
+  "icon": "glyph3d",
+  "title": "Glyph3D",
+  "author": "Guzzler829",
+  "desc": "A robust text editor for 3DS with syntax highlighting and file management.",
+  "cats": [
+   "utility",
+   "file"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/Guzzler829/Glyph3D/releases/download/v1.0.0/glyph3d.cia",
+    "glyph3d.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/Guzzler829/Glyph3D/releases/download/v1.0.0/glyph3d.3dsx",
+    "glyph3d.3dsx"
+   ]
+  },
+  "version": "v1.0.0",
+  "last_updated": "2026-11-19",
+  "lamp": ""
+ },
+ {
+  "repo": "Phibonacci/3dsDirStat",
+  "icon": "dirstat",
+  "title": "3dsDirStat",
+  "author": "Phibonacci",
+  "desc": "WinDirStat-style disk usage analyzer for your 3DS SD card: see what eats your space.",
+  "cats": [
+   "utility",
+   "file"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/Phibonacci/3dsDirStat/releases/download/v1.0/3dsDirStat.cia",
+    "3dsDirStat.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/Phibonacci/3dsDirStat/releases/download/v1.0/3dsDirStat.3dsx",
+    "3dsDirStat.3dsx"
+   ]
+  },
+  "version": "v1.0",
+  "last_updated": "2026-11-18",
+  "lamp": ""
+ },
+ {
+  "repo": "thevalmarch/localsend3ds",
+  "icon": "localsend",
+  "title": "LocalSend 3DS",
+  "author": "thevalmarch",
+  "desc": "Unofficial LocalSend client for the 3DS: send and receive files with phone or PC over WiFi.",
+  "cats": [
+   "utility",
+   "file"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/thevalmarch/localsend3ds/releases/download/v1.1.0/LocalSend3DS-v1.1.0.cia",
+    "LocalSend3DS.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/thevalmarch/localsend3ds/releases/download/v1.1.0/LocalSend3DS-v1.1.0.3dsx",
+    "LocalSend3DS.3dsx"
+   ]
+  },
+  "version": "v1.1.0",
+  "last_updated": "2026-11-11",
+  "lamp": ""
+ },
+ {
+  "repo": "Just-a-Spider/SysMon",
+  "icon": "sysmon",
+  "title": "SysMon",
+  "author": "Just-a-Spider",
+  "desc": "Live RAM, GPU and CPU stats of your PC shown on the 3DS (run the sysmon-server app on your computer).",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/Just-a-Spider/SysMon/releases/download/v0.3.5/sysmon-3ds.cia",
+    "sysmon-3ds.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/Just-a-Spider/SysMon/releases/download/v0.3.5/sysmon-3ds.3dsx",
+    "sysmon-3ds.3dsx"
+   ]
+  },
+  "version": "v0.3.5",
+  "last_updated": "2026-11-07",
+  "lamp": ""
+ },
+ {
+  "repo": "devkitPro/3ds-hbmenu",
+  "icon": "hbmenu",
+  "title": "Homebrew Menu (official)",
+  "author": "devkitPro",
+  "desc": "The official 3DS Homebrew Menu. Extracts boot.3dsx to your SD root; launch from Rosalina or the Homebrew Launcher Loader.",
+  "cats": [
+   "utility",
+   "emulator"
+  ],
+  "options": {
+   "Copy 3DSX": [
+    "zipextract",
+    "https://github.com/devkitPro/3ds-hbmenu/releases/download/v2.4.4/3ds-hbmenu-v2.4.4.zip",
+    "hbmenu.zip",
+    [
+     [
+      "boot\\.3dsx$",
+      "/3ds/boot.3dsx"
+     ]
+    ]
+   ]
+  },
+  "version": "v2.4.4",
+  "last_updated": "2026-11-01",
+  "lamp": ""
+ },
+ {
+  "repo": "lafiabrew/3ds_drop",
+  "icon": "drop3ds",
+  "title": "3DS Drop",
+  "author": "lafiabrew",
+  "desc": "Wireless LAN HTTP SD card scanner, crash log harvester and file receiver for the 3DS.",
+  "cats": [
+   "utility",
+   "file"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/lafiabrew/3ds_drop/releases/download/v1.0.0/3ds_drop.cia",
+    "3ds_drop.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/lafiabrew/3ds_drop/releases/download/v1.0.0/3ds_drop.3dsx",
+    "3ds_drop.3dsx"
+   ]
+  },
+  "version": "v1.0.0",
+  "last_updated": "2026-11-02",
+  "lamp": ""
+ },
+ {
+  "repo": "lafiabrew/3ds_padtest",
+  "icon": "padtest",
+  "title": "PadTest",
+  "author": "lafiabrew",
+  "desc": "Circle Pad drift and deadzone analyzer plus button mapping tester for the 3DS.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/lafiabrew/3ds_padtest/releases/download/v1.0.0/3ds_padtest.cia",
+    "3ds_padtest.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/lafiabrew/3ds_padtest/releases/download/v1.0.0/3ds_padtest.3dsx",
+    "3ds_padtest.3dsx"
+   ]
+  },
+  "version": "v1.0.0",
+  "last_updated": "2026-11-02",
+  "lamp": ""
+ },
+ {
+  "repo": "Team-BrewSearch/CTGP-7-Mod-Manager",
+  "icon": "ctgp7mm",
+  "title": "CTGP-7 Mod Manager",
+  "author": "Team BrewSearch",
+  "desc": "Mod manager for CTGP-7 (Mario Kart 7 modpack): install, remove and switch mods with ease.",
+  "cats": [
+   "game",
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/Team-BrewSearch/CTGP-7-Mod-Manager/releases/download/v1.0.0/CTGP-7-Mod-Manager.cia",
+    "CTGP-7-Mod-Manager.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/Team-BrewSearch/CTGP-7-Mod-Manager/releases/download/v1.0.0/CTGP-7-Mod-Manager.3dsx",
+    "CTGP-7-Mod-Manager.3dsx"
+   ]
+  },
+  "version": "v1.0.0",
+  "last_updated": "2026-10-29",
+  "lamp": ""
+ },
+ {
+  "repo": "cylin577/UC2",
+  "icon": "uc2",
+  "title": "UC2 Calibrations",
+  "author": "cylin577",
+  "desc": "Universal 3DS screen capture and control software - console-side calibration companion (PC app required).",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/cylin577/UC2/releases/download/v2.0.0/uc2_calib.cia",
+    "uc2_calib.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/cylin577/UC2/releases/download/v2.0.0/uc2_calib.3dsx",
+    "uc2_calib.3dsx"
+   ]
+  },
+  "version": "v2.0.0",
+  "last_updated": "2026-10-25",
+  "lamp": ""
+ },
+ {
+  "repo": "Tristanabs/bandolero3ds",
+  "icon": "bandolero3ds",
+  "title": "Bandolero 3DS",
+  "author": "Tristanabs",
+  "desc": "Text editor for the 3DS / Editor de texto para 3DS.",
+  "cats": [
+   "utility",
+   "file"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/Tristanabs/bandolero3ds/releases/download/2.3.1_NX2/Bandolero3DS-next-2.cia",
+    "Bandolero3DS.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/Tristanabs/bandolero3ds/releases/download/2.3.1_NX2/Bandolero3DS-next-2.3dsx",
+    "Bandolero3DS.3dsx"
+   ]
+  },
+  "version": "2.3.1_NX2",
+  "last_updated": "2026-10-16",
+  "lamp": ""
+ },
+ {
+  "repo": "skawo/GodMode9-with-Cartridge-Fixer",
+  "icon": "cartfixer",
+  "title": "GodMode9 Cart Fixer",
+  "author": "skawo",
+  "desc": "GodMode9 fork with a cartridge error-correcting refresh loop that can rescue faulty 3DS carts. Copies the FIRM payload to /luma/payloads and the Lua script to /gm9/luascripts.",
+  "cats": [
+   "utility",
+   "firm"
+  ],
+  "options": {
+   "Extract files": [
+    "zipextract2",
+    "https://github.com/skawo/GodMode9-with-Cartridge-Fixer/releases/download/2.00/GodMode9_CartridgeFixer_2.00.firm",
+    "_CartRefresher.lua",
+    "/luma/payloads/GodMode9_CartFixer.firm",
+    "/gm9/luascripts/_CartRefresher.lua"
+   ]
+  },
+  "version": "2.00",
+  "last_updated": "2026-10-06",
+  "lamp": ""
+ },
+ {
+  "repo": "SirWaffly/luma-plugin-3dsrpc",
+  "icon": "dsrpc",
+  "title": "3DSRPC Luma Plugin",
+  "author": "SirWaffly",
+  "desc": "Privacy-focused Discord Rich Presence for the 3DS as a Luma3DS plugin. Copies the .3gx plugin and a default config (edit ip= in /luma/plugins/luma-plugin-3dsrpc.conf) to your SD; companion app is on the GitHub releases page.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Extract files": [
+    "zipextract3",
+    "https://github.com/SirWaffly/luma-plugin-3dsrpc/releases/download/v1.0.0/luma-plugin-3dsrpc-release.3gx",
+    "https://github.com/SirWaffly/luma-plugin-3dsrpc/releases/download/v1.0.0/luma-plugin-3dsrpc.conf",
+    "/luma/plugins/luma-plugin-3dsrpc-release.3gx",
+    "/luma/plugins/luma-plugin-3dsrpc.conf"
+   ]
+  },
+  "version": "v1.0.0",
+  "last_updated": "2026-11-05",
+  "lamp": ""
+ },
+ {
+  "repo": "ohquebacan/spotibacan",
+  "icon": "spotibacan",
+  "title": "SpotiBacan",
+  "author": "ohquebacan",
+  "desc": "Control Spotify from your 3DS (Spanish community client).",
+  "cats": [
+   "utility",
+   "emulator"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/ohquebacan/spotibacan/releases/download/v1.2/SpotiBacan.cia",
+    "SpotiBacan.cia"
+   ]
+  },
+  "version": "v1.2",
+  "last_updated": "2026-10-20",
+  "lamp": ""
+ },
+ {
+  "repo": "herdlevar/plex-3ds",
+  "icon": "plex3ds",
+  "title": "Plex3DS",
+  "author": "herdlevar",
+  "desc": "Native Plex client for the 3DS: H.264 video, MP3/AAC audio and remote control on New 3DS.",
+  "cats": [
+   "media"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/herdlevar/plex-3ds/releases/download/v0.2.16/Plex3DS.cia",
+    "Plex3DS.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/herdlevar/plex-3ds/releases/download/v0.2.16/Plex3DS.3dsx",
+    "Plex3DS.3dsx"
+   ]
+  },
+  "version": "v0.2.16",
+  "last_updated": "2026-10-09",
+  "lamp": ""
+ },
+ {
+  "repo": "gl91306/ctr64",
+  "icon": "ctr64",
+  "title": "ctr64",
+  "author": "gl91306",
+  "desc": "N64 emulator for the 3DS built on Mupen64Plus-Next. New 3DS recommended.",
+  "cats": [
+   "emulator"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/gl91306/ctr64/releases/download/v0.9.5/ctr64.cia",
+    "ctr64.cia"
+   ]
+  },
+  "version": "v0.9.5",
+  "last_updated": "2026-12-08",
+  "lamp": ""
+ },
+ {
+  "repo": "bird-eater/Ao3-3ds-Final",
+  "icon": "ao33ds",
+  "title": "AO3 on 3DS",
+  "author": "bird-eater",
+  "desc": "Browse Archive of Our Own (AO3) fanfiction on your 3DS.",
+  "cats": [
+   "media"
+  ],
+  "options": {
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/bird-eater/Ao3-3ds-Final/releases/download/V1.0.2/ao3-3ds.3dsx",
+    "ao3-3ds.3dsx"
+   ]
+  },
+  "version": "V1.0.2",
+  "last_updated": "2026-12-06",
+  "lamp": ""
+ },
+ {
+  "repo": "Octoblimp/SpeedyFTP",
+  "icon": "speedyftp",
+  "title": "SpeedyFTP",
+  "author": "Octoblimp",
+  "desc": "FTP server for the 3DS that keeps big transfers moving.",
+  "cats": [
+   "utility",
+   "file"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/Octoblimp/SpeedyFTP/releases/download/v1.0.5/SpeedyFTP.cia",
+    "SpeedyFTP.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/Octoblimp/SpeedyFTP/releases/download/v1.0.5/SpeedyFTP.3dsx",
+    "SpeedyFTP.3dsx"
+   ]
+  },
+  "version": "v1.0.5",
+  "last_updated": "2026-12-03",
+  "lamp": ""
+ },
+ {
+  "repo": "thoughts3rased/DualPlex",
+  "icon": "dualplex3ds",
+  "title": "DualPlex",
+  "author": "thoughts3rased",
+  "desc": "Plex music player for the 3DS.",
+  "cats": [
+   "media"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/thoughts3rased/DualPlex/releases/download/V1.1/DualPlex.cia",
+    "DualPlex.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/thoughts3rased/DualPlex/releases/download/V1.1/DualPlex.3dsx",
+    "DualPlex.3dsx"
+   ]
+  },
+  "version": "V1.1",
+  "last_updated": "2026-08-22",
+  "lamp": ""
+ },
+ {
+  "repo": "KaykCaputo/Whats3DS",
+  "icon": "whats3ds",
+  "title": "Whats3DS",
+  "author": "KaykCaputo",
+  "desc": "A native WhatsApp client for the Nintendo 3DS. Less smartphones, more fun.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.1.7/whats3ds.cia",
+    "whats3ds.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.1.7/whats3ds.3dsx",
+    "whats3ds.3dsx"
+   ]
+  },
+  "version": "v0.1.7",
+  "last_updated": "2026-12-07",
+  "lamp": ""
+ },
+ {
+  "repo": "Omni-3DS/Omni10-3DS",
+  "icon": "omni10",
+  "title": "Omni10",
+  "author": "Omni-3DS",
+  "desc": "Custom 3DS FIRM (ARM9+ARM11) with SD backup/restore, .o10 runners and an installer. Copies Omni10.firm to /luma/payloads (boot via Luma chainloader) plus the booter to /3ds/Omni10.",
+  "cats": [
+   "utility",
+   "firm"
+  ],
+  "options": {
+   "Extract files": [
+    "zipextract4",
+    "https://github.com/Omni-3DS/Omni10-3DS/releases/download/v1.1.2/Omni10-1.1.2.zip",
+    "",
+    [
+     "Omni10.firm",
+     "O10-Inst-Booter.3dsx",
+     "version.dat"
+    ],
+    [
+     "/luma/payloads/Omni10.firm",
+     "/3ds/Omni10/O10-Inst-Booter.3dsx",
+     "/3ds/Omni10/version.dat"
+    ]
+   ]
+  },
+  "version": "v1.1.2",
+  "last_updated": "2026-09-06",
+  "lamp": ""
+ },
+ {
+  "repo": "mirusu400/DaeMoon",
+  "icon": "daemoon",
+  "title": "DaeMoon",
+  "author": "mirusu400",
+  "desc": "Save data sync between 3DS and Switch via a self-hostable server.",
+  "cats": [
+   "utility",
+   "savegame"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/mirusu400/DaeMoon/releases/download/v0.1.2/daemoon-3ds-v0.1.2.cia",
+    "daemoon-3ds.cia"
+   ]
+  },
+  "version": "v0.1.2",
+  "last_updated": "2026-09-12",
+  "lamp": ""
+ },
+ {
+  "repo": "patausx/descry",
+  "icon": "descry",
+  "title": "Descry",
+  "author": "patausx",
+  "desc": "A music tracker and live instrument for New 3DS: synthwave in your pocket.",
+  "cats": [
+   "media"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/patausx/descry/releases/download/v1.0.7/descry.cia",
+    "descry.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/patausx/descry/releases/download/v1.0.7/descry.3dsx",
+    "descry.3dsx"
+   ]
+  },
+  "version": "v1.0.7",
+  "last_updated": "2026-08-19",
+  "lamp": ""
+ },
+ {
+  "repo": "nohsaidnottoplay-blip/Roku-Remote-3DS",
+  "icon": "rokuremote",
+  "title": "Roku Remote 3DS",
+  "author": "nohsaidnottoplay-blip",
+  "desc": "Control your Roku device from the 3DS over WiFi.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/nohsaidnottoplay-blip/Roku-Remote-3DS/releases/download/Roku-Remote-3DS-v1.4.0/RokuRemote3DS-v1.4.cia",
+    "RokuRemote3DS.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/nohsaidnottoplay-blip/Roku-Remote-3DS/releases/download/Roku-Remote-3DS-v1.4.0/RokuRemote3DS-v1.4.3dsx",
+    "RokuRemote3DS.3dsx"
+   ]
+  },
+  "version": "Roku-Remote-3DS-v1.4.0",
+  "last_updated": "2026-11-26",
+  "lamp": ""
+ },
+ {
+  "repo": "jamesrhg/chatnow",
+  "icon": "chatnow",
+  "title": "ChatNow",
+  "author": "jamesrhg",
+  "desc": "Group chat client for the 3DS with a custom protocol - chat with friends over the network.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/jamesrhg/chatnow/releases/download/v1.0.3/ChatNow-v1.0.3.cia",
+    "ChatNow.cia"
+   ]
+  },
+  "version": "v1.0.3",
+  "last_updated": "2026-11-30",
+  "lamp": ""
+ },
+ {
+  "repo": "natsuneco/magic-draw",
+  "icon": "magicdraw",
+  "title": "Magic Draw",
+  "author": "natsuneco",
+  "desc": "Super powerful drawing app for the 3DS.",
+  "cats": [
+   "utility",
+   "creative"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/natsuneco/magic-draw/releases/download/v2.2.0/magic-draw.cia",
+    "magic-draw.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/natsuneco/magic-draw/releases/download/v2.2.0/magic-draw.3dsx",
+    "magic-draw.3dsx"
+   ]
+  },
+  "version": "v2.2.0",
+  "last_updated": "2026-11-20",
+  "lamp": ""
+ },
+ {
+  "repo": "Oldhimaster1/3ds-Google-Maps",
+  "icon": "gmaps3ds",
+  "title": "3DS Google Maps",
+  "author": "Oldhimaster1",
+  "desc": "A Google Maps app for the 3DS with GeoGuessr-style games.",
+  "cats": [
+   "utility",
+   "game"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/Oldhimaster1/3ds-Google-Maps/releases/download/v2.3.1/3ds_google_maps.cia",
+    "3ds_google_maps.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/Oldhimaster1/3ds-Google-Maps/releases/download/v2.3.1/3ds_google_maps.3dsx",
+    "3ds_google_maps.3dsx"
+   ]
+  },
+  "version": "v2.3.1",
+  "last_updated": "2026-11-17",
+  "lamp": ""
+ },
+ {
+  "repo": "Unitendo/aurorachat-3ds",
+  "icon": "aurorachat",
+  "title": "AuroraChat",
+  "author": "Unitendo",
+  "desc": "AuroraChat 3DS client.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/Unitendo/aurorachat-3ds/releases/download/v7.1/aurorachat.cia",
+    "aurorachat.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/Unitendo/aurorachat-3ds/releases/download/v7.1/aurorachat.3dsx",
+    "aurorachat.3dsx"
+   ]
+  },
+  "version": "v7.1",
+  "last_updated": "2026-08-30",
+  "lamp": ""
+ },
+ {
+  "repo": "SprtnDio/NoteRoom",
+  "icon": "noteroom",
+  "title": "NoteRoom",
+  "author": "SprtnDio",
+  "desc": "Real-time online 2D multiplayer world (88x88) where you place notes and meet others.",
+  "cats": [
+   "game",
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/SprtnDio/NoteRoom/releases/download/v4.6/NoteRoom.cia",
+    "NoteRoom.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/SprtnDio/NoteRoom/releases/download/v4.6/NoteRoom.3dsx",
+    "NoteRoom.3dsx"
+   ]
+  },
+  "version": "v4.6",
+  "last_updated": "2026-11-11",
+  "lamp": ""
+ },
+ {
+  "repo": "2b-zipper/TriCord",
+  "icon": "tricord",
+  "title": "TriCord",
+  "author": "2b-zipper",
+  "desc": "Discord client for the Nintendo 3DS. New 3DS recommended.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/2b-zipper/TriCord/releases/download/v0.6.1/TriCord.cia",
+    "TriCord.cia"
+   ]
+  },
+  "version": "v0.6.1",
+  "last_updated": "2026-11-03",
+  "lamp": ""
+ },
+ {
+  "repo": "saiitanaa/ReSharp3DS",
+  "icon": "resharp",
+  "title": "ReSharp3DS",
+  "author": "saiitanaa",
+  "desc": "Porting nanoCLR / C# to the Nintendo 3DS: run .NET nanoFramework style apps on console.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/saiitanaa/ReSharp3DS/releases/download/v2.3.6/ReSharp3DS.cia",
+    "ReSharp3DS.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/saiitanaa/ReSharp3DS/releases/download/v2.3.6/ReSharp3DS.3dsx",
+    "ReSharp3DS.3dsx"
+   ]
+  },
+  "version": "v2.3.6",
+  "last_updated": "2026-10-20",
+  "lamp": ""
+ },
+ {
+  "repo": "ScratchEverywhere/ScratchEverywhere",
+  "icon": "scratch",
+  "title": "Scratch Everywhere",
+  "author": "ScratchEverywhere",
+  "desc": "Custom Scratch runtime written in C++: run your Scratch projects on 3DS, DS, Wii, Vita and more.",
+  "cats": [
+   "game"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/ScratchEverywhere/ScratchEverywhere/releases/download/1.3/scratch-3ds.cia",
+    "scratch-3ds.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/ScratchEverywhere/ScratchEverywhere/releases/download/1.3/scratch-3ds.3dsx",
+    "scratch-3ds.3dsx"
+   ]
+  },
+  "version": "1.3",
+  "last_updated": "2026-11-01",
+  "lamp": ""
+ },
+ {
+  "repo": "Misakii-P/Booru3DS",
+  "icon": "booru3ds",
+  "title": "Booru3DS",
+  "author": "Misakii-P",
+  "desc": "A SFW Booru API client for the 3DS: fetch, view and download images.",
+  "cats": [
+   "media"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/Misakii-P/Booru3DS/releases/download/v1.3/booru3ds.cia",
+    "booru3ds.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/Misakii-P/Booru3DS/releases/download/v1.3/booru3ds.3dsx",
+    "booru3ds.3dsx"
+   ]
+  },
+  "version": "v1.3",
+  "last_updated": "2026-09-28",
+  "lamp": ""
+ },
+ {
+  "repo": "Sonalpt/Dingplay-chat-3DS",
+  "icon": "dingplay",
+  "title": "DingPlay Chat",
+  "author": "Sonalpt",
+  "desc": "Chat client for the 3DS.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/Sonalpt/Dingplay-chat-3DS/releases/download/v0.1.2/dingplay-chat.cia",
+    "dingplay-chat.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/Sonalpt/Dingplay-chat-3DS/releases/download/v0.1.2/dingplay-chat.3dsx",
+    "dingplay-chat.3dsx"
+   ]
+  },
+  "version": "v0.1.2",
+  "last_updated": "2026-10-04",
+  "lamp": ""
+ },
+ {
+  "repo": "Michele-3ds/NightClock",
+  "icon": "nightclock",
+  "title": "NightClock",
+  "author": "Michele-3ds",
+  "desc": "A relaxing clock app for the Nintendo 3DS.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/Michele-3ds/NightClock/releases/download/NightClock1.04/NightClock.cia",
+    "NightClock.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/Michele-3ds/NightClock/releases/download/NightClock1.04/NightClock.3dsx",
+    "NightClock.3dsx"
+   ]
+  },
+  "version": "NightClock1.04",
+  "last_updated": "2026-09-16",
+  "lamp": ""
+ },
+ {
+  "repo": "Memetrix/telegram-3ds",
+  "icon": "telegram3ds",
+  "title": "AAhead (Telegram)",
+  "author": "Memetrix",
+  "desc": "Telegram client for New 3DS: chats, stickers, voice notes and more.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/Memetrix/telegram-3ds/releases/download/v0.1.0/Telegram-3DS.cia",
+    "Telegram-3DS.cia"
+   ]
+  },
+  "version": "v0.1.0",
+  "last_updated": "2026-09-08",
+  "lamp": ""
+ },
+ {
+  "repo": "PeterWarrington/lynx3ds",
+  "icon": "lynx3ds",
+  "title": "Lynx for 3DS",
+  "author": "PeterWarrington",
+  "desc": "A beautiful text-mode web browser for the 3DS, ported from the classic Lynx browser.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/PeterWarrington/lynx3ds/releases/download/2.0.1/lynx3ds.cia",
+    "lynx3ds.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/PeterWarrington/lynx3ds/releases/download/2.0.1/lynx3ds.3dsx",
+    "lynx3ds.3dsx"
+   ]
+  },
+  "version": "2.0.1",
+  "last_updated": "2026-08-06",
+  "lamp": ""
+ },
+ {
+  "repo": "PlanetDogeCodes/Pocket-Compiler",
+  "icon": "pocketcompiler",
+  "title": "Pocket Compiler",
+  "author": "PlanetDogeCodes",
+  "desc": "An almost fully featured HTML/JS/CSS compiler (web app builder) made for the 3DS.",
+  "cats": [
+   "utility",
+   "creative"
+  ],
+  "options": {
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/PlanetDogeCodes/Pocket-Compiler/releases/download/v1.0.0/PocketCompiler.v1-0-0.3dsx",
+    "PocketCompiler.3dsx"
+   ]
+  },
+  "version": "v1.0.0",
+  "last_updated": "2026-08-03",
+  "lamp": ""
+ },
+ {
+  "repo": "Taifuoguru/CyberCamera",
+  "icon": "cybercamera",
+  "title": "CyberCamera",
+  "author": "Taifuoguru",
+  "desc": "A Nintendo 3DS camera app with a cyberpunk filter and photo effects.",
+  "cats": [
+   "utility",
+   "creative"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/Taifuoguru/CyberCamera/releases/download/1.1/CyberCamera.cia",
+    "CyberCamera.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/Taifuoguru/CyberCamera/releases/download/1.1/CyberCamera.3dsx",
+    "CyberCamera.3dsx"
+   ]
+  },
+  "version": "1.1",
+  "last_updated": "2026-07-11",
+  "lamp": ""
+ },
+ {
+  "repo": "DisLoPik/Tor3ds",
+  "icon": "tor3ds",
+  "title": "Tor3DS",
+  "author": "DisLoPik",
+  "desc": "Browse .onion services from your 3DS through the Tor network (client side on 3DS, proxy on PC).",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/DisLoPik/Tor3ds/releases/download/cia/Tor3DS.cia",
+    "Tor3DS.cia"
+   ],
+   "Copy 3DSX": [
+    "zipextract",
+    "https://github.com/DisLoPik/Tor3ds/releases/download/cia/3ds.zip",
+    "tor3ds.zip",
+    [
+     [
+      "3DS_side\\.3dsx$",
+      "/3ds/Tor3ds/3DS_side.3dsx"
+     ],
+     [
+      "config\\.txt$",
+      "/3ds/Tor3ds/config.txt"
+     ]
+    ]
+   ]
+  },
+  "version": "cia",
+  "last_updated": "2026-06-08",
+  "lamp": ""
+ },
+ {
+  "repo": "z-alzayer/PixelPix3D",
+  "icon": "pixelpix",
+  "title": "PixelPix3D",
+  "author": "z-alzayer",
+  "desc": "A retro style camera app for the 3DS with pixel-art filters and effects.",
+  "cats": [
+   "utility",
+   "creative"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/z-alzayer/PixelPix3D/releases/download/v1.17/PixelPix3D.cia",
+    "PixelPix3D.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/z-alzayer/PixelPix3D/releases/download/v1.17/PixelPix3D.3dsx",
+    "PixelPix3D.3dsx"
+   ]
+  },
+  "version": "v1.17",
+  "last_updated": "2026-07-26",
+  "lamp": ""
+ },
+ {
+  "repo": "PabloMK7/CTGP-7_Launcher",
+  "icon": "ctgp7launcher",
+  "title": "CTGP-7 Launcher",
+  "author": "PabloMK7",
+  "desc": "Launches the CTGP-7 modpack using the Luma3DS plugin loader (downloads the mod itself).",
+  "cats": [
+   "game",
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/PabloMK7/CTGP-7_Launcher/releases/download/v1.1/CTGP-7_Downloader.cia",
+    "CTGP-7_Downloader.cia"
+   ]
+  },
+  "version": "v1.1",
+  "last_updated": "2025-08-24",
+  "lamp": ""
+ },
+ {
+  "repo": "Core-2-Extreme/Line_for_3DS",
+  "icon": "line3ds",
+  "title": "Line for 3DS",
+  "author": "Core 2 Extreme",
+  "desc": "LINE messaging client for the Nintendo 3DS.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/Core-2-Extreme/Line_for_3DS/releases/download/v2.0.0.1/Line_for_3DS.cia",
+    "Line_for_3DS.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/Core-2-Extreme/Line_for_3DS/releases/download/v2.0.0.1/Line_for_3DS.3dsx",
+    "Line_for_3DS.3dsx"
+   ]
+  },
+  "version": "v2.0.0.1",
+  "last_updated": "2024-01-30",
+  "lamp": ""
+ },
+ {
+  "repo": "joel16/FriendMii",
+  "icon": "friendmii",
+  "title": "FriendMii",
+  "author": "joel16",
+  "desc": "An experimental open source friends list app for the Nintendo 3DS.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/joel16/FriendMii/releases/download/v1.00/FriendMii.cia",
+    "FriendMii.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/joel16/FriendMii/releases/download/v1.00/FriendMii.3dsx",
+    "FriendMii.3dsx"
+   ]
+  },
+  "version": "v1.00",
+  "last_updated": "2018-07-29",
+  "lamp": ""
+ },
+ {
+  "repo": "Adritrain09/3DSoundShell",
+  "icon": "soundshell",
+  "title": "3DSoundShell",
+  "author": "Adritrain09",
+  "desc": "A command shell for music playback on the 2DS/3DS (OpenSoundShell fork).",
+  "cats": [
+   "media"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/Adritrain09/3DSoundShell/releases/download/V0.99/3DSoundShell-V0.99.cia",
+    "3DSoundShell.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/Adritrain09/3DSoundShell/releases/download/V0.99/3DSoundShell-V0.99.3dsx",
+    "3DSoundShell.3dsx"
+   ]
+  },
+  "version": "V0.99",
+  "last_updated": "2026-10-24",
+  "lamp": ""
+ },
+ {
+  "repo": "mockmodular/topos_3ds-video-player",
+  "icon": "topos",
+  "title": "Topos Video Player",
+  "author": "mockmodular",
+  "desc": "Video player for the 3DS (convert videos on PC with the included converter script).",
+  "cats": [
+   "media"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/mockmodular/topos_3ds-video-player/releases/download/1.12.3.4/topos.cia",
+    "topos.cia"
+   ]
+  },
+  "version": "1.12.3.4",
+  "last_updated": "2026-11-02",
+  "lamp": ""
+ },
+ {
+  "repo": "imissuuuu/StreaMu",
+  "icon": "streamu",
+  "title": "StreaMu",
+  "author": "imissuuuu",
+  "desc": "Music player for the 3DS that streams YouTube audio (self-hostable StreaMu server included).",
+  "cats": [
+   "media"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/imissuuuu/StreaMu/releases/download/v1.5.1/streamu.cia",
+    "streamu.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/imissuuuu/StreaMu/releases/download/v1.5.1/streamu.3dsx",
+    "streamu.3dsx"
+   ]
+  },
+  "version": "v1.5.1",
+  "last_updated": "2026-06-01",
+  "lamp": ""
+ },
+ {
+  "repo": "PandaAkiraNakai/PandaFlow",
+  "icon": "pandaflow",
+  "title": "PandaFlow",
+  "author": "PandaAkiraNakai",
+  "desc": "Music player for the 3DS. Reproductor de musica para Nintendo 3DS.",
+  "cats": [
+   "media"
+  ],
+  "options": {
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/PandaAkiraNakai/PandaFlow/releases/download/v1.1.0/pandaflow.3dsx",
+    "pandaflow.3dsx"
+   ]
+  },
+  "version": "v1.1.0",
+  "last_updated": "2026-06-11",
+  "lamp": ""
+ },
+ {
+  "repo": "Taifuoguru/CyberPlayer3DS",
+  "icon": "cyberplayer",
+  "title": "CyberPlayer 3DS",
+  "author": "Taifuoguru",
+  "desc": "A retro-styled audio/visual experience for the 3DS.",
+  "cats": [
+   "media"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/Taifuoguru/CyberPlayer3DS/releases/download/1.0.7/CyberPlayer3DS.cia",
+    "CyberPlayer3DS.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/Taifuoguru/CyberPlayer3DS/releases/download/1.0.7/CyberPlayer3DS.3dsx",
+    "CyberPlayer3DS.3dsx"
+   ]
+  },
+  "version": "1.0.7",
+  "last_updated": "2026-07-13",
+  "lamp": ""
+ },
+ {
+  "repo": "czyrustuazon/szmy",
+  "icon": "szmy",
+  "title": "SZMY Music Player",
+  "author": "czyrustuazon",
+  "desc": "Another music player for the 3DS, with a clean lower-screen UI.",
+  "cats": [
+   "media"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/czyrustuazon/szmy/releases/download/1.1.2/szmy.cia",
+    "szmy.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/czyrustuazon/szmy/releases/download/1.1.2/szmy.3dsx",
+    "szmy.3dsx"
+   ]
+  },
+  "version": "1.1.2",
+  "last_updated": "2026-07-22",
+  "lamp": ""
+ },
+ {
+  "repo": "Oldhimaster1/MIVF",
+  "icon": "mivf",
+  "title": "MIVF Player",
+  "author": "Oldhimaster1",
+  "desc": "A minimal video player (MIVF) for the Nintendo 3DS.",
+  "cats": [
+   "media"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/Oldhimaster1/MIVF/releases/download/0.1.1_preview/mivf_player_3ds.cia",
+    "mivf_player_3ds.cia"
+   ]
+  },
+  "version": "0.1.1_preview",
+  "last_updated": "2026-07-24",
+  "lamp": ""
+ },
+ {
+  "repo": "narayanx/Canary3DS",
+  "icon": "canary3ds",
+  "title": "Canary Music",
+  "author": "narayanx",
+  "desc": "A modern music player for the 3DS.",
+  "cats": [
+   "media"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/narayanx/Canary3DS/releases/download/v1.3.0/Canary.cia",
+    "Canary.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/narayanx/Canary3DS/releases/download/v1.3.0/Canary.3dsx",
+    "Canary.3dsx"
+   ]
+  },
+  "version": "v1.3.0",
+  "last_updated": "2026-08-02",
+  "lamp": ""
+ },
+ {
+  "repo": "maximalmax90/3dstp",
+  "icon": "dstp",
+  "title": "3DSTP Tracker Player",
+  "author": "maximalmax90",
+  "desc": "Tracker module (MOD/XM/S3M...) and MIDI player for the Nintendo 3DS.",
+  "cats": [
+   "media"
+  ],
+  "options": {
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/maximalmax90/3dstp/releases/download/v1.0.3/3dstp.3dsx",
+    "3dstp.3dsx"
+   ]
+  },
+  "version": "v1.0.3",
+  "last_updated": "2026-08-05",
+  "lamp": ""
+ },
+ {
+  "repo": "cadl/ClouDS-Music",
+  "icon": "cloudsmusic",
+  "title": "ClouDS Music",
+  "author": "cadl",
+  "desc": "A native NetEase Cloud Music homebrew client for the Nintendo 3DS.",
+  "cats": [
+   "media"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/cadl/ClouDS-Music/releases/download/v1.3.0/ClouDS-Music.cia",
+    "ClouDS-Music.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/cadl/ClouDS-Music/releases/download/v1.3.0/ClouDS-Music.3dsx",
+    "ClouDS-Music.3dsx"
+   ]
+  },
+  "version": "v1.3.0",
+  "last_updated": "2026-08-30",
+  "lamp": ""
+ },
+ {
+  "repo": "avncharlie/spotify3ds",
+  "icon": "spotify3ds",
+  "title": "Spotify3DS",
+  "author": "avncharlie",
+  "desc": "Control Spotify from your 3DS (play/pause, skip, queue and volume via the desktop client).",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/avncharlie/spotify3ds/releases/download/1.5.3/Spotify3DS.cia",
+    "Spotify3DS.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/avncharlie/spotify3ds/releases/download/1.5.3/Spotify3DS.3dsx",
+    "Spotify3DS.3dsx"
+   ]
+  },
+  "version": "1.5.3",
+  "last_updated": "2026-10-03",
+  "lamp": ""
+ },
+ {
+  "repo": "TeamAuroraOS/AuroraOS-Installer",
+  "icon": "aurorainstall",
+  "title": "AuroraOS Installer",
+  "author": "Team AuroraOS",
+  "desc": "Grabs and installs the latest AuroraOS FIRMs onto your system.",
+  "cats": [
+   "utility",
+   "firm"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/TeamAuroraOS/AuroraOS-Installer/releases/download/v1.2/Aurora-Installer.cia",
+    "Aurora-Installer.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/TeamAuroraOS/AuroraOS-Installer/releases/download/v1.2/Aurora-Installer.3dsx",
+    "Aurora-Installer.3dsx"
+   ]
+  },
+  "version": "v1.2",
+  "last_updated": "2026-10-03",
+  "lamp": ""
+ },
+ {
+  "repo": "Plustendo/PlustendoApp",
+  "icon": "plustendo",
+  "title": "Plustendo",
+  "author": "Plustendo",
+  "desc": "Configure Plustendo (a Plus-styled 3DS home menu theme suite) on your 3DS.",
+  "cats": [
+   "utility",
+   "theme"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/Plustendo/PlustendoApp/releases/download/1.0.1/PlustendoApp.cia",
+    "PlustendoApp.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/Plustendo/PlustendoApp/releases/download/1.0.1/PlustendoApp.3dsx",
+    "PlustendoApp.3dsx"
+   ]
+  },
+  "version": "1.0.1",
+  "last_updated": "2026-09-29",
+  "lamp": ""
+ },
+ {
+  "repo": "ShinMikite/PictoRelay-3DS",
+  "icon": "pictorelay",
+  "title": "PictoRelay",
+  "author": "ShinMikite",
+  "desc": "Crash log harvester and pictorial transfer tool for the 3DS.",
+  "cats": [
+   "utility",
+   "file"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.5.12/PictoRelay.cia",
+    "PictoRelay.cia"
+   ]
+  },
+  "version": "v1.5.12",
+  "last_updated": "2026-12-07",
+  "lamp": ""
+ },
+ {
+  "repo": "ewanc26/indigo",
+  "icon": "indigo",
+  "title": "Indigo",
+  "author": "ewanc26",
+  "desc": "A Bluesky client for the Nintendo 3DS.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/ewanc26/indigo/releases/download/v0.21.0/indigo.3dsx",
+    "indigo.3dsx"
+   ]
+  },
+  "version": "v0.21.0",
+  "last_updated": "2026-11-28",
+  "lamp": ""
+ },
+ {
+  "repo": "verypedro/Comet",
+  "icon": "comet",
+  "title": "Comet",
+  "author": "verypedro",
+  "desc": "Observatory of Luma screenshots for the 3DS: view, rate and share Luma3DS screenshots.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/verypedro/Comet/releases/download/v3.4/Comet.cia",
+    "Comet.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/verypedro/Comet/releases/download/v3.4/Comet.3dsx",
+    "Comet.3dsx"
+   ]
+  },
+  "version": "v3.4",
+  "last_updated": "2026-11-15 at 00:00 (UTC)",
+  "lamp": ""
+ }
+]

@@ -5,7 +5,7 @@
 ![Platform](https://img.shields.io/badge/platform-3DS%2F2DS-red.svg)
 
 A custom [Universal Updater](https://github.com/Universal-Team/Universal-Updater)
-store with **45 carefully curated homebrew apps** for the Nintendo 3DS/2DS —
+store with **120 carefully curated homebrew apps** for the Nintendo 3DS/2DS —
 utilities, emulators, media players and CFW tools.
 
 > **v2.0.0 (revision 2)** — This store was completely rebuilt. The previous
@@ -102,7 +102,7 @@ store when the `revision` number increases.
 | FirmMux | nextcode4u | v1.0.4-beta8 | SD-root bundle |
 
 *(Some apps appear under more than one grouping above; the store itself lists
-them once each, 45 apps total.)*
+them once each, 120 apps total.)*
 
 ### What each format means
 
@@ -240,6 +240,7 @@ Either:
 
 | Version / revision | Notes |
 |--------------------|-------|
+| 2.1 / revision 6 | Added 74 more GitHub-sourced apps (RetroBrew, Whats3DS, TriCord, Telegram/AAhead, LocalSend 3DS, Plex3DS, scratch 3DS, AO3 reader, emulators & media apps and more; see APPS_LIST.md) with their own unique icons |
 | 2.0.0 / revision 2 | Full rebuild: every download URL verified live, icon sheet (T3X) actually ships, CFW tools & emulators refreshed to latest releases, broken/abandoned apps (NXShell, Themely, NinjaCam, BlargSNES, 3DNES, CHIP-3DS, PHBank, dead hShop 3hs repo, dead CTRMusic / pinkythegawd tool repos, etc.) removed. |
 | 1.0.0 / revision 1 | Initial auto-generated catalog with 59 app entries. Known problem: most download URLs were not verified and returned 404. |
 

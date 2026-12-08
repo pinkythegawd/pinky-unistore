@@ -8,7 +8,7 @@ This project provides a complete, ready-to-use custom UniStore for Nintendo
 3DS/2DS Universal Updater, created by **pinkythegawd (MikePinku)**.
 
 **Current state (v2.0.0, revision 2):** the store was fully rebuilt after
-revision 1's download links turned out to be dead. All 46 entries now point
+revision 1's download links turned out to be dead. All 120 entries now point
 at verified, live download URLs (checked locally and by CI), and the store
 ships a real 36-icon `.t3x` sprite sheet.
 
@@ -19,7 +19,7 @@ ships a real 36-icon `.t3x` sprite sheet.
 ### Core Files
 | File | Description |
 |------|-------------|
-| `unistore/pinky-store.unistore` | Main store file — 46 verified apps |
+| `unistore/pinky-store.unistore` | Main store file — 120 verified apps |
 | `unistore/pinky-store-info.json` | Store metadata (matches storeInfo) |
 | `icons/pinky-store.t3x` | Icon sprite sheet (36 icons, tex3ds-compatible) |
 | `icons/icons/*.png` | Source 48x48 icons for the sheet |
@@ -60,7 +60,7 @@ ships a real 36-icon `.t3x` sprite sheet.
   "description": "A curated Universal Updater store with working homebrew downloads for Nintendo 3DS/2DS: utilities, emulators, media and CFW tools.",
   "version": 3,
   "revision": 2,
-  "total_apps": 46
+  "total_apps": 120
 }
 ```
 
@@ -99,7 +99,7 @@ git commit -am "Update store"
 
 ---
 
-## Included Applications (46)
+## Included Applications (120)
 
 ### Category Breakdown
 
@@ -147,7 +147,7 @@ pinky-unistore/
 
 ## Key Features
 
-- ✅ **46 verified apps** — every download URL tested live
+- ✅ **120 verified apps** — every download URL tested live
 - ✅ **Real icon sheet** — a proper 36-icon `.t3x` is shipped
 - ✅ **Build tooling** — one command regenerates the whole store
 - ✅ **CI validation** — JSON checks + link checks on every push
