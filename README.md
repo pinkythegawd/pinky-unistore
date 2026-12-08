@@ -235,7 +235,7 @@ store when the `revision` number increases.
 
 | File | URL |
 |------|-----|
-| Store (latest revision with verified URLs) | | `https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main/unistore/pinky-store.unistore` |
+| Store (revision 7, 120 apps) | `https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main/unistore/pinky-store.unistore` |
 | Icon sheet | `https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main/icons/pinky-store.t3x` |
 | Info JSON | `https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main/unistore/pinky-store-info.json` |
 
