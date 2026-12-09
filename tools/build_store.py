@@ -25,7 +25,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = "https://raw.githubusercontent.com/pinkythegawd/pinky-unistore/main"
 
-REVISION = 8
+REVISION = 9
 
 # ---------------------------------------------------------------------------
 # Icon order (icons/icons/<name>.png, 48x48) -> icon_index in the sprite sheet
@@ -55,6 +55,7 @@ ICONS = [
     "streamu", "pandaflow", "cyberplayer", "szmy", "mivf",
     "canary3ds", "dstp", "cloudsmusic", "spotify3ds", "aurorainstall",
     "plustendo", "pictorelay", "indigo", "comet",
+    "freeshop", "ghosteshop", "themezer", "redshopnds", "brewshop", "cozydock", "layerforge",
 ]
 ICON_INDEX = {name: i for i, name in enumerate(ICONS)}
 

@@ -2,8 +2,8 @@
   <img src="assets/banner.svg" alt="Pinky's UniStore — free & legal homebrew for Nintendo 3DS, one tap install straight from Universal-Updater" width="100%">
   <br><br>
   <!-- badges -->
-  <a href="#-included-applications"><img src="https://img.shields.io/badge/apps%20included-120-ff4f9a?style=for-the-badge&labelColor=1b1628" alt="120 apps"></a>
-  <img src="https://img.shields.io/badge/links%20verified-206%20%2F%20206-b76bff?style=for-the-badge&labelColor=1b1628" alt="206 verified URLs">
+  <a href="#-included-applications"><img src="https://img.shields.io/badge/apps%20included-127-ff4f9a?style=for-the-badge&labelColor=1b1628" alt="120 apps"></a>
+  <img src="https://img.shields.io/badge/links%20verified-219%20%2F%20219-b76bff?style=for-the-badge&labelColor=1b1628" alt="206 verified URLs">
   <a href="#-quick-install"><img src="https://img.shields.io/badge/install%20time-%3C%2060%20sec-7ee2ff?style=for-the-badge&labelColor=1b1628" alt="install under a minute"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-77e2b8?style=for-the-badge&labelColor=1b1628" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/platform-3DS%20%2F%202DS-ffd166?style=for-the-badge&labelColor=1b1628" alt="3DS / 2DS">
@@ -22,7 +22,7 @@
 <br>
 
 > [!IMPORTANT]
-> **Revision 8 (v2.2)** — this store was rebuilt from zero after the old revision
+> **Revision 9 (v2.3)** — this store was rebuilt from zero after the old revision
 > shipped links to releases that never existed. Today every URL is a
 > direct, HEAD-checked release download and every app has its own icon.
 > If you added the store before: open <kbd>Settings → Select UniStore</kbd> and
@@ -74,13 +74,13 @@ repository — nothing else to copy.
 
 ## 🛍 Included applications
 
-**120 apps** organized in 9 categories — a curated core plus **74 community
+**127 apps** organized in 9 categories — a curated core plus **81 community
 discoveries** added straight from each project's latest GitHub release.
 The full table with every source repository lives in
 [**APPS_LIST.md**](APPS_LIST.md).
 
 <details>
-<summary><b>🧰 Utilities &amp; System Tools</b> &nbsp;·&nbsp; file managers, FTP, save tools, system info …</summary>
+<summary><b>🧰 Utilities &amp; System Tools</b> &nbsp;·&nbsp; file managers, FTP, save tools, e-shops, system info …</summary>
 
 | App | Author | Version | Install |
 |-----|--------|---------|---------|
@@ -95,9 +95,11 @@ The full table with every source repository lives in
 | Bandolero 3DS | Tristanabs | 2.3.1_NX2 | CIA, 3DSX |
 | BootNTR Selector | Nanquitas | v2.13.7 | 3DSX |
 | BootNTR Selector (ntr-hr) | xzn / PabloMK7 | v0.3.9.0 | CIA |
+| BrewShop 🌸 | pinkythegawd | v1.0.0 | CIA, 3DSX |
 | Cement | Synaelle | v1.7.1 | CIA, 3DSX |
 | Checkpoint | Bernardo Giordano | v5.3.0 | CIA, 3DSX |
 | Comet | verypedro | v3.4 | CIA, 3DSX |
+| CozyDock 🌸 | pinkythegawd | v1.0.0 | CIA, 3DSX |
 | Cthulhu | Ryuzaki-MrL | 1.3.5 | 3DSX |
 | DSP1 | zoogie | v1.0 | CIA, 3DSX |
 | FastPlayCoin | CorySanin / MrCheeze | v1.0 | CIA, 3DSX |
@@ -105,6 +107,8 @@ The full table with every source repository lives in
 | FBI Reloaded | TheRealZora | 2.6.1 | CIA, 3DSX |
 | FBI Reloaded (FR) | cooolgamer | 1.1.0 | CIA, 3DSX |
 | Fire TV Remote | kaiwalyaharkare | v1.0.1 | CIA, 3DSX |
+| freeShop (upstream) | Ghost0159 / Steveice10 | latest | CIA, 3DSX |
+| Ghost eShop | RayKux / Ghost eShop Team | latest | CIA, 3DSX |
 | FirmMux | nextcode4u | v1.0.4-beta8 | ZIP extract |
 | FTB | fosterbarnes | v0.0.56 | CIA, 3DSX |
 | FTPD | mtheall | v3.2.1 | CIA, 3DSX |
@@ -115,6 +119,7 @@ The full table with every source repository lives in
 | Homebrew Menu (official) | devkitPro | v2.4.4 | ZIP extract |
 | hShop (3hs) | hShop Team | latest | CIA, 3DSX |
 | Level256 Installer | Tekito-256 | v2.0.0 | CIA |
+| LayerForge 🌸 | pinkythegawd | v1.0.0 | CIA, 3DSX |
 | LocalSend 3DS | thevalmarch | v1.1.0 | CIA, 3DSX |
 | Luma3DS Updater | KunoichiZ | v2.6 | CIA, 3DSX |
 | NightClock | Michele-3ds | v1.04 | CIA, 3DSX |
@@ -127,6 +132,7 @@ The full table with every source repository lives in
 | Pomegranate | sheepy0125 | v1.1.5 | CIA, 3DSX |
 | Quick Reboot | Asellus | v1.0.1 | CIA, 3DSX |
 | Recovery Tool 3DS | joel16 | v1.40 | CIA, 3DSX |
+| redShop NDS | boop453 | latest (main) | CIA |
 | ReSharp3DS | saiitanaa | v2.3.6 | CIA, 3DSX |
 | Roku Remote 3DS | nohsaidnottoplay-blip | v1.4.0 | CIA, 3DSX |
 | SpeedyFTP | Octoblimp | v1.0.5 | CIA, 3DSX |
@@ -250,6 +256,7 @@ The full table with every source repository lives in
 | App | Author | Version | Install |
 |-----|--------|---------|---------|
 | Anemone3DS | astronautlevel2 | v3.0.1 | CIA, 3DSX |
+| Themezer | ThemezerNX | v1.4.0 | CIA, 3DSX |
 | CyberCamera | Taifuoguru | 1.1 | CIA, 3DSX |
 | PixelPix3D | z-alzayer | v1.17 | CIA, 3DSX |
 | Pocket Compiler | PlanetDogeCodes | v1.0.0 | 3DSX |
@@ -308,7 +315,7 @@ Regenerates `unistore/pinky-store.unistore`, `unistore/pinky-store-info.json`,
 
 ```bash
 python tools/validate_store.py    # structure & format checks
-python tools/check_urls.py 30     # HEAD-check every download URL (206 today)
+python tools/check_urls.py 30     # HEAD-check every download URL (219 today)
 ```
 
 Both run in [GitHub Actions](.github/workflows/validate.yml) on every push, so
@@ -425,6 +432,7 @@ pinky-unistore/
 
 | Revision | Version | Highlights |
 |----------|---------|------------|
+| **9** | 2.3 | +7 storefront & tool apps: freeShop, Ghost eShop, redShop NDS, Themezer, plus Pinky's own BrewShop, CozyDock and LayerForge |
 | **8** | 2.2 | Glitched Plex3DS icon replaced with official Plex banner art; AO3 & ReSharp3DS icons also fixed (see commit history) |
 | **7** | 2.1.1 | README redesign, version-string cleanup, mirror store sync |
 | **6** | 2.1 | +74 GitHub-sourced apps (RetroBrew, Whats3DS, TriCord, Telegram, LocalSend 3DS, Plex3DS, Scratch on 3DS…) — unique icon per app, 1024px atlas |

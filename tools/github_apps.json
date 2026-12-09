@@ -1813,5 +1813,178 @@
   "version": "v3.4",
   "last_updated": "2026-11-15 at 00:00 (UTC)",
   "lamp": ""
+ },
+ {
+  "repo": "Ghost0159/freeshop",
+  "icon": "freeshop",
+  "title": "freeShop (upstream)",
+  "author": "Ghost0159 / Steveice10",
+  "desc": "The classic open-source eShop alternative for the 3DS. This store pulls the latest build straight from the official get.freeshop.app CDN so it is always current.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://get.freeshop.app/ctr/latest/cia",
+    "freeShop.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://get.freeshop.app/ctr/latest/3dsx",
+    "freeShop.3dsx"
+   ]
+  },
+  "version": "latest",
+  "last_updated": "2026-12-09 at 00:00 (UTC)",
+  "lamp": ""
+ },
+ {
+  "repo": "RayKux/Ghost-Eshop-Alternative-3ds",
+  "icon": "ghosteshop",
+  "title": "Ghost eShop",
+  "author": "RayKux / Ghost eShop Team",
+  "desc": "Ghost eShop: browse and download homebrew and retro games directly on your 3DS. (The official cdn.ghosteshop.com links currently do not resolve in public DNS, so this store serves the same files from the project's GitHub.)",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/RayKux/Ghost-Eshop-Alternative-3ds/raw/HEAD/Autres/GhostEshop.cia",
+    "GhostEshop.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/RayKux/Ghost-Eshop-Alternative-3ds/raw/HEAD/Autres/GhostEshop.3dsx",
+    "GhostEshop.3dsx"
+   ]
+  },
+  "version": "latest",
+  "last_updated": "2026-12-09 at 00:00 (UTC)",
+  "lamp": ""
+ },
+ {
+  "repo": "boop453/redShopNDS",
+  "icon": "redshopnds",
+  "title": "redShop NDS",
+  "author": "boop453",
+  "desc": "Nintendo DS/GBA game downloader over Wi-Fi: browse 99+ titles and download them straight to your SD card from the HOME Menu. 10 languages.",
+  "cats": [
+   "utility",
+   "emulator"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/boop453/redShopNDS/raw/refs/heads/main/redShopNDS.cia",
+    "redShopNDS.cia"
+   ]
+  },
+  "version": "latest (main)",
+  "last_updated": "2026-12-09 at 00:00 (UTC)",
+  "lamp": ""
+ },
+ {
+  "repo": "ThemezerNX/themezer-3ds",
+  "icon": "themezer",
+  "title": "Themezer",
+  "author": "ThemezerNX",
+  "desc": "A 3DS theme manager that pulls themes from themezer.net and themeplaza.art.",
+  "cats": [
+   "theme",
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/ThemezerNX/themezer-3ds/releases/download/v1.4.0/themezer-3ds.cia",
+    "themezer-3ds.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/ThemezerNX/themezer-3ds/releases/download/v1.4.0/themezer-3ds.3dsx",
+    "themezer-3ds.3dsx"
+   ]
+  },
+  "version": "v1.4.0",
+  "last_updated": "2026-12-02 at 00:00 (UTC)",
+  "lamp": ""
+ },
+ {
+  "repo": "pinkythegawd/BrewShop",
+  "icon": "brewshop",
+  "title": "BrewShop",
+  "author": "pinkythegawd (MikePinku)",
+  "desc": "A modern eShop-style homebrew storefront for the 3DS: browse, search and install apps straight from Universal-DB. By the creator of this store.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/pinkythegawd/BrewShop/releases/download/v1.0.0/BrewShop.cia",
+    "BrewShop.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/pinkythegawd/BrewShop/releases/download/v1.0.0/BrewShop.3dsx",
+    "BrewShop.3dsx"
+   ]
+  },
+  "version": "v1.0.0",
+  "last_updated": "2026-12-09 at 00:00 (UTC)",
+  "lamp": ""
+ },
+ {
+  "repo": "pinkythegawd/CozyDock",
+  "icon": "cozydock",
+  "title": "CozyDock",
+  "author": "pinkythegawd (MikePinku)",
+  "desc": "A cozy desk clock, Pomodoro timer and Lo-Fi player for the 3DS \u2014 sakura nights, amber moons and streaming lo-fi radio on your handheld. By the creator of this store.",
+  "cats": [
+   "media",
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/pinkythegawd/CozyDock/releases/download/v1.0.0/CozyDock.cia",
+    "CozyDock.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/pinkythegawd/CozyDock/releases/download/v1.0.0/CozyDock.3dsx",
+    "CozyDock.3dsx"
+   ]
+  },
+  "version": "v1.0.0",
+  "last_updated": "2026-12-09 at 00:00 (UTC)",
+  "lamp": ""
+ },
+ {
+  "repo": "pinkythegawd/LayerForge",
+  "icon": "layerforge",
+  "title": "LayerForge",
+  "author": "pinkythegawd (MikePinku)",
+  "desc": "A dark, dual-screen LayeredFS mod manager for the 3DS: zero-copy deploys and a crash-safe manifest. C++17 / libctru / citro2d. By the creator of this store.",
+  "cats": [
+   "utility"
+  ],
+  "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/pinkythegawd/LayerForge/releases/download/v1.0.0/LayerForge.cia",
+    "LayerForge.cia"
+   ],
+   "Copy 3DSX": [
+    "3dsx",
+    "https://github.com/pinkythegawd/LayerForge/releases/download/v1.0.0/LayerForge.3dsx",
+    "LayerForge.3dsx"
+   ]
+  },
+  "version": "v1.0.0",
+  "last_updated": "2026-12-09 at 00:00 (UTC)",
+  "lamp": ""
  }
 ]
