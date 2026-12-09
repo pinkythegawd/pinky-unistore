@@ -1,4 +1,4 @@
-# App List — Pinky's UniStore (revision 6)
+# App List — Pinky's UniStore (revision 8)
 
 120 verified homebrew apps. Every download URL below is checked by
 `tools/check_urls.py` (and CI) and points at a live release.

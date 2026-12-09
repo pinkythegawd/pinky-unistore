@@ -7,10 +7,11 @@
 This project provides a complete, ready-to-use custom UniStore for Nintendo
 3DS/2DS Universal Updater, created by **pinkythegawd (MikePinku)**.
 
-**Current state (v2.0.0, revision 2):** the store was fully rebuilt after
+**Current state (v2.2, revision 8):** the store was fully rebuilt after
 revision 1's download links turned out to be dead. All 120 entries now point
-at verified, live download URLs (checked locally and by CI), and the store
-ships a real 36-icon `.t3x` sprite sheet.
+at verified, live download URLs (checked locally and by CI; 206 URLs, 100%
+passing), and the store ships a real 120-icon `.t3x` sprite sheet with a
+unique official icon per app.
 
 ---
 
@@ -21,7 +22,7 @@ ships a real 36-icon `.t3x` sprite sheet.
 |------|-------------|
 | `unistore/pinky-store.unistore` | Main store file — 120 verified apps |
 | `unistore/pinky-store-info.json` | Store metadata (matches storeInfo) |
-| `icons/pinky-store.t3x` | Icon sprite sheet (36 icons, tex3ds-compatible) |
+| `icons/pinky-store.t3x` | Icon sprite sheet (120 icons, tex3ds-compatible) |
 | `icons/icons/*.png` | Source 48x48 icons for the sheet |
 | `pinky-store-qr.png` | QR code for the store URL |
 
@@ -59,7 +60,7 @@ ships a real 36-icon `.t3x` sprite sheet.
   "author": "pinkythegawd (MikePinku)",
   "description": "A curated Universal Updater store with working homebrew downloads for Nintendo 3DS/2DS: utilities, emulators, media and CFW tools.",
   "version": 3,
-  "revision": 2,
+  "revision": 8,
   "total_apps": 120
 }
 ```
@@ -148,7 +149,7 @@ pinky-unistore/
 ## Key Features
 
 - ✅ **120 verified apps** — every download URL tested live
-- ✅ **Real icon sheet** — a proper 36-icon `.t3x` is shipped
+- ✅ **Real icon sheet** — a proper 120-icon `.t3x` is shipped
 - ✅ **Build tooling** — one command regenerates the whole store
 - ✅ **CI validation** — JSON checks + link checks on every push
 - ✅ **Categorized** — utility / emulator / media / cfw
@@ -182,6 +183,12 @@ Note: Individual homebrew apps retain their original licenses.
 
 | Version | Revision | Changes |
 |---------|----------|---------|
+| 2.2 | 8 | Glitched Plex3DS icon fixed (official Plex banner art); AO3 & ReSharp3DS icons refreshed |
+| 2.1.1 | 7 | README redesign + generated app tables; mirror repo synced |
+| 2.1 | 6 | +74 GitHub-sourced apps (120 total); unique icon per app; 1024px atlas |
+| 2.0.4 | 5 | hShop & Homebrew Launcher icon fixes |
+| 2.0.3 | 4 | Unique icon per app (46/46) |
+| 2.0.2 | 3 | Icon sheet sprite order fixed (scrambled icons on hardware) |
 | 2.0.0 | 2 | Full rebuild: all links verified, icon sheet added, outdated/dead apps removed, build tooling + CI added |
 | 1.0.0 | 1 | Initial catalog with 59 app entries (most download URLs were unverified and dead) |
 

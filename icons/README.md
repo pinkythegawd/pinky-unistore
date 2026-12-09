@@ -12,7 +12,7 @@ This directory contains the icon sprite sheet shipped with the UniStore.
 
 ---
 
-## Icon index mapping (revision 2)
+## Icon index mapping (revision 8)
 
 The index of each icon equals its position in the `ICONS` list in
 [`tools/build_store.py`](../tools/build_store.py):

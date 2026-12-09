@@ -22,7 +22,7 @@
 <br>
 
 > [!IMPORTANT]
-> **Revision 7 (v2.1)** — this store was rebuilt from zero after the old revision
+> **Revision 8 (v2.2)** — this store was rebuilt from zero after the old revision
 > shipped links to releases that never existed. Today every URL is a
 > direct, HEAD-checked release download and every app has its own icon.
 > If you added the store before: open <kbd>Settings → Select UniStore</kbd> and
@@ -425,6 +425,7 @@ pinky-unistore/
 
 | Revision | Version | Highlights |
 |----------|---------|------------|
+| **8** | 2.2 | Glitched Plex3DS icon replaced with official Plex banner art; AO3 & ReSharp3DS icons also fixed (see commit history) |
 | **7** | 2.1.1 | README redesign, version-string cleanup, mirror store sync |
 | **6** | 2.1 | +74 GitHub-sourced apps (RetroBrew, Whats3DS, TriCord, Telegram, LocalSend 3DS, Plex3DS, Scratch on 3DS…) — unique icon per app, 1024px atlas |
 | **5** | 2.0.4 | hShop & Homebrew Launcher icons corrected |
