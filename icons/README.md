@@ -7,7 +7,7 @@ This directory contains the icon sprite sheet shipped with the UniStore.
 ## Files
 
 - `pinky-store.t3x` — generated icon sheet (tex3ds-compatible, RGBA8888,
-  1024x1024 atlas, 127 icons at 48x48, no compression)
+  1024x1024 atlas, 124 icons at 48x48, no compression)
 - `icons/` — the 48x48 source PNGs, one per app
 
 ---

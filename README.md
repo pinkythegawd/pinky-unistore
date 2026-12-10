@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" alt="Pinky's UniStore — free & legal homebrew for Nintendo 3DS, one tap install straight from Universal-Updater" width="100%">
   <br><br>
   <!-- badges -->
-  <a href="#-included-applications"><img src="https://img.shields.io/badge/apps%20included-127-ff4f9a?style=for-the-badge&labelColor=1b1628" alt="120 apps"></a>
+  <a href="#-included-applications"><img src="https://img.shields.io/badge/apps%20included-124-ff4f9a?style=for-the-badge&labelColor=1b1628" alt="120 apps"></a>
   <img src="https://img.shields.io/badge/links%20verified-217%20%2F%20217-b76bff?style=for-the-badge&labelColor=1b1628" alt="206 verified URLs">
   <a href="#-quick-install"><img src="https://img.shields.io/badge/install%20time-%3C%2060%20sec-7ee2ff?style=for-the-badge&labelColor=1b1628" alt="install under a minute"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-77e2b8?style=for-the-badge&labelColor=1b1628" alt="MIT license"></a>
@@ -74,7 +74,7 @@ repository — nothing else to copy.
 
 ## 🛍 Included applications
 
-**127 apps** organized in 9 categories — a curated core plus **81 community
+**124 apps** organized in 9 categories — a curated core plus **78 community
 discoveries** added straight from each project's latest GitHub release.
 The full table with every source repository lives in
 [**APPS_LIST.md**](APPS_LIST.md).
@@ -95,11 +95,9 @@ The full table with every source repository lives in
 | Bandolero 3DS | Tristanabs | 2.3.1_NX2 | CIA, 3DSX |
 | BootNTR Selector | Nanquitas | v2.13.7 | 3DSX |
 | BootNTR Selector (ntr-hr) | xzn / PabloMK7 | v0.3.9.0 | CIA |
-| BrewShop 🌸 | pinkythegawd | v1.0.0 | CIA, 3DSX |
 | Cement | Synaelle | v1.7.1 | CIA, 3DSX |
 | Checkpoint | Bernardo Giordano | v5.3.0 | CIA, 3DSX |
 | Comet | verypedro | v3.4 | CIA, 3DSX |
-| CozyDock 🌸 | pinkythegawd | v1.0.0 | 3DSX |
 | Cthulhu | Ryuzaki-MrL | 1.3.5 | 3DSX |
 | DSP1 | zoogie | v1.0 | CIA, 3DSX |
 | FastPlayCoin | CorySanin / MrCheeze | v1.0 | CIA, 3DSX |
@@ -119,7 +117,6 @@ The full table with every source repository lives in
 | Homebrew Menu (official) | devkitPro | v2.4.4 | ZIP extract |
 | hShop (3hs) | hShop Team | latest | CIA, 3DSX |
 | Level256 Installer | Tekito-256 | v2.0.0 | CIA |
-| LayerForge 🌸 | pinkythegawd | v1.0.0 | 3DSX |
 | LocalSend 3DS | thevalmarch | v1.1.0 | CIA, 3DSX |
 | Luma3DS Updater | KunoichiZ | v2.6 | CIA, 3DSX |
 | NightClock | Michele-3ds | v1.04 | CIA, 3DSX |
@@ -432,6 +429,7 @@ pinky-unistore/
 
 | Revision | Version | Highlights |
 |----------|---------|------------|
+| **12** | 2.4 | BrewShop, CozyDock & LayerForge **removed from the store** (the CIAs corrupted a console's HOME Menu; they'll return once rebuilt) |
 | **11** | 2.3.2 | 🌸 BrewShop CIA rebuilt and restored (both CIA & 3DSX back on the store) |
 | **10** | 2.3.1 | 🌸 BrewShop, CozyDock & LayerForge temporarily switched to 3DSX-only — the original CIA builds crashed the HOME Menu; 3DSX + SMDH installs are safe |
 | **9** | 2.3 | +7 storefront & tool apps: freeShop, Ghost eShop, redShop NDS, Themezer, plus Pinky's own BrewShop, CozyDock and LayerForge |

@@ -11,7 +11,7 @@
   "bg_index": 0,
   "bg_sheet": 0,
   "version": 3,
-  "revision": 11
+  "revision": 12
  },
  "storeContent": [
   {
@@ -6121,111 +6121,6 @@
       "file": "https://github.com/ThemezerNX/themezer-3ds/releases/download/v1.4.0/themezer-3ds.3dsx",
       "output": "%3DSX%/themezer-3ds.3dsx",
       "message": "Downloading themezer-3ds.3dsx..."
-     }
-    ]
-   }
-  },
-  {
-   "info": {
-    "title": "BrewShop",
-    "author": "pinkythegawd (MikePinku)",
-    "description": "A modern eShop-style homebrew storefront for the 3DS: browse, search and install apps straight from Universal-DB. Rebuilt CIA (v1.0.0, 2026-12-10). By the creator of this store.",
-    "version": "v1.0.0",
-    "category": [
-     "utility"
-    ],
-    "console": [
-     "3DS"
-    ],
-    "icon_index": 124,
-    "sheet_index": 0,
-    "last_updated": "2026-12-10 at 00:00 (UTC)",
-    "github": "https://github.com/pinkythegawd/BrewShop"
-   },
-   "Install CIA": {
-    "script": [
-     {
-      "type": "downloadFile",
-      "file": "https://github.com/pinkythegawd/BrewShop/releases/download/v1.0.0/BrewShop.cia",
-      "output": "/BrewShop.cia",
-      "message": "Downloading BrewShop.cia..."
-     },
-     {
-      "type": "installCia",
-      "file": "/BrewShop.cia",
-      "message": "Installing BrewShop.cia..."
-     },
-     {
-      "type": "deleteFile",
-      "file": "/BrewShop.cia",
-      "message": "Cleaning up..."
-     }
-    ]
-   },
-   "Install 3DSX": {
-    "script": [
-     {
-      "type": "downloadFile",
-      "file": "https://github.com/pinkythegawd/BrewShop/releases/download/v1.0.0/BrewShop.3dsx",
-      "output": "%3DSX%/BrewShop.3dsx",
-      "message": "Downloading BrewShop.3dsx..."
-     }
-    ]
-   }
-  },
-  {
-   "info": {
-    "title": "CozyDock",
-    "author": "pinkythegawd (MikePinku)",
-    "description": "A cozy desk clock, Pomodoro timer and Lo-Fi player for the 3DS — sakura nights, amber moons and streaming lo-fi radio on your handheld. 3DSX install recommended — the CIA build can crash the HOME Menu. By the creator of this store.",
-    "version": "v1.0.0",
-    "category": [
-     "media",
-     "utility"
-    ],
-    "console": [
-     "3DS"
-    ],
-    "icon_index": 125,
-    "sheet_index": 0,
-    "last_updated": "2026-12-10 at 00:00 (UTC)",
-    "github": "https://github.com/pinkythegawd/CozyDock"
-   },
-   "Install 3DSX": {
-    "script": [
-     {
-      "type": "downloadFile",
-      "file": "https://github.com/pinkythegawd/CozyDock/releases/download/v1.0.0/CozyDock.3dsx",
-      "output": "%3DSX%/CozyDock.3dsx",
-      "message": "Downloading CozyDock.3dsx..."
-     }
-    ]
-   }
-  },
-  {
-   "info": {
-    "title": "LayerForge",
-    "author": "pinkythegawd (MikePinku)",
-    "description": "A dark, dual-screen LayeredFS mod manager for the 3DS: zero-copy deploys and a crash-safe manifest. C++17 / libctru / citro2d. 3DSX install recommended — the CIA build can crash the HOME Menu. By the creator of this store.",
-    "version": "v1.0.0",
-    "category": [
-     "utility"
-    ],
-    "console": [
-     "3DS"
-    ],
-    "icon_index": 126,
-    "sheet_index": 0,
-    "last_updated": "2026-12-10 at 00:00 (UTC)",
-    "github": "https://github.com/pinkythegawd/LayerForge"
-   },
-   "Install 3DSX": {
-    "script": [
-     {
-      "type": "downloadFile",
-      "file": "https://github.com/pinkythegawd/LayerForge/releases/download/v1.0.0/LayerForge.3dsx",
-      "output": "%3DSX%/LayerForge.3dsx",
-      "message": "Downloading LayerForge.3dsx..."
      }
     ]
    }
