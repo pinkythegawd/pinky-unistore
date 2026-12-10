@@ -1,4 +1,4 @@
-# App List — Pinky's UniStore (revision 10)
+# App List — Pinky's UniStore (revision 11)
 
 127 verified homebrew apps. Every download URL below is checked by
 `tools/check_urls.py` (and CI) and points at a live release.
@@ -183,7 +183,7 @@ All 74 of these are sourced straight from each project's GitHub releases (latest
 Note: `2b-zipper/Nexus3DS` was requested but ships **no release binaries** (CFW built from source), so it cannot be added safely yet; `3DSident` was already in the store and was updated to the new 0.94 release, and `FirmMux` was already present at its latest release.
 
 
-## Community apps added in revisions 9–10 (7 apps)
+## Community apps added in revisions 9–11 (7 apps)
 
 Sourced from official release CDNs and each project's GitHub releases — see `tools/github_apps.json`.
 
@@ -193,8 +193,8 @@ Sourced from official release CDNs and each project's GitHub releases — see `t
 | Ghost eShop | Ghost eShop team | latest | CIA, 3DSX | RayKux/Ghost-Eshop-Alternative-3ds |
 | redShop NDS | boop453 | 1.0 | CIA | boop453/redShop-NDS |
 | Themezer | RSDuck | v1.4.0 | CIA, 3DSX | RSDuck/themezer-3ds |
-| BrewShop 🌸 | pinkythegawd | v1.0.0 | 3DSX | pinkythegawd/BrewShop |
+| BrewShop 🌸 | pinkythegawd | v1.0.0 | CIA, 3DSX | pinkythegawd/BrewShop |
 | CozyDock 🌸 | pinkythegawd | v1.0.0 | 3DSX | pinkythegawd/CozyDock |
 | LayerForge 🌸 | pinkythegawd | v1.0.0 | 3DSX | pinkythegawd/LayerForge |
 
-Note: 🌸 apps are **3DSX-only** as of revision 10 — their CIA builds can crash the HOME Menu on some consoles, so the store now serves the 3DSX + SMDH builds instead.
+Note: CozyDock and LayerForge 🌸 are **3DSX-only** — their CIA builds crashed the HOME Menu on some consoles (rev 10). BrewShop 🌸 was rebuilt and its CIA restored in rev 11.

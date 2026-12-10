@@ -11,7 +11,7 @@
   "bg_index": 0,
   "bg_sheet": 0,
   "version": 3,
-  "revision": 10
+  "revision": 11
  },
  "storeContent": [
   {
@@ -6129,7 +6129,7 @@
    "info": {
     "title": "BrewShop",
     "author": "pinkythegawd (MikePinku)",
-    "description": "A modern eShop-style homebrew storefront for the 3DS: browse, search and install apps straight from Universal-DB. 3DSX install recommended — the CIA build can crash the HOME Menu. By the creator of this store.",
+    "description": "A modern eShop-style homebrew storefront for the 3DS: browse, search and install apps straight from Universal-DB. Rebuilt CIA (v1.0.0, 2026-12-10). By the creator of this store.",
     "version": "v1.0.0",
     "category": [
      "utility"
@@ -6141,6 +6141,26 @@
     "sheet_index": 0,
     "last_updated": "2026-12-10 at 00:00 (UTC)",
     "github": "https://github.com/pinkythegawd/BrewShop"
+   },
+   "Install CIA": {
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://github.com/pinkythegawd/BrewShop/releases/download/v1.0.0/BrewShop.cia",
+      "output": "/BrewShop.cia",
+      "message": "Downloading BrewShop.cia..."
+     },
+     {
+      "type": "installCia",
+      "file": "/BrewShop.cia",
+      "message": "Installing BrewShop.cia..."
+     },
+     {
+      "type": "deleteFile",
+      "file": "/BrewShop.cia",
+      "message": "Cleaning up..."
+     }
+    ]
    },
    "Install 3DSX": {
     "script": [

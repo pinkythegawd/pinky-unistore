@@ -190,6 +190,7 @@ https://github.com/owenlejeune/romm3ds/releases/download/v0.3.0/romm3ds.cia
 https://github.com/patausx/descry/releases/download/v1.0.7/descry.3dsx
 https://github.com/patausx/descry/releases/download/v1.0.7/descry.cia
 https://github.com/pinkythegawd/BrewShop/releases/download/v1.0.0/BrewShop.3dsx
+https://github.com/pinkythegawd/BrewShop/releases/download/v1.0.0/BrewShop.cia
 https://github.com/pinkythegawd/CozyDock/releases/download/v1.0.0/CozyDock.3dsx
 https://github.com/pinkythegawd/LayerForge/releases/download/v1.0.0/LayerForge.3dsx
 https://github.com/programgames/3dssavesync/releases/download/v3.15.0/3dssavesync.3dsx

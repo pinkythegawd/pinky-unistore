@@ -7,7 +7,7 @@
 This project provides a complete, ready-to-use custom UniStore for Nintendo
 3DS/2DS Universal Updater, created by **pinkythegawd (MikePinku)**.
 
-**Current state (v2.3.1, revision 10):** the store was fully rebuilt after
+**Current state (v2.3.2, revision 11):** the store was fully rebuilt after
 revision 1's download links turned out to be dead. All 127 entries now point
 at verified, live download URLs (checked locally and by CI; 216 URLs, 100%
 passing), and the store ships a real 127-icon `.t3x` sprite sheet with a
@@ -60,7 +60,7 @@ unique official icon per app.
   "author": "pinkythegawd (MikePinku)",
   "description": "A curated Universal Updater store with working homebrew downloads for Nintendo 3DS/2DS: utilities, emulators, media and CFW tools.",
   "version": 3,
-  "revision": 10,
+  "revision": 11,
   "total_apps": 127
 }
 ```
@@ -183,7 +183,8 @@ Note: Individual homebrew apps retain their original licenses.
 
 | Version | Revision | Changes |
 |---------|----------|---------|
-| 2.3.1 | 10 | 🌸 BrewShop, CozyDock & LayerForge switched to 3DSX-only installs (their CIA builds crash the HOME Menu on some consoles) |
+| 2.3.2 | 11 | 🌸 BrewShop CIA rebuilt and restored (CIA & 3DSX both available again) |
+| 2.3.1 | 10 | 🌸 BrewShop, CozyDock & LayerForge switched to 3DSX-only installs (their original CIA builds crashed the HOME Menu on some consoles) |
 | 2.3 | 9 | +7 apps: freeShop, Ghost eShop, redShop NDS, Themezer, BrewShop, CozyDock, LayerForge (127 total) |
 | 2.2 | 8 | Glitched Plex3DS icon fixed (official Plex banner art); AO3 & ReSharp3DS icons refreshed |
 | 2.1.1 | 7 | README redesign + generated app tables; mirror repo synced |

@@ -1916,11 +1916,16 @@
   "icon": "brewshop",
   "title": "BrewShop",
   "author": "pinkythegawd (MikePinku)",
-  "desc": "A modern eShop-style homebrew storefront for the 3DS: browse, search and install apps straight from Universal-DB. 3DSX install recommended — the CIA build can crash the HOME Menu. By the creator of this store.",
+  "desc": "A modern eShop-style homebrew storefront for the 3DS: browse, search and install apps straight from Universal-DB. Rebuilt CIA (v1.0.0, 2026-12-10). By the creator of this store.",
   "cats": [
    "utility"
   ],
   "options": {
+   "Install CIA": [
+    "cia",
+    "https://github.com/pinkythegawd/BrewShop/releases/download/v1.0.0/BrewShop.cia",
+    "BrewShop.cia"
+   ],
    "Install 3DSX": [
     "3dsx",
     "https://github.com/pinkythegawd/BrewShop/releases/download/v1.0.0/BrewShop.3dsx",
