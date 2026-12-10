@@ -1,6 +1,6 @@
-# App List — Pinky's UniStore (revision 8)
+# App List — Pinky's UniStore (revision 10)
 
-120 verified homebrew apps. Every download URL below is checked by
+127 verified homebrew apps. Every download URL below is checked by
 `tools/check_urls.py` (and CI) and points at a live release.
 
 Categories are the ones Universal-Updater shows: `utility`, `emulator`,
@@ -181,3 +181,20 @@ All 74 of these are sourced straight from each project's GitHub releases (latest
 | Comet | verypedro | v3.4 | CIA, 3DSX | verypedro/Comet |
 
 Note: `2b-zipper/Nexus3DS` was requested but ships **no release binaries** (CFW built from source), so it cannot be added safely yet; `3DSident` was already in the store and was updated to the new 0.94 release, and `FirmMux` was already present at its latest release.
+
+
+## Community apps added in revisions 9–10 (7 apps)
+
+Sourced from official release CDNs and each project's GitHub releases — see `tools/github_apps.json`.
+
+| App | Author | Version | Install | Source |
+|-----|--------|---------|---------|--------|
+| freeShop (upstream) | Ghost0159 / Steveice10 | latest | CIA, 3DSX | get.freeshop.app CDN (upstream mirror) |
+| Ghost eShop | Ghost eShop team | latest | CIA, 3DSX | RayKux/Ghost-Eshop-Alternative-3ds |
+| redShop NDS | boop453 | 1.0 | CIA | boop453/redShop-NDS |
+| Themezer | RSDuck | v1.4.0 | CIA, 3DSX | RSDuck/themezer-3ds |
+| BrewShop 🌸 | pinkythegawd | v1.0.0 | 3DSX | pinkythegawd/BrewShop |
+| CozyDock 🌸 | pinkythegawd | v1.0.0 | 3DSX | pinkythegawd/CozyDock |
+| LayerForge 🌸 | pinkythegawd | v1.0.0 | 3DSX | pinkythegawd/LayerForge |
+
+Note: 🌸 apps are **3DSX-only** as of revision 10 — their CIA builds can crash the HOME Menu on some consoles, so the store now serves the 3DSX + SMDH builds instead.

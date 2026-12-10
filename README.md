@@ -3,7 +3,7 @@
   <br><br>
   <!-- badges -->
   <a href="#-included-applications"><img src="https://img.shields.io/badge/apps%20included-127-ff4f9a?style=for-the-badge&labelColor=1b1628" alt="120 apps"></a>
-  <img src="https://img.shields.io/badge/links%20verified-219%20%2F%20219-b76bff?style=for-the-badge&labelColor=1b1628" alt="206 verified URLs">
+  <img src="https://img.shields.io/badge/links%20verified-216%20%2F%20216-b76bff?style=for-the-badge&labelColor=1b1628" alt="206 verified URLs">
   <a href="#-quick-install"><img src="https://img.shields.io/badge/install%20time-%3C%2060%20sec-7ee2ff?style=for-the-badge&labelColor=1b1628" alt="install under a minute"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-77e2b8?style=for-the-badge&labelColor=1b1628" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/platform-3DS%20%2F%202DS-ffd166?style=for-the-badge&labelColor=1b1628" alt="3DS / 2DS">
@@ -95,11 +95,11 @@ The full table with every source repository lives in
 | Bandolero 3DS | Tristanabs | 2.3.1_NX2 | CIA, 3DSX |
 | BootNTR Selector | Nanquitas | v2.13.7 | 3DSX |
 | BootNTR Selector (ntr-hr) | xzn / PabloMK7 | v0.3.9.0 | CIA |
-| BrewShop 🌸 | pinkythegawd | v1.0.0 | CIA, 3DSX |
+| BrewShop 🌸 | pinkythegawd | v1.0.0 | 3DSX |
 | Cement | Synaelle | v1.7.1 | CIA, 3DSX |
 | Checkpoint | Bernardo Giordano | v5.3.0 | CIA, 3DSX |
 | Comet | verypedro | v3.4 | CIA, 3DSX |
-| CozyDock 🌸 | pinkythegawd | v1.0.0 | CIA, 3DSX |
+| CozyDock 🌸 | pinkythegawd | v1.0.0 | 3DSX |
 | Cthulhu | Ryuzaki-MrL | 1.3.5 | 3DSX |
 | DSP1 | zoogie | v1.0 | CIA, 3DSX |
 | FastPlayCoin | CorySanin / MrCheeze | v1.0 | CIA, 3DSX |
@@ -119,7 +119,7 @@ The full table with every source repository lives in
 | Homebrew Menu (official) | devkitPro | v2.4.4 | ZIP extract |
 | hShop (3hs) | hShop Team | latest | CIA, 3DSX |
 | Level256 Installer | Tekito-256 | v2.0.0 | CIA |
-| LayerForge 🌸 | pinkythegawd | v1.0.0 | CIA, 3DSX |
+| LayerForge 🌸 | pinkythegawd | v1.0.0 | 3DSX |
 | LocalSend 3DS | thevalmarch | v1.1.0 | CIA, 3DSX |
 | Luma3DS Updater | KunoichiZ | v2.6 | CIA, 3DSX |
 | NightClock | Michele-3ds | v1.04 | CIA, 3DSX |
@@ -432,6 +432,7 @@ pinky-unistore/
 
 | Revision | Version | Highlights |
 |----------|---------|------------|
+| **10** | 2.3.1 | 🌸 BrewShop, CozyDock & LayerForge now install as **3DSX only** — the CIA builds crash the HOME Menu on some consoles; 3DSX + SMDH icon installs are safe |
 | **9** | 2.3 | +7 storefront & tool apps: freeShop, Ghost eShop, redShop NDS, Themezer, plus Pinky's own BrewShop, CozyDock and LayerForge |
 | **8** | 2.2 | Glitched Plex3DS icon replaced with official Plex banner art; AO3 & ReSharp3DS icons also fixed (see commit history) |
 | **7** | 2.1.1 | README redesign, version-string cleanup, mirror store sync |

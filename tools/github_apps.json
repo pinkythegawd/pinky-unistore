@@ -1916,24 +1916,19 @@
   "icon": "brewshop",
   "title": "BrewShop",
   "author": "pinkythegawd (MikePinku)",
-  "desc": "A modern eShop-style homebrew storefront for the 3DS: browse, search and install apps straight from Universal-DB. By the creator of this store.",
+  "desc": "A modern eShop-style homebrew storefront for the 3DS: browse, search and install apps straight from Universal-DB. 3DSX install recommended — the CIA build can crash the HOME Menu. By the creator of this store.",
   "cats": [
    "utility"
   ],
   "options": {
-   "Install CIA": [
-    "cia",
-    "https://github.com/pinkythegawd/BrewShop/releases/download/v1.0.0/BrewShop.cia",
-    "BrewShop.cia"
-   ],
-   "Copy 3DSX": [
+   "Install 3DSX": [
     "3dsx",
     "https://github.com/pinkythegawd/BrewShop/releases/download/v1.0.0/BrewShop.3dsx",
     "BrewShop.3dsx"
    ]
   },
   "version": "v1.0.0",
-  "last_updated": "2026-12-09 at 00:00 (UTC)",
+  "last_updated": "2026-12-10 at 00:00 (UTC)",
   "lamp": ""
  },
  {
@@ -1941,25 +1936,20 @@
   "icon": "cozydock",
   "title": "CozyDock",
   "author": "pinkythegawd (MikePinku)",
-  "desc": "A cozy desk clock, Pomodoro timer and Lo-Fi player for the 3DS \u2014 sakura nights, amber moons and streaming lo-fi radio on your handheld. By the creator of this store.",
+  "desc": "A cozy desk clock, Pomodoro timer and Lo-Fi player for the 3DS — sakura nights, amber moons and streaming lo-fi radio on your handheld. 3DSX install recommended — the CIA build can crash the HOME Menu. By the creator of this store.",
   "cats": [
    "media",
    "utility"
   ],
   "options": {
-   "Install CIA": [
-    "cia",
-    "https://github.com/pinkythegawd/CozyDock/releases/download/v1.0.0/CozyDock.cia",
-    "CozyDock.cia"
-   ],
-   "Copy 3DSX": [
+   "Install 3DSX": [
     "3dsx",
     "https://github.com/pinkythegawd/CozyDock/releases/download/v1.0.0/CozyDock.3dsx",
     "CozyDock.3dsx"
    ]
   },
   "version": "v1.0.0",
-  "last_updated": "2026-12-09 at 00:00 (UTC)",
+  "last_updated": "2026-12-10 at 00:00 (UTC)",
   "lamp": ""
  },
  {
@@ -1967,24 +1957,19 @@
   "icon": "layerforge",
   "title": "LayerForge",
   "author": "pinkythegawd (MikePinku)",
-  "desc": "A dark, dual-screen LayeredFS mod manager for the 3DS: zero-copy deploys and a crash-safe manifest. C++17 / libctru / citro2d. By the creator of this store.",
+  "desc": "A dark, dual-screen LayeredFS mod manager for the 3DS: zero-copy deploys and a crash-safe manifest. C++17 / libctru / citro2d. 3DSX install recommended — the CIA build can crash the HOME Menu. By the creator of this store.",
   "cats": [
    "utility"
   ],
   "options": {
-   "Install CIA": [
-    "cia",
-    "https://github.com/pinkythegawd/LayerForge/releases/download/v1.0.0/LayerForge.cia",
-    "LayerForge.cia"
-   ],
-   "Copy 3DSX": [
+   "Install 3DSX": [
     "3dsx",
     "https://github.com/pinkythegawd/LayerForge/releases/download/v1.0.0/LayerForge.3dsx",
     "LayerForge.3dsx"
    ]
   },
   "version": "v1.0.0",
-  "last_updated": "2026-12-09 at 00:00 (UTC)",
+  "last_updated": "2026-12-10 at 00:00 (UTC)",
   "lamp": ""
  }
 ]

@@ -7,10 +7,10 @@
 This project provides a complete, ready-to-use custom UniStore for Nintendo
 3DS/2DS Universal Updater, created by **pinkythegawd (MikePinku)**.
 
-**Current state (v2.2, revision 8):** the store was fully rebuilt after
-revision 1's download links turned out to be dead. All 120 entries now point
-at verified, live download URLs (checked locally and by CI; 206 URLs, 100%
-passing), and the store ships a real 120-icon `.t3x` sprite sheet with a
+**Current state (v2.3.1, revision 10):** the store was fully rebuilt after
+revision 1's download links turned out to be dead. All 127 entries now point
+at verified, live download URLs (checked locally and by CI; 216 URLs, 100%
+passing), and the store ships a real 127-icon `.t3x` sprite sheet with a
 unique official icon per app.
 
 ---
@@ -20,9 +20,9 @@ unique official icon per app.
 ### Core Files
 | File | Description |
 |------|-------------|
-| `unistore/pinky-store.unistore` | Main store file — 120 verified apps |
+| `unistore/pinky-store.unistore` | Main store file — 127 verified apps |
 | `unistore/pinky-store-info.json` | Store metadata (matches storeInfo) |
-| `icons/pinky-store.t3x` | Icon sprite sheet (120 icons, tex3ds-compatible) |
+| `icons/pinky-store.t3x` | Icon sprite sheet (127 icons, tex3ds-compatible) |
 | `icons/icons/*.png` | Source 48x48 icons for the sheet |
 | `pinky-store-qr.png` | QR code for the store URL |
 
@@ -60,8 +60,8 @@ unique official icon per app.
   "author": "pinkythegawd (MikePinku)",
   "description": "A curated Universal Updater store with working homebrew downloads for Nintendo 3DS/2DS: utilities, emulators, media and CFW tools.",
   "version": 3,
-  "revision": 8,
-  "total_apps": 120
+  "revision": 10,
+  "total_apps": 127
 }
 ```
 
@@ -100,7 +100,7 @@ git commit -am "Update store"
 
 ---
 
-## Included Applications (120)
+## Included Applications (127)
 
 ### Category Breakdown
 
@@ -183,6 +183,8 @@ Note: Individual homebrew apps retain their original licenses.
 
 | Version | Revision | Changes |
 |---------|----------|---------|
+| 2.3.1 | 10 | 🌸 BrewShop, CozyDock & LayerForge switched to 3DSX-only installs (their CIA builds crash the HOME Menu on some consoles) |
+| 2.3 | 9 | +7 apps: freeShop, Ghost eShop, redShop NDS, Themezer, BrewShop, CozyDock, LayerForge (127 total) |
 | 2.2 | 8 | Glitched Plex3DS icon fixed (official Plex banner art); AO3 & ReSharp3DS icons refreshed |
 | 2.1.1 | 7 | README redesign + generated app tables; mirror repo synced |
 | 2.1 | 6 | +74 GitHub-sourced apps (120 total); unique icon per app; 1024px atlas |

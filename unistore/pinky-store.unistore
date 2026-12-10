@@ -11,7 +11,7 @@
   "bg_index": 0,
   "bg_sheet": 0,
   "version": 3,
-  "revision": 9
+  "revision": 10
  },
  "storeContent": [
   {
@@ -6129,7 +6129,7 @@
    "info": {
     "title": "BrewShop",
     "author": "pinkythegawd (MikePinku)",
-    "description": "A modern eShop-style homebrew storefront for the 3DS: browse, search and install apps straight from Universal-DB. By the creator of this store.",
+    "description": "A modern eShop-style homebrew storefront for the 3DS: browse, search and install apps straight from Universal-DB. 3DSX install recommended — the CIA build can crash the HOME Menu. By the creator of this store.",
     "version": "v1.0.0",
     "category": [
      "utility"
@@ -6139,30 +6139,10 @@
     ],
     "icon_index": 124,
     "sheet_index": 0,
-    "last_updated": "2026-12-09 at 00:00 (UTC)",
+    "last_updated": "2026-12-10 at 00:00 (UTC)",
     "github": "https://github.com/pinkythegawd/BrewShop"
    },
-   "Install CIA": {
-    "script": [
-     {
-      "type": "downloadFile",
-      "file": "https://github.com/pinkythegawd/BrewShop/releases/download/v1.0.0/BrewShop.cia",
-      "output": "/BrewShop.cia",
-      "message": "Downloading BrewShop.cia..."
-     },
-     {
-      "type": "installCia",
-      "file": "/BrewShop.cia",
-      "message": "Installing BrewShop.cia..."
-     },
-     {
-      "type": "deleteFile",
-      "file": "/BrewShop.cia",
-      "message": "Cleaning up..."
-     }
-    ]
-   },
-   "Copy 3DSX": {
+   "Install 3DSX": {
     "script": [
      {
       "type": "downloadFile",
@@ -6177,7 +6157,7 @@
    "info": {
     "title": "CozyDock",
     "author": "pinkythegawd (MikePinku)",
-    "description": "A cozy desk clock, Pomodoro timer and Lo-Fi player for the 3DS — sakura nights, amber moons and streaming lo-fi radio on your handheld. By the creator of this store.",
+    "description": "A cozy desk clock, Pomodoro timer and Lo-Fi player for the 3DS — sakura nights, amber moons and streaming lo-fi radio on your handheld. 3DSX install recommended — the CIA build can crash the HOME Menu. By the creator of this store.",
     "version": "v1.0.0",
     "category": [
      "media",
@@ -6188,30 +6168,10 @@
     ],
     "icon_index": 125,
     "sheet_index": 0,
-    "last_updated": "2026-12-09 at 00:00 (UTC)",
+    "last_updated": "2026-12-10 at 00:00 (UTC)",
     "github": "https://github.com/pinkythegawd/CozyDock"
    },
-   "Install CIA": {
-    "script": [
-     {
-      "type": "downloadFile",
-      "file": "https://github.com/pinkythegawd/CozyDock/releases/download/v1.0.0/CozyDock.cia",
-      "output": "/CozyDock.cia",
-      "message": "Downloading CozyDock.cia..."
-     },
-     {
-      "type": "installCia",
-      "file": "/CozyDock.cia",
-      "message": "Installing CozyDock.cia..."
-     },
-     {
-      "type": "deleteFile",
-      "file": "/CozyDock.cia",
-      "message": "Cleaning up..."
-     }
-    ]
-   },
-   "Copy 3DSX": {
+   "Install 3DSX": {
     "script": [
      {
       "type": "downloadFile",
@@ -6226,7 +6186,7 @@
    "info": {
     "title": "LayerForge",
     "author": "pinkythegawd (MikePinku)",
-    "description": "A dark, dual-screen LayeredFS mod manager for the 3DS: zero-copy deploys and a crash-safe manifest. C++17 / libctru / citro2d. By the creator of this store.",
+    "description": "A dark, dual-screen LayeredFS mod manager for the 3DS: zero-copy deploys and a crash-safe manifest. C++17 / libctru / citro2d. 3DSX install recommended — the CIA build can crash the HOME Menu. By the creator of this store.",
     "version": "v1.0.0",
     "category": [
      "utility"
@@ -6236,30 +6196,10 @@
     ],
     "icon_index": 126,
     "sheet_index": 0,
-    "last_updated": "2026-12-09 at 00:00 (UTC)",
+    "last_updated": "2026-12-10 at 00:00 (UTC)",
     "github": "https://github.com/pinkythegawd/LayerForge"
    },
-   "Install CIA": {
-    "script": [
-     {
-      "type": "downloadFile",
-      "file": "https://github.com/pinkythegawd/LayerForge/releases/download/v1.0.0/LayerForge.cia",
-      "output": "/LayerForge.cia",
-      "message": "Downloading LayerForge.cia..."
-     },
-     {
-      "type": "installCia",
-      "file": "/LayerForge.cia",
-      "message": "Installing LayerForge.cia..."
-     },
-     {
-      "type": "deleteFile",
-      "file": "/LayerForge.cia",
-      "message": "Cleaning up..."
-     }
-    ]
-   },
-   "Copy 3DSX": {
+   "Install 3DSX": {
     "script": [
      {
       "type": "downloadFile",
